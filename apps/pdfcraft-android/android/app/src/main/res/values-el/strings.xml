@@ -1,0 +1,1230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PdfCraft's text, in Modern Greek.
+
+  To translate PdfCraft: copy this file to res/values-<language>/strings.xml (values-es for
+  Spanish, values-pt-rBR for Brazilian Portuguese, values-zh-rCN for simplified Chinese) and
+  translate the text between the tags. Keep each name, every placeholder (%1$s, %2$d: the
+  number says which value goes there, so a translation may move them), escapes such as \' and
+  \n, and the "one" and "other" items of plurals (add the items your language needs: zero, two,
+  few, many). A string left out shows in English.
+-->
+<resources>
+    <string name="app_name" translatable="false">PdfCraft</string>
+    <string name="open_with">Άνοιγμα στο PdfCraft</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">Εντάξει</string>
+    <string name="common_cancel">Ακύρωση</string>
+    <string name="common_done">Τέλος</string>
+    <string name="common_save">Αποθήκευση</string>
+    <string name="common_save_copy">Αποθήκευση αντιγράφου</string>
+    <string name="common_delete">Διαγραφή</string>
+    <string name="common_back">Πίσω</string>
+    <string name="common_share">Κοινοποίηση</string>
+    <string name="common_open">Άνοιγμα</string>
+    <string name="common_create">Δημιουργία</string>
+    <string name="common_clear">Εκκαθάριση</string>
+    <string name="common_rename">Μετονομασία</string>
+    <string name="common_undo">Αναίρεση</string>
+    <string name="common_redo">Επανάληψη</string>
+    <string name="common_play">Αναπαραγωγή</string>
+    <string name="common_pause">Παύση</string>
+    <string name="common_sign">Υπογραφή</string>
+    <string name="common_post">Δημοσίευση</string>
+    <string name="common_more_options">Περισσότερες επιλογές</string>
+    <string name="common_password">Κωδικός πρόσβασης</string>
+    <string name="common_your_name">Το όνομά σας</string>
+    <string name="common_file_name">Όνομα αρχείου</string>
+    <string name="common_today">Σήμερα</string>
+    <string name="common_yesterday">Χθες</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">Επεξεργασία PDF</string>
+    <string name="common_tool_read_aloud">Εκφώνηση</string>
+    <string name="common_tool_combine">Συνδυασμός αρχείων</string>
+    <string name="common_tool_set_password">Ορισμός κωδικού</string>
+    <string name="common_tool_organize">Οργάνωση σελίδων</string>
+    <string name="common_tool_create_pdf">Δημιουργία PDF</string>
+    <string name="common_tool_compress">Συμπίεση PDF</string>
+    <string name="common_tool_export">Εξαγωγή PDF</string>
+    <string name="common_tool_crop">Περικοπή σελίδων</string>
+    <string name="common_tool_fill_sign">Συμπλήρωση και υπογραφή</string>
+    <string name="common_tool_scan">Σάρωση</string>
+    <string name="common_tool_more_tools">Περισσότερα εργαλεία</string>
+    <string name="common_tool_recognize_text">Αναγνώριση κειμένου</string>
+    <string name="common_tool_comment">Σχολιασμός</string>
+    <string name="common_tool_highlight">Επισήμανση</string>
+    <string name="common_tool_underline">Υπογράμμιση</string>
+    <string name="common_tool_draw">Σχεδίαση</string>
+    <string name="common_tool_sign_digital_id">Υπογραφή με ψηφιακό αναγνωριστικό</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">Δεν ήταν δυνατή η ανάγνωση του αρχείου.</string>
+    <string name="common_wrong_password">Ο κωδικός πρόσβασης είναι λανθασμένος.</string>
+
+    <!-- ================================================================== -->
+    <!-- Home, Files, Tools and Search, the tool screens, settings and shared dialogs -->
+    <!-- ================================================================== -->
+    <!-- Home: the bottom bar's tabs (also the Files and Tools screens' titles) -->
+    <string name="home_tab_home">Αρχική</string>
+    <string name="home_tab_files">Αρχεία</string>
+    <string name="home_tab_tools">Εργαλεία</string>
+    <string name="home_tab_search">Αναζήτηση</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">Ρυθμίσεις</string>
+    <string name="home_welcome">Καλώς ήρθατε</string>
+    <string name="home_welcome_back">Καλώς ήρθατε ξανά</string>
+    <string name="home_start_with_tool">Ξεκινήστε με ένα εργαλείο</string>
+    <!-- Tabs over Home's file list -->
+    <string name="home_list_recent">Πρόσφατα</string>
+    <string name="home_list_starred">Με αστέρι</string>
+    <string name="home_list_on_device">Στη συσκευή</string>
+    <string name="home_list_view">Προβολή λίστας</string>
+    <string name="home_grid_view">Προβολή πλέγματος</string>
+    <string name="home_clear_recent">Εκκαθάριση πρόσφατων</string>
+    <string name="home_sort_by_name">Ταξινόμηση κατά όνομα</string>
+    <string name="home_sort_by_date">Ταξινόμηση κατά ημερομηνία</string>
+    <string name="home_other_files">Άλλα αρχεία σε αυτό το τηλέφωνο</string>
+    <string name="home_open_file">Άνοιγμα αρχείου</string>
+    <string name="home_new_scan">Νέα σάρωση</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">Δεν υπάρχουν πρόσφατα αρχεία</string>
+    <string name="home_no_recent_body">Τα αρχεία που ανοίγετε θα εμφανίζονται εδώ.</string>
+    <string name="home_no_starred_title">Δεν υπάρχουν αρχεία με αστέρι</string>
+    <string name="home_no_starred_body">Προσθέστε αστέρι σε ένα αρχείο από το μενού του για να το βρίσκετε εύκολα εδώ.</string>
+    <string name="home_device_files_title">Αρχεία στη συσκευή σας</string>
+    <string name="home_device_files_body">Επιλέξτε φακέλους από τους οποίους θα εμφανίζονται PDF, όπως τα Έγγραφα ή έναν φάκελο μέσα στις Λήψεις. Τα αρχεία που ανοίγετε από οπουδήποτε θα παραμένουν στα Πρόσφατα.</string>
+    <!-- On this device, before any folder is added: the longer explanation -->
+    <string name="home_device_files_body_long">Επιλέξτε φακέλους από τους οποίους θα εμφανίζονται PDF, όπως τα Έγγραφα ή έναν φάκελο μέσα στις Λήψεις (το Android δεν επιτρέπει στις εφαρμογές να εμφανίζουν ολόκληρο τον φάκελο Λήψεις). Το PdfCraft βλέπει μόνο τους φακέλους που επιλέγετε, ενώ τα αρχεία που ανοίγετε από οπουδήποτε θα παραμένουν στα Πρόσφατα.</string>
+    <string name="home_no_pdfs_title">Δεν υπάρχουν PDF στους φακέλους σας</string>
+    <string name="home_no_pdfs_body">Τα PDF στους φακέλους που προσθέσατε θα εμφανίζονται εδώ.</string>
+    <string name="home_add_folder">Προσθήκη φακέλου</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">Μόλις τώρα</string>
+    <!-- Accessibility label of the star icon on a starred file -->
+    <string name="home_starred_description">Με αστέρι</string>
+    <!-- Accessibility label of the location icon; %1$s is the folder the file is in -->
+    <string name="home_stored_on">Αποθηκευμένο στο %1$s</string>
+    <!-- Accessibility label of a file's menu button; %1$s is the file name -->
+    <string name="home_more_options_for">Περισσότερες επιλογές για το %1$s</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">Εκκαθάριση επιλογής</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">%d επιλεγμένο αρχείο</item>
+        <item quantity="other">%d επιλεγμένα αρχεία</item>
+    </plurals>
+    <string name="home_remove_from_recent">Αφαίρεση από τα πρόσφατα</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">Να διαγραφεί το %d αρχείο;</item>
+        <item quantity="other">Να διαγραφούν τα %d αρχεία;</item>
+    </plurals>
+    <string name="home_delete_files_body">Τα αρχεία αφαιρούνται από αυτό το τηλέφωνο.</string>
+    <string name="home_clear_recent_title">Εκκαθάριση πρόσφατων αρχείων;</string>
+    <string name="home_clear_recent_body">Η λίστα πρόσφατων αρχείων εκκαθαρίζεται. Τα ίδια τα αρχεία παραμένουν στη θέση τους.</string>
+
+    <!-- A file's menu sheet -->
+    <!-- Opens Export PDF for this file; the three dots mean more choices follow -->
+    <string name="home_export_as">Εξαγωγή ως...</string>
+    <string name="home_print">Εκτύπωση</string>
+    <string name="home_open_with">Άνοιγμα με</string>
+    <!-- Verb: add the file to Starred -->
+    <string name="home_star">Προσθήκη αστεριού</string>
+    <!-- Verb: take the file off Starred -->
+    <string name="home_unstar">Αφαίρεση αστεριού</string>
+    <!-- Verb: make a copy of the file next to it -->
+    <string name="home_duplicate">Δημιουργία αντιγράφου</string>
+    <string name="home_enter_name">Εισαγάγετε όνομα</string>
+    <string name="home_delete_file_title">Διαγραφή αρχείου;</string>
+    <!-- %1$s is the file name -->
+    <string name="home_delete_file_body">Θέλετε σίγουρα να διαγράψετε οριστικά το «%1$s»;</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">Σε αυτήν τη συσκευή</string>
+    <string name="home_photos">Φωτογραφίες</string>
+    <string name="home_look_in_other_folders">Αναζήτηση σε άλλους φακέλους</string>
+    <!-- Verb: look for PDFs again -->
+    <string name="home_refresh">Ανανέωση</string>
+    <!-- %1$s is the name of a folder the user added -->
+    <string name="home_stop_listing">Διακοπή εμφάνισης του %1$s</string>
+    <string name="home_looking_for_pdfs">Αναζήτηση PDF…</string>
+    <!-- Heading over files at the top of the phone's storage, in capitals like the folder headings -->
+    <string name="home_internal_storage">ΕΣΩΤΕΡΙΚΟΣ ΧΩΡΟΣ ΑΠΟΘΗΚΕΥΣΗΣ</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">Όλα</string>
+    <!-- Category of tools for reading PDFs -->
+    <string name="home_category_read">Ανάγνωση</string>
+    <!-- Category of tools that make new PDFs -->
+    <string name="home_category_create">Δημιουργία</string>
+    <!-- Category of tools that change PDFs -->
+    <string name="home_category_edit">Επεξεργασία</string>
+    <!-- Category of tools that turn PDFs into other files -->
+    <string name="home_category_convert">Μετατροπή</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">Προσθήκη σχολίου</string>
+    <string name="home_about_fill_sign">Συμπληρώστε φόρμες και υπογράψτε τις</string>
+    <string name="home_about_comment">Σχολιάστε, επισημάνετε και σχεδιάστε</string>
+    <string name="home_about_read_aloud">Ακούστε ένα PDF</string>
+    <string name="home_about_create">Μετατρέψτε εικόνες και κείμενο σε PDF</string>
+    <string name="home_about_scan">Σαρώστε έγγραφα με την κάμερα</string>
+    <string name="home_about_combine">Συνδυάστε πολλά αρχεία σε ένα PDF</string>
+    <string name="home_about_organize">Αλλάξτε τη σειρά, περιστρέψτε, διαγράψτε και εισαγάγετε σελίδες</string>
+    <string name="home_about_crop">Περικόψτε περιθώρια ή αλλάξτε το μέγεθος σελίδας</string>
+    <string name="home_about_edit">Αλλάξτε το κείμενο και τις εικόνες</string>
+    <string name="home_about_compress">Μειώστε το μέγεθος ενός PDF</string>
+    <string name="home_about_export">Αποθηκεύστε ένα PDF ως έγγραφο, υπολογιστικό φύλλο, παρουσίαση ή εικόνες</string>
+    <string name="home_about_protect">Προστατέψτε ένα PDF με κωδικό πρόσβασης</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">Αναζήτηση στα αρχεία σας</string>
+    <string name="home_search_empty_body">Βρείτε PDF σε αυτό το τηλέφωνο με βάση το όνομά τους.</string>
+    <string name="home_recent_searches">Πρόσφατες αναζητήσεις</string>
+    <!-- Accessibility label; %1$s is a past search -->
+    <string name="home_remove_search">Αφαίρεση του %1$s</string>
+    <plurals name="home_search_results">
+        <item quantity="one">%d αποτέλεσμα σε αυτήν τη συσκευή</item>
+        <item quantity="other">%d αποτελέσματα σε αυτήν τη συσκευή</item>
+    </plurals>
+    <!-- Search result order -->
+    <string name="home_sort_relevant">Πιο σχετικά</string>
+    <string name="home_sort_name_az">Όνομα Α→Ω</string>
+    <string name="home_sort_name_za">Όνομα Ω→Α</string>
+    <string name="home_sort_oldest">Λιγότερο πρόσφατα τροποποιημένα</string>
+    <string name="home_sort_newest">Πιο πρόσφατα τροποποιημένα</string>
+    <string name="home_no_results">Δεν βρέθηκαν αποτελέσματα</string>
+    <string name="home_no_results_body">Ελέγξτε την ορθογραφία ή δοκιμάστε ένα πιο σύντομο όνομα.</string>
+
+    <!-- Settings -->
+    <string name="home_about_app">Σχετικά με το PdfCraft</string>
+    <string name="home_preferences">Προτιμήσεις</string>
+    <string name="home_help_support">Βοήθεια και υποστήριξη</string>
+    <string name="home_help">Βοήθεια</string>
+    <string name="home_report_problem">Αναφορά προβλήματος ή πρόταση λειτουργίας</string>
+    <string name="home_leaving_title">Έξοδος από το PdfCraft</string>
+    <string name="home_continue">Συνέχεια</string>
+    <string name="home_leaving_body">Αυτό θα ανοίξει μια ιστοσελίδα στο πρόγραμμα περιήγησής σας.</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_section_notifications">Ειδοποιήσεις</string>
+    <string name="home_no_notifications">Το PdfCraft δεν στέλνει ειδοποιήσεις.</string>
+    <string name="home_section_suggestions">Αυτόματες προτάσεις</string>
+    <string name="home_offer_suggestions">Προτείνετε λέξεις που έχετε χρησιμοποιήσει παλαιότερα κατά τη συμπλήρωση φορμών</string>
+    <string name="home_clear_suggestions">Εκκαθάριση προτάσεων</string>
+    <!-- Section heading and dialog title (also asked the first time a comment is made) -->
+    <string name="home_author_title">Το όνομά σας στα σχόλια</string>
+    <string name="home_author_hint">Πατήστε για να εισαγάγετε το όνομά σας, το οποίο θα εμφανίζεται στα σχόλιά σας</string>
+    <string name="home_section_screen">Ρύθμιση οθόνης</string>
+    <string name="home_keep_screen_on">Διατήρηση της οθόνης ενεργής</string>
+    <string name="home_keep_screen_on_body">Διατηρεί την οθόνη ενεργή όσο διαβάζετε, για έως 30 λεπτά χωρίς άγγιγμα.</string>
+    <string name="home_eink_mode">Λειτουργία ηλεκτρονικού μελανιού</string>
+    <string name="home_eink_mode_body">Για οθόνες ηλεκτρονικού χαρτιού: ασπρόμαυρη εμφάνιση χωρίς γκρίζο φόντο ή κινούμενα σχέδια, και οι σελίδες σταματούν εκεί όπου σηκώνετε το δάχτυλό σας. Η ρύθμιση «Κατάργηση κινούμενων σχεδίων» του Android απενεργοποιεί επίσης τις κινούμενες εικόνες.</string>
+    <string name="home_section_keyboard">Πληκτρολόγιο</string>
+    <string name="home_keyboard_shortcuts">Συντομεύσεις πληκτρολογίου</string>
+    <!-- N, P, Page Down, Page Up, Ctrl+P, Ctrl, + and − are keys on the keyboard -->
+    <string name="home_keyboard_shortcuts_body">Με συνδεδεμένο πληκτρολόγιο: N ή Page Down για την επόμενη σελίδα, P ή Page Up για την προηγούμενη, τα πλήκτρα βέλους για κύλιση, Ctrl+P για εκτύπωση, Ctrl και + ή − για μεγέθυνση.</string>
+    <string name="home_section_extra">Πρόσθετες λειτουργίες</string>
+    <string name="home_extra_body">Προαιρετικές αλλαγές στην εμφάνιση και τη λειτουργία του PdfCraft.</string>
+    <string name="home_status_bar_in_documents">Εμφάνιση γραμμής κατάστασης στα έγγραφα</string>
+    <string name="home_status_bar_in_documents_body">Η γραμμή κατάστασης εμφανίζεται μαζί με τις γραμμές εργαλείων. Όταν πατήσετε για να τις αποκρύψετε, η σελίδα καταλαμβάνει ολόκληρη την οθόνη, ακόμη και γύρω από την κάμερα.</string>
+    <string name="home_search_count">Εμφάνιση του αριθμού αποτελεσμάτων αναζήτησης</string>
+    <string name="home_search_count_body">Η λειτουργία «Εύρεση σε έγγραφο» εμφανίζει ποιο αποτέλεσμα βλέπετε και πόσα υπάρχουν συνολικά, όπως 3 από 12.</string>
+    <string name="home_two_pages_on_phones">Προβολές δύο σελίδων σε τηλέφωνα</string>
+    <string name="home_two_pages_on_phones_body">Οι ρυθμίσεις προβολής προσφέρουν επίσης τις επιλογές «Δύο σελίδες» και «Δύο σελίδες με εξώφυλλο» σε τηλέφωνο, χρήσιμες σε οριζόντιο προσανατολισμό. Στα tablet είναι πάντα διαθέσιμες.</string>
+    <string name="home_properties_in_menu">Ιδιότητες εγγράφου στο μενού</string>
+    <string name="home_properties_in_menu_body">Το μενού ⋮ ενός εγγράφου περιλαμβάνει τις Ιδιότητες εγγράφου: όνομα, μέγεθος και θέση αρχείου, τίτλο, συντάκτη και άλλες λεπτομέρειες, έκδοση PDF, μέγεθος σελίδας και ασφάλεια.</string>
+    <string name="home_scan_folder">Φάκελος σαρώσεων</string>
+    <!-- %1$s: a folder's name, or home_scan_folder_downloads -->
+    <string name="home_scan_folder_body">Οι νέες σαρώσεις αποθηκεύονται στο %1$s.</string>
+    <string name="home_scan_folder_downloads">Λήψεις</string>
+    <string name="home_scan_folder_reset">Αποθήκευση σαρώσεων στις Λήψεις</string>
+
+    <!-- Settings: About PdfCraft -->
+    <string name="home_section_about">Σχετικά</string>
+    <!-- %1$s is the app's version, %2$s the engine's version -->
+    <string name="home_version">Έκδοση %1$s (μηχανή %2$s)</string>
+    <string name="home_version_copied">Η έκδοση αντιγράφηκε</string>
+    <string name="home_section_legal">Νομικά</string>
+    <!-- Also the title of the licences screen -->
+    <string name="home_licences">Άδειες χρήσης ανοιχτού κώδικα</string>
+    <string name="home_source_code">Πηγαίος κώδικας</string>
+    <string name="home_engine">Μηχανή PdfCraft</string>
+    <!-- Keep the licence names (MIT, Apache-2.0) and the trademark notice -->
+    <string name="home_legal_notice">Το PdfCraft για Android βασίζεται στη μηχανή Rust του PdfCraft. MIT OR Apache-2.0. Το PdfCraft δεν συνδέεται με την Adobe· το Acrobat είναι εμπορικό σήμα της Adobe Inc.</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">Συμπίεση</string>
+    <string name="tools_compression_level">Επίπεδο συμπίεσης:</string>
+    <string name="tools_compress_high">Υψηλή συμπίεση</string>
+    <string name="tools_compress_high_desc">Το μικρότερο αρχείο, με πιο θολές εικόνες</string>
+    <string name="tools_compress_medium">Μέτρια συμπίεση</string>
+    <string name="tools_compress_medium_desc">Ισορροπία ανάμεσα στο μέγεθος αρχείου και την ποιότητα</string>
+    <string name="tools_compress_low">Χαμηλή συμπίεση</string>
+    <string name="tools_compress_low_desc">Μεγαλύτερο αρχείο, με πιο ευκρινείς εικόνες</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">Σχετικά με τους κωδικούς πρόσβασης</string>
+    <string name="tools_protect_intro">Αποθηκεύεται ένα προστατευμένο αντίγραφο αυτού του αρχείου.</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_new_password">Νέος κωδικός πρόσβασης *</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_repeat_password">Επαναλάβετε τον κωδικό πρόσβασης *</string>
+    <string name="tools_password_rule">Χρησιμοποιήστε 6 έως 128 χαρακτήρες: γράμματα, αριθμούς και σύμβολα, χωρίς κενά.</string>
+    <string name="tools_password_mismatch">Οι κωδικοί πρόσβασης δεν ταιριάζουν.</string>
+    <!-- "Remove password" is the name of a command in the viewer -->
+    <string name="tools_about_passwords_body">Το αντίγραφο κρυπτογραφείται με AES-256. Φυλάξτε τον κωδικό πρόσβασης με ασφάλεια: δεν είναι δυνατή η ανάκτησή του. Για να αφαιρέσετε τον κωδικό αργότερα, ανοίξτε το αντίγραφο με αυτόν και επιλέξτε «Αφαίρεση κωδικού πρόσβασης».</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">Εξαγωγή</string>
+    <!-- Tab: export as an office document -->
+    <string name="tools_export_document">Έγγραφο</string>
+    <!-- Tab: export each page as a picture -->
+    <string name="tools_export_image">Εικόνα</string>
+    <string name="tools_export_not_allowed">Οι ρυθμίσεις ασφάλειας αυτού του εγγράφου δεν επιτρέπουν την εξαγωγή του κειμένου του. Αντί αυτού, εξαγάγετε τις σελίδες του ως εικόνες.</string>
+    <!-- File formats: product and format names, usually left as they are -->
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">Μορφή εμπλουτισμένου κειμένου (rtf)</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">Επιλέξτε αρχεία για δημιουργία PDF</string>
+    <string name="tools_browse_files">Περιήγηση στα αρχεία</string>
+    <string name="tools_or_make_new">Ή δημιουργήστε ένα νέο</string>
+    <string name="tools_scan_document">Σάρωση εγγράφου</string>
+
+    <!-- Tool screens: Combine files -->
+    <!-- Title once two or more files are chosen -->
+    <plurals name="tools_file_count">
+        <item quantity="one">%d αρχείο</item>
+        <item quantity="other">%d αρχεία</item>
+    </plurals>
+    <string name="tools_add_files">Προσθήκη αρχείων</string>
+    <string name="tools_combine_too_many">Αφαιρέστε ορισμένα αρχεία: μπορούν να συνδυαστούν έως και 12.</string>
+    <string name="tools_drag_to_reorder">Σύρετε για αλλαγή σειράς</string>
+    <!-- Accessibility label; %1$s is the file name -->
+    <string name="tools_remove_file">Αφαίρεση του %1$s</string>
+    <string name="tools_file_removed">Το αρχείο αφαιρέθηκε</string>
+    <string name="tools_combine_as_pdf">Συνδυασμός ως PDF</string>
+    <string name="tools_combine_name_title">Ονομασία του συνδυασμένου αρχείου</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">Όλες οι σελίδες</string>
+    <string name="tools_current_page">Τρέχουσα σελίδα</string>
+    <string name="tools_previous_page">Προηγούμενη σελίδα</string>
+    <string name="tools_next_page">Επόμενη σελίδα</string>
+    <!-- %1$d is the page number -->
+    <string name="tools_page_number">Σελίδα %1$d</string>
+    <!-- Verb: put the crop back to the whole page -->
+    <string name="tools_reset">Επαναφορά</string>
+    <!-- Verb (button) and the title of the scan's crop screen -->
+    <string name="tools_crop">Περικοπή</string>
+    <string name="tools_auto_detect">Αυτόματος εντοπισμός</string>
+    <string name="tools_no_crop">Χωρίς περικοπή</string>
+
+    <!-- Tool screens: Scan -->
+    <!-- %1$d is the page shown, %2$d the number of pages -->
+    <string name="tools_page_of">Σελίδα %1$d από %2$d</string>
+    <string name="tools_save_pdf">Αποθήκευση PDF</string>
+    <!-- Accessibility label of the new file's name; %1$s is the name -->
+    <string name="tools_scan_name_description">Όνομα αρχείου: %1$s. Αλλαγή</string>
+    <string name="tools_scan_empty">Τραβήξτε φωτογραφία κάθε σελίδας</string>
+    <string name="tools_add_page">Προσθήκη σελίδας</string>
+    <!-- Verb: take this page's photo again -->
+    <string name="tools_retake">Νέα λήψη</string>
+    <!-- Looks a scanned page can have -->
+    <string name="tools_filter_original">Αρχικό</string>
+    <string name="tools_filter_auto_colour">Αυτόματο χρώμα</string>
+    <string name="tools_filter_grayscale">Κλίμακα του γκρι</string>
+    <string name="tools_filter_whiteboard">Πίνακας</string>
+    <string name="tools_filter_light_text">Ανοιχτόχρωμο κείμενο</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <!-- Verb: go on without entering a name -->
+    <string name="root_skip">Παράλειψη</string>
+    <string name="root_author_prompt_body">Προσθέστε ένα όνομα για να φαίνεται ποιος έγραψε κάθε σχόλιο. Μπορείτε να το αλλάξετε αργότερα στις Προτιμήσεις.</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">Το αρχείο είναι μόνο για ανάγνωση</string>
+    <!-- Verb: throw the changes away -->
+    <string name="root_discard">Απόρριψη</string>
+    <!-- %1$s is the file name -->
+    <string name="root_read_only_body">Δεν είναι δυνατή η αποθήκευση των αλλαγών σας στο %1$s στη θέση του αρχείου. Αποθηκεύστε ένα αντίγραφο για να τις διατηρήσετε.</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">Άνοιγμα ιστοσελίδας</string>
+    <!-- %1$s is the web site's address -->
+    <string name="root_open_link_body">Θέλετε να ανοίξετε τη σελίδα στη διεύθυνση %1$s;</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">Διαγραφή όλων των σελιδοδεικτών;</string>
+    <string name="root_delete_all">Διαγραφή όλων</string>
+    <string name="root_delete_bookmarks_body">Όλοι οι σελιδοδείκτες αυτού του εγγράφου αφαιρούνται.</string>
+    <string name="root_reading_mode_title">Λειτουργία ανάγνωσης</string>
+    <!-- "Continuous", "Single page" and "View settings" are names shown in the viewer -->
+    <string name="root_reading_mode_body">Τα εργαλεία λειτουργούν πάνω στην ίδια τη σελίδα. Επιλέξτε «Συνεχής» ή «Μία σελίδα» στις Ρυθμίσεις προβολής για να χρησιμοποιήσετε αυτήν τη λειτουργία.</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">Εισαγάγετε τον κωδικό πρόσβασης</string>
+    <!-- %1$s is the file name (shown in italics) -->
+    <string name="root_password_body">Το %1$s είναι προστατευμένο. Εισαγάγετε τον κωδικό πρόσβασης για να ανοίξετε το έγγραφο.</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft (μηχανή και εφαρμογή)</string>
+    <string name="root_licence_pdfcraft_terms">MIT OR Apache-2.0, από τον storytold και τους συνεισφέροντες</string>
+    <string name="root_licence_lucide">Εικονίδια Lucide</string>
+    <string name="root_licence_inter">Γραμματοσειρά Inter</string>
+    <string name="root_licence_dancing_script">Γραμματοσειρά Dancing Script (χειρόγραφες υπογραφές)</string>
+    <string name="root_licence_foxit">Γραμματοσειρές Foxit (για PDF που δεν ενσωματώνουν τις τυπικές γραμματοσειρές τους)</string>
+    <string name="root_licence_cmaps">Πόροι Adobe CMap (για ανάγνωση PDF στα κινεζικά, ιαπωνικά και κορεατικά)</string>
+    <string name="root_licence_ocrs">Μοντέλα αναγνώρισης κειμένου (ocrs)</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0, Robert Knight· εκπαιδεύτηκε με το HierText</string>
+    <string name="root_licence_rust">hayro, lopdf, boa και οι υπόλοιπες εξαρτήσεις Rust της μηχανής</string>
+    <string name="root_licence_rust_terms">MIT, Apache-2.0 και συμβατές άδειες· δείτε το NOTICE στον πηγαίο κώδικα</string>
+
+    <!-- Shared controls -->
+    <!-- Accessibility label of the area behind a bottom sheet -->
+    <string name="ui_close_sheet">Κλείσιμο κάτω φύλλου</string>
+    <string name="ui_show_password">Εμφάνιση κωδικού πρόσβασης</string>
+    <string name="ui_hide_password">Απόκρυψη κωδικού πρόσβασης</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer: bars, page overlays, Read aloud, voice comments, Organize pages -->
+    <!-- ================================================================== -->
+    <!-- Viewer: the bottom quick toolbar's shortcut chips -->
+    <string name="viewer_star_file">Προσθήκη αστεριού σε αυτό το αρχείο</string>
+    <string name="viewer_unstar_file">Αφαίρεση αστεριού από αυτό το αρχείο</string>
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <!-- Translator note: what Undo and Redo would take back while drawing; shown after "Undo" / "Redo" (viewer_undo_named). -->
+    <string name="viewer_undo_drawing">Σχέδιο</string>
+    <!-- Translator note: accessibility label of the Undo button that opens a small Undo / Redo menu. -->
+    <string name="viewer_undo_or_redo">Αναίρεση ή επανάληψη</string>
+    <!-- Translator note: %1$s is what would be undone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_undo_named">Αναίρεση: %1$s</string>
+    <!-- Translator note: %1$s is what would be redone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_redo_named">Επανάληψη: %1$s</string>
+    <string name="viewer_find_in_document">Εύρεση στο έγγραφο</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <!-- Translator note: accessibility label of the arrow that closes Find. -->
+    <string name="viewer_collapse">Σύμπτυξη</string>
+    <!-- Translator note: go to the previous search result. -->
+    <string name="viewer_find_previous">Προηγούμενο</string>
+    <!-- Translator note: go to the next search result. -->
+    <string name="viewer_find_next">Επόμενο</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <string name="viewer_show_shortcuts">Εμφάνιση συντομεύσεων</string>
+    <string name="viewer_hide_shortcuts">Απόκρυψη συντομεύσεων</string>
+    <!-- Translator note: accessibility label of the button that picks a tool's colour. -->
+    <string name="viewer_colour">Χρώμα</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">Σύρετε πάνω στο κείμενο για να το επισημάνετε</string>
+    <string name="viewer_hint_underline">Σύρετε πάνω στο κείμενο για να το υπογραμμίσετε</string>
+    <string name="viewer_hint_strikethrough">Σύρετε πάνω στο κείμενο για να το διαγράψετε με γραμμή</string>
+    <string name="viewer_hint_draw">Σχεδιάστε με ένα δάχτυλο, κάντε κύλιση με δύο</string>
+    <string name="viewer_hint_comment">Πατήστε στο σημείο όπου θα προστεθεί το σχόλιο</string>
+    <string name="viewer_hint_text">Πατήστε για προσθήκη κειμένου</string>
+    <string name="viewer_hint_fill_sign">Πατήστε στο σημείο όπου θέλετε να συμπληρώσετε κείμενο</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">Προσθήκη εικόνας</string>
+    <string name="viewer_image_from_photos">Από τις φωτογραφίες</string>
+    <string name="viewer_image_from_camera">Από την κάμερα</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <!-- Translator note: accessibility label of the X that closes the banner. -->
+    <string name="viewer_close">Κλείσιμο</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <!-- Translator note: %1$d is the current page number, %2$d the number of pages. -->
+    <string name="viewer_page_of">Σελίδα %1$d από %2$d</string>
+    <!-- Under the page number in the box shown while the scrubber is dragged: "of 42" -->
+    <string name="viewer_scrub_of">από %1$d</string>
+    <string name="viewer_go_to_page">Μετάβαση στη σελίδα</string>
+    <!-- Translator note: the range of page numbers that can be entered; %1$d is the last page. -->
+    <string name="viewer_go_to_page_range">1 - %1$d</string>
+    <string name="viewer_enter_page_number">Εισαγάγετε αριθμό σελίδας</string>
+    <!-- Translator note: link back to the page the last jump came from; %1$d is its number. -->
+    <string name="viewer_back_to_page">Επιστροφή στη σελίδα %1$d</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">Προσθήκη σχολίου</string>
+    <string name="viewer_strikethrough">Διαγράμμιση</string>
+    <string name="viewer_edit_text">Επεξεργασία κειμένου</string>
+    <string name="viewer_zoom_in">Μεγέθυνση</string>
+    <string name="viewer_zoom_out">Σμίκρυνση</string>
+    <string name="viewer_search_count">%1$d από %2$d</string>
+    <string name="viewer_read_from_here">Έναρξη ανάγνωσης από εδώ</string>
+    <string name="viewer_copy_text">Αντιγραφή κειμένου</string>
+    <!-- Translator note: accessibility labels of the two handles at the ends of selected text. -->
+    <string name="viewer_selection_start">Αρχή επιλογής</string>
+    <string name="viewer_selection_end">Τέλος επιλογής</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">Σύνταξη σημείωσης</string>
+    <string name="viewer_write_reply">Σύνταξη απάντησης</string>
+    <!-- Translator note: placeholder in the box where text is typed onto the page. -->
+    <string name="viewer_add_text">Προσθήκη κειμένου</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">Τσιμπήστε ή πατήστε δύο φορές για μεγέθυνση του κειμένου.</string>
+    <string name="viewer_reading_no_text">Δεν υπάρχει κείμενο σε αυτήν τη σελίδα για αναδιάταξη.</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">Η εκφώνηση χρειάζεται φωνή μετατροπής κειμένου σε ομιλία σε αυτό το τηλέφωνο.</string>
+    <string name="read_aloud_open_player">Άνοιγμα του προγράμματος αναπαραγωγής</string>
+    <string name="read_aloud_close_player">Κλείσιμο του προγράμματος αναπαραγωγής</string>
+    <string name="read_aloud_read_again">Επανάληψη ανάγνωσης</string>
+    <string name="read_aloud_back_15">Πίσω 15 δευτερόλεπτα</string>
+    <string name="read_aloud_forward_15">Μπροστά 15 δευτερόλεπτα</string>
+    <!-- Translator note: opens the choice of the language the voice reads in. -->
+    <string name="read_aloud_voice">Φωνή</string>
+    <string name="read_aloud_choose_language">Επιλογή γλώσσας</string>
+    <string name="read_aloud_voice_settings">Ρυθμίσεις φωνής</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">Εγγραφή φωνητικού σχολίου</string>
+    <string name="voice_mic_failed">Δεν ήταν δυνατή η ενεργοποίηση του μικροφώνου. Ενδέχεται να το χρησιμοποιεί κάποια άλλη εφαρμογή.</string>
+    <string name="voice_nothing_recorded">Δεν έγινε εγγραφή.</string>
+    <string name="voice_limit_warning">Η εγγραφή σταματά στα 30 λεπτά.</string>
+    <string name="voice_recording">Γίνεται εγγραφή…</string>
+    <string name="voice_playing">Γίνεται αναπαραγωγή…</string>
+    <string name="voice_listen_first">Ακούστε την εγγραφή σας πριν τη δημοσιεύσετε</string>
+    <string name="voice_stop_recording">Διακοπή εγγραφής</string>
+    <string name="voice_record_again">Επανάληψη εγγραφής</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">Δεν είναι δυνατή η αναπαραγωγή αυτής της εγγραφής.</string>
+    <string name="voice_play_audio">Αναπαραγωγή ήχου</string>
+    <!-- Translator note: the type of a comment as comment lists name it. -->
+    <string name="voice_comment_kind">Φωνητικό σχόλιο</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">Να χρησιμοποιηθεί το μικρόφωνο;</string>
+    <string name="voice_mic_rationale">Το PdfCraft χρειάζεται το μικρόφωνο για την εγγραφή φωνητικών σχολίων. Μπορείτε να επιτρέψετε την πρόσβαση στις ρυθμίσεις της εφαρμογής.</string>
+    <string name="voice_open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="voice_not_now">Όχι τώρα</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">Σελίδες</string>
+    <string name="pages_select">Επιλογή σελίδων</string>
+    <!-- Translator note: the title while organizing; %1$d is how many pages are ticked. -->
+    <plurals name="pages_selected_count">
+        <item quantity="one">Επιλεγμένες: %1$d</item>
+        <item quantity="other">Επιλεγμένες: %1$d</item>
+    </plurals>
+    <!-- Translator note: accessibility label of a page's thumbnail; %1$d is its number. -->
+    <string name="pages_page">Σελίδα %1$d</string>
+    <string name="pages_insert_page">Εισαγωγή σελίδας</string>
+    <string name="pages_extract">Εξαγωγή</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the left. Keep it short. -->
+    <string name="pages_rotate_left">Αριστερά</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the right. Keep it short. -->
+    <string name="pages_rotate_right">Δεξιά</string>
+
+    <!-- Pages: Insert sheet (where the new pages go, and what they are) -->
+    <string name="pages_insert">Εισαγωγή</string>
+    <string name="pages_at_start">Στην αρχή</string>
+    <string name="pages_at_end">Στο τέλος</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_after_page">Μετά τη σελίδα %1$d</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_before_page">Πριν από τη σελίδα %1$d</string>
+    <string name="pages_blank_page">Κενή σελίδα</string>
+    <string name="pages_from_file">Από άλλο αρχείο</string>
+    <string name="pages_from_scan">Από σάρωση</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer's sheets: More, comments, lists, page menu, digital signatures -->
+    <!-- ================================================================== -->
+    <!-- Digital signatures: placing the signature box on a page -->
+    <string name="sign_place_hint">Σύρετε για να σχεδιάσετε πλαίσιο στο σημείο της υπογραφής</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">Ψηφιακό αναγνωριστικό</string>
+    <!-- Translator note: .p12 and .pfx are file extensions; keep them as they are -->
+    <string name="sign_no_id">Δεν έχετε ακόμα ψηφιακό αναγνωριστικό. Προσθέστε το αρχείο .p12 ή .pfx που σας δόθηκε ή δημιουργήστε ένα δικό σας.</string>
+    <string name="sign_add_id_file">Προσθήκη αρχείου ψηφιακού αναγνωριστικού</string>
+    <!-- Translator note: both a button and the title of the screen it opens -->
+    <string name="sign_create_id">Δημιουργία ψηφιακού αναγνωριστικού</string>
+    <string name="sign_section_appearance">Εμφάνιση</string>
+    <!-- Translator note: how the signature looks: only the signer's name and the date -->
+    <string name="sign_look_name">Μόνο όνομα</string>
+    <!-- Translator note: how the signature looks: the signer's name typed in a script font -->
+    <string name="sign_look_typed">Πληκτρολογημένο όνομα</string>
+    <!-- Translator note: how the signature looks: the signature the reader drew in Fill & Sign -->
+    <string name="sign_look_drawn">Η υπογραφή μου</string>
+    <string name="sign_look_name_about">Το όνομά σας και η ημερομηνία στο πλαίσιο.</string>
+    <string name="sign_look_typed_about">Το όνομά σας με γραμματοσειρά χειρόγραφου, μαζί με το όνομα και την ημερομηνία δίπλα του.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_about">Η αποθηκευμένη υπογραφή σας από το εργαλείο «Συμπλήρωση και υπογραφή», μαζί με το όνομα και την ημερομηνία δίπλα της.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_missing">Δημιουργήστε πρώτα μια υπογραφή με το εργαλείο «Συμπλήρωση και υπογραφή».</string>
+    <string name="sign_section_reason">Αιτιολογία (προαιρετικό)</string>
+    <string name="sign_reason_hint">Για παράδειγμα: Εγκρίνω αυτό το έγγραφο</string>
+    <string name="sign_section_location">Τοποθεσία (προαιρετικό)</string>
+    <string name="sign_location_hint">Πόλη ή τοποθεσία</string>
+    <!-- Translator note: %1$s is the name on the digital ID -->
+    <string name="sign_section_password">Κωδικός πρόσβασης για το %1$s</string>
+    <!-- Translator note: the hint in the password field, and the title of the dialog asking for the password of a digital ID file being added -->
+    <string name="sign_id_password">Κωδικός πρόσβασης ψηφιακού αναγνωριστικού</string>
+    <string name="sign_saves_note">Η υπογραφή αποθηκεύει το έγγραφο. Όποιος το ανοίξει μπορεί να ελέγξει αν έχει αλλάξει από τότε· οι αλλαγές που έγιναν μετά την υπογραφή εμφανίζονται μαζί με αυτήν.</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_expired">Αυτό το ψηφιακό αναγνωριστικό έληξε στις %1$s.</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_not_yet_valid">Αυτό το ψηφιακό αναγνωριστικό δεν ισχύει πριν από τις %1$s.</string>
+    <string name="sign_id_self_signed">Αυτοϋπογεγραμμένο</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_id_issued_by">Εκδόθηκε από τον/την %1$s</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_valid_until">Ισχύει έως %1$s</string>
+    <!-- Translator note: accessibility label of the delete button. %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_description">Αφαίρεση του ψηφιακού αναγνωριστικού του/της %1$s</string>
+    <string name="sign_remove_id_title">Να αφαιρεθεί το ψηφιακό αναγνωριστικό;</string>
+    <string name="sign_remove">Αφαίρεση</string>
+    <!-- Translator note: %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_message">Το ψηφιακό αναγνωριστικό του/της %1$s αφαιρείται από το PdfCraft. Τα έγγραφα που έχουν ήδη υπογραφεί με αυτό διατηρούν τις υπογραφές τους.</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">Προσθήκη</string>
+    <!-- Translator note: %1$s is the file's name -->
+    <string name="sign_id_password_prompt">Εισαγάγετε τον κωδικό πρόσβασης που προστατεύει το %1$s.</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">Ένα ψηφιακό αναγνωριστικό που δημιουργείται εδώ είναι αυτοϋπογεγραμμένο: σε ένα έγγραφο που υπογράφετε με αυτό εμφανίζεται κάθε αλλαγή που γίνεται μετά την υπογραφή, αλλά κανείς άλλος δεν εγγυάται ότι είστε εσείς. Για αυτόν τον σκοπό, χρησιμοποιήστε το αρχείο αναγνωριστικού που σας παρέχει ένας οργανισμός ή μια αρχή πιστοποίησης.</string>
+    <string name="sign_section_name">Όνομα</string>
+    <string name="sign_section_email">Email (προαιρετικό)</string>
+    <!-- Translator note: an example email address shown in the empty field -->
+    <string name="sign_email_hint">name@example.com</string>
+    <string name="sign_section_organisation">Οργανισμός (προαιρετικό)</string>
+    <string name="sign_organisation_hint">Εταιρεία ή οργανισμός</string>
+    <string name="sign_password_hint">Τουλάχιστον 8 χαρακτήρες</string>
+    <string name="sign_password_again">Επαναλάβετε τον κωδικό πρόσβασης</string>
+    <string name="sign_password_short">Ο κωδικός πρόσβασης πρέπει να έχει τουλάχιστον 8 χαρακτήρες.</string>
+    <string name="sign_password_mismatch">Οι κωδικοί πρόσβασης δεν ταιριάζουν.</string>
+    <string name="sign_password_note">Το PdfCraft δεν αποθηκεύει τον κωδικό πρόσβασης και δεν μπορεί να τον ανακτήσει: τον πληκτρολογείτε κάθε φορά που υπογράφετε.</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">Προσθήκη της υπογραφής σας</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">Υπογραφές</string>
+    <string name="sign_none">Αυτό το έγγραφο δεν έχει υπογραφές.</string>
+    <string name="sign_unknown_signer">Άγνωστος υπογράφων</string>
+    <string name="sign_empty_field">Κενό πεδίο υπογραφής</string>
+    <!-- Translator note: a certifying signature, one that says which changes the document still allows -->
+    <string name="sign_certified">Πιστοποιημένο</string>
+    <string name="sign_add_signature">Προσθήκη ψηφιακής υπογραφής</string>
+    <string name="sign_status_unsigned">Δεν έχει υπογραφεί ακόμα</string>
+    <string name="sign_status_valid">Έγκυρη</string>
+    <string name="sign_status_invalid">Μη έγκυρη</string>
+    <!-- Translator note: the signature is intact, but the signer isn't among the trusted ones -->
+    <string name="sign_status_unknown">Ο υπογράφων δεν έχει επαληθευτεί</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <!-- Translator note: %1$s is the reason the signer gave -->
+    <string name="sign_detail_reason">Αιτιολογία: %1$s</string>
+    <!-- Translator note: %1$s is the place the signer gave -->
+    <string name="sign_detail_location">Τοποθεσία: %1$s</string>
+    <string name="sign_detail_cert_self_signed">Πιστοποιητικό: αυτοϋπογεγραμμένο</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_detail_cert_issued_by">Πιστοποιητικό: εκδόθηκε από τον/την %1$s</string>
+    <!-- Translator note: %1$s is the date the certificate stops being valid -->
+    <string name="sign_detail_valid_until">Ισχύει έως: %1$s</string>
+    <string name="sign_detail_certified_no_changes">Πιστοποιημένο: δεν επιτρέπονται αλλαγές</string>
+    <string name="sign_detail_certified_forms">Πιστοποιημένο: επιτρέπεται η συμπλήρωση φορμών</string>
+    <string name="sign_detail_certified_comments">Πιστοποιημένο: επιτρέπονται η συμπλήρωση φορμών και τα σχόλια</string>
+    <string name="sign_detail_changes_none">Αλλαγές από την υπογραφή: καμία</string>
+    <string name="sign_detail_changes_allowed">Αλλαγές από την υπογραφή: επιτρέπονται</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_allowed_list">Αλλαγές από την υπογραφή: επιτρέπονται (%1$s)</string>
+    <string name="sign_detail_changes_disallowed">Αλλαγές από την υπογραφή: υπάρχουν μη επιτρεπόμενες</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_disallowed_list">Αλλαγές από την υπογραφή: υπάρχουν μη επιτρεπόμενες (%1$s)</string>
+    <string name="sign_field_unsigned">Κανείς δεν έχει υπογράψει ακόμα αυτό το πεδίο.</string>
+    <!-- Translator note: a button that shows the signature on its page -->
+    <string name="sign_go_to">Μετάβαση</string>
+    <string name="sign_stop_trusting">Διακοπή εμπιστοσύνης</string>
+    <string name="sign_trust">Εμπιστοσύνη σε αυτόν τον υπογράφοντα</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">Αποθηκευμένο σε αυτήν τη συσκευή</string>
+    <!-- Translator note: the file can't be changed -->
+    <string name="sheet_read_only">Μόνο για ανάγνωση</string>
+    <string name="sheet_print">Εκτύπωση</string>
+    <string name="sheet_add_star">Προσθήκη αστεριού</string>
+    <string name="sheet_remove_star">Αφαίρεση αστεριού</string>
+    <string name="sheet_view_settings">Ρυθμίσεις προβολής</string>
+    <string name="sheet_pages">Σελίδες</string>
+    <string name="sheet_attachments">Συνημμένα</string>
+    <string name="sheet_bookmarks_contents">Σελιδοδείκτες και πίνακας περιεχομένων</string>
+    <string name="sheet_comment_list">Λίστα σχολίων</string>
+    <string name="sheet_add_bookmark">Προσθήκη σελιδοδείκτη</string>
+    <string name="sheet_remove_bookmark">Αφαίρεση σελιδοδείκτη</string>
+    <string name="sheet_export_as">Εξαγωγή ως...</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_undo_action">Αναίρεση: %1$s</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_redo_action">Επανάληψη: %1$s</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">Συνεχής</string>
+    <string name="sheet_single_page">Μία σελίδα</string>
+    <string name="sheet_two_pages">Δύο σελίδες</string>
+    <string name="sheet_two_pages_cover">Δύο σελίδες με εξώφυλλο</string>
+    <string name="sheet_properties">Ιδιότητες εγγράφου</string>
+    <string name="props_section_file">Αρχείο</string>
+    <string name="props_section_description">Περιγραφή</string>
+    <string name="props_section_advanced">Για προχωρημένους</string>
+    <string name="props_section_security">Ασφάλεια</string>
+    <string name="props_section_custom">Προσαρμοσμένο</string>
+    <string name="props_name">Όνομα</string>
+    <string name="props_size">Μέγεθος</string>
+    <string name="props_location">Τοποθεσία</string>
+    <string name="props_modified">Τροποποιήθηκε</string>
+    <string name="props_title">Τίτλος</string>
+    <string name="props_author">Συντάκτης</string>
+    <string name="props_subject">Θέμα</string>
+    <string name="props_keywords">Λέξεις-κλειδιά</string>
+    <string name="props_creator">Εφαρμογή</string>
+    <string name="props_producer">Παραγωγός PDF</string>
+    <string name="props_pdf_created">Δημιουργία PDF</string>
+    <string name="props_pdf_modified">Τροποποίηση PDF</string>
+    <string name="props_version">Έκδοση PDF</string>
+    <string name="props_pages">Σελίδες</string>
+    <string name="props_page_size">Μέγεθος σελίδας</string>
+    <!-- %1$s: a page size, such as 210 × 297 mm -->
+    <string name="props_page_size_mixed">%1$s (οι σελίδες έχουν διαφορετικά μεγέθη)</string>
+    <string name="props_tagged">PDF με ετικέτες</string>
+    <string name="props_password">Προστασία με κωδικό πρόσβασης</string>
+    <string name="props_printing">Εκτύπωση</string>
+    <string name="props_copying">Αντιγραφή κειμένου και εικόνων</string>
+    <string name="props_commenting">Σχολιασμός</string>
+    <string name="props_form_filling">Συμπλήρωση φορμών</string>
+    <string name="props_assembly">Οργάνωση σελίδων</string>
+    <string name="props_yes">Ναι</string>
+    <string name="props_no">Όχι</string>
+    <string name="props_allowed">Επιτρέπεται</string>
+    <string name="props_not_allowed">Δεν επιτρέπεται</string>
+    <string name="sheet_reading_mode">Λειτουργία ανάγνωσης</string>
+    <string name="sheet_night_mode">Νυχτερινή λειτουργία</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <!-- Translator note: the tab with the document's table of contents -->
+    <string name="sheet_tab_contents">Περιεχόμενα</string>
+    <!-- Translator note: the tab with the reader's own bookmarks -->
+    <string name="sheet_tab_bookmarks">Σελιδοδείκτες</string>
+    <string name="sheet_no_contents">Αυτό το έγγραφο δεν έχει πίνακα περιεχομένων.</string>
+    <string name="sheet_up_level">Μετάβαση ένα επίπεδο πάνω</string>
+    <!-- Translator note: accessibility label. %1$s is the title of an entry in the table of contents -->
+    <string name="sheet_expand_entry">Ανάπτυξη του %1$s</string>
+    <string name="sheet_bookmarks_empty">Οι σελιδοδείκτες σας θα εμφανίζονται εδώ.</string>
+    <string name="sheet_add_a_bookmark">Προσθήκη σελιδοδείκτη</string>
+    <string name="sheet_bookmark_name_invalid">Δεν είναι δυνατή η χρήση αυτού του ονόματος.</string>
+    <!-- Translator note: %1$s is the bookmark's name -->
+    <string name="sheet_bookmark_removed">Ο σελιδοδείκτης «%1$s» αφαιρέθηκε</string>
+    <string name="sheet_delete_all">Διαγραφή όλων</string>
+    <!-- Translator note: %1$d is a page number -->
+    <string name="sheet_page">Σελίδα %1$d</string>
+
+    <!-- Viewer sheets: More tools -->
+    <string name="sheet_customize_toolbar">Προσαρμογή γραμμής εργαλείων</string>
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">%1$d byte</item>
+        <item quantity="other">%1$d byte</item>
+    </plurals>
+    <!-- Translator note: %1$.1f is a number with one decimal; KB is kilobytes -->
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <!-- Translator note: %1$.1f is a number with one decimal; MB is megabytes -->
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">Σχόλια</string>
+    <string name="comments_none">Δεν υπάρχουν σχόλια</string>
+    <!-- Translator note: replies aren't counted; a thread is a comment with its replies -->
+    <plurals name="comments_threads">
+        <item quantity="one">%1$d νήμα σχολίων</item>
+        <item quantity="other">%1$d νήματα σχολίων</item>
+    </plurals>
+    <!-- Translator note: accessibility labels of a page's fold button -->
+    <string name="comments_expand">Ανάπτυξη</string>
+    <string name="comments_collapse">Σύμπτυξη</string>
+    <string name="comments_copy_text">Αντιγραφή κειμένου</string>
+    <string name="comments_edit">Επεξεργασία σχολίου</string>
+    <!-- Translator note: adds text to a comment that has none -->
+    <string name="comments_add">Προσθήκη σχολίου</string>
+    <!-- Translator note: the author shown for a comment without one -->
+    <string name="comments_guest">Επισκέπτης</string>
+    <string name="comments_options">Επιλογές σχολίων</string>
+    <!-- Translator note: a button under a comment thread -->
+    <string name="comments_reply">Απάντηση</string>
+    <!-- Translator note: the hint in the empty reply box -->
+    <string name="comments_reply_hint">Απάντηση</string>
+    <!-- Translator note: accessibility label of the commenter's picture -->
+    <string name="comments_avatar">Εικόνα προφίλ</string>
+    <string name="comments_empty_title">Ξεκινήστε</string>
+    <string name="comments_empty_body">Τα σχόλια που προσθέτετε με τα εργαλεία σχολιασμού θα εμφανίζονται εδώ.</string>
+
+    <!-- Comment List: what a comment did, in italics under its author -->
+    <string name="comments_action_highlighted">Επισημάνθηκε</string>
+    <string name="comments_action_underlined">Υπογραμμίστηκε</string>
+    <string name="comments_action_struck_out">Το κείμενο διαγράφηκε με γραμμή</string>
+    <string name="comments_action_freehand">Έγινε σχεδίαση με ελεύθερο χέρι</string>
+    <string name="comments_action_arrow">Σχεδιάστηκε βέλος</string>
+    <string name="comments_action_line">Σχεδιάστηκε γραμμή</string>
+    <string name="comments_action_rectangle">Σχεδιάστηκε ορθογώνιο</string>
+    <string name="comments_action_oval">Σχεδιάστηκε έλλειψη</string>
+    <string name="comments_action_cloud">Σχεδιάστηκε σύννεφο</string>
+    <string name="comments_action_polygon">Σχεδιάστηκε πολύγωνο</string>
+    <string name="comments_action_joined_lines">Σχεδιάστηκαν ενωμένες γραμμές</string>
+    <string name="comments_action_stamp">Προστέθηκε σφραγίδα στη σελίδα</string>
+    <string name="comments_action_note">Προστέθηκε σημείωση</string>
+    <string name="comments_action_callout">Προστέθηκε επεξηγηματικό πλαίσιο</string>
+    <string name="comments_action_text_box">Προστέθηκε πλαίσιο κειμένου</string>
+    <string name="comments_action_replacement">Προτάθηκε αντικατάσταση</string>
+    <string name="comments_action_insertion">Προτάθηκε εισαγωγή</string>
+    <string name="comments_action_voice">Ηχογραφήθηκε φωνητική σημείωση</string>
+    <string name="comments_action_other">Έγινε σχολιασμός</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">Προηγούμενο σχόλιο</string>
+    <string name="comments_next">Επόμενο σχόλιο</string>
+    <!-- Translator note: which comment thread is shown: %1$d is its number, %2$d how many there are -->
+    <string name="comments_position">%1$d από %2$d</string>
+    <string name="comments_opacity">Αδιαφάνεια</string>
+    <string name="comments_line_thickness">Πάχος γραμμής</string>
+
+    <!-- Comment panel: moving a selected comment (accessibility labels) -->
+    <string name="comments_move">Μετακίνηση σχολίου</string>
+    <string name="comments_resize">Αλλαγή μεγέθους σχολίου</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Translator note: the list style with no bullets or numbers -->
+    <string name="lists_none">Καμία</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">Προσθήκη σχολίου</string>
+    <string name="page_menu_add_text">Προσθήκη κειμένου</string>
+    <string name="page_menu_add_image">Προσθήκη εικόνας</string>
+
+    <!-- ================================================================== -->
+    <!-- Editing tools: Edit PDF, Fill &amp; Sign, comment tools, the quick toolbar, forms -->
+    <!-- ================================================================== -->
+    <!-- Bottom toolbar: short tool names under the icons (keep them short; two lines at most) -->
+    <!-- Note: the Set password tool's short name on the toolbar -->
+    <string name="toolbar_label_password">Κωδικός</string>
+    <string name="toolbar_label_combine">Συνδυασμός</string>
+    <string name="toolbar_label_compress">Συμπίεση</string>
+    <string name="toolbar_label_organize">Οργάνωση</string>
+    <string name="toolbar_label_crop">Περικοπή</string>
+    <!-- Note: the Recognize text tool's short name on the toolbar -->
+    <string name="toolbar_label_recognize">Αναγνώριση</string>
+    <!-- Note: the tool that types text onto the page, as named on the toolbar -->
+    <string name="toolbar_label_add_text">Προσθήκη κειμένου</string>
+    <!-- Note: the same tool's name in More tools, and its one sub-tool (text typed onto the page) -->
+    <string name="toolbar_tool_text">Κείμενο</string>
+
+    <!-- Customize toolbar: moving tools between the bottom toolbar and More tools -->
+    <string name="toolbar_customize">Προσαρμογή γραμμής εργαλείων</string>
+    <string name="toolbar_save">Αποθήκευση γραμμής εργαλείων</string>
+    <!-- Note: %1$d is how many tools fit on the toolbar (6 to 8) -->
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">Σύρετε εργαλεία μεταξύ της γραμμής εργαλείων και των Περισσότερων εργαλείων. Η γραμμή εργαλείων χωράει %1$d.</item>
+        <item quantity="other">Σύρετε εργαλεία μεταξύ της γραμμής εργαλείων και των Περισσότερων εργαλείων. Η γραμμή εργαλείων χωράει %1$d.</item>
+    </plurals>
+    <!-- Note: heading over the tools that are on the bottom toolbar -->
+    <string name="toolbar_section_toolbar">Γραμμή εργαλείων</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_on_bar">%1$s, στη γραμμή εργαλείων</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_in_more_tools">%1$s, στα Περισσότερα εργαλεία</string>
+
+    <!-- Highlight tool: marking text -->
+    <string name="toolbar_strikethrough">Διαγράμμιση</string>
+    <!-- Note: "More tools" and "Recognize text" are the names of the menu and the tool -->
+    <string name="toolbar_no_text_to_mark">Αυτή η σελίδα δεν έχει κείμενο για επισήμανση. Αναγνωρίστε πρώτα το κείμενο (Περισσότερα εργαλεία ▸ Αναγνώριση κειμένου).</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">Σχεδίαση ελεύθερου σχήματος</string>
+    <string name="toolbar_eraser">Γόμα</string>
+    <string name="toolbar_line_thickness">Πάχος γραμμής</string>
+    <!-- Note: a setting that turns hand-drawn strokes into clean lines, boxes, ovals and polygons -->
+    <string name="toolbar_snap_to_shape">Προσαρμογή σε σχήμα</string>
+    <string name="toolbar_snap_on">Η προσαρμογή σε σχήμα είναι ενεργή</string>
+    <string name="toolbar_snap_off">Η προσαρμογή σε σχήμα είναι ανενεργή</string>
+    <!-- Note: spoken for each of the seven line widths; %1$d is 1 (thinnest) to 7 -->
+    <string name="toolbar_stroke_width">Πλάτος γραμμής %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">Σχόλιο κειμένου</string>
+    <string name="toolbar_voice_comment">Φωνητικό σχόλιο</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">Μέγεθος κειμένου</string>
+    <!-- Note: a text size in points; %1$d is the number -->
+    <string name="toolbar_text_size_pt">%1$d pt</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">Χρώμα επισήμανσης</string>
+    <string name="toolbar_color_underline">Χρώμα υπογράμμισης</string>
+    <string name="toolbar_color_strikethrough">Χρώμα διαγράμμισης</string>
+    <string name="toolbar_color_drawing">Χρώμα σχεδίασης</string>
+    <string name="toolbar_color_text">Χρώμα κειμένου</string>
+    <string name="toolbar_color_comment">Χρώμα σχολίου</string>
+    <string name="toolbar_opacity">Αδιαφάνεια</string>
+    <!-- Note: spoken for the opacity slider; %1$d is a percentage from 25 to 100 -->
+    <string name="toolbar_opacity_percent">Αδιαφάνεια %1$d%%</string>
+
+    <!-- Colour names, spoken for the colour swatches -->
+    <string name="prefs_color_blue">Μπλε</string>
+    <string name="prefs_color_green">Πράσινο</string>
+    <string name="prefs_color_yellow">Κίτρινο</string>
+    <string name="prefs_color_orange">Πορτοκαλί</string>
+    <string name="prefs_color_red">Κόκκινο</string>
+    <string name="prefs_color_purple">Μωβ</string>
+    <string name="prefs_color_light_blue">Ανοιχτό μπλε</string>
+    <string name="prefs_color_light_green">Ανοιχτό πράσινο</string>
+    <string name="prefs_color_light_yellow">Ανοιχτό κίτρινο</string>
+    <string name="prefs_color_light_orange">Ανοιχτό πορτοκαλί</string>
+    <string name="prefs_color_pink">Ροζ</string>
+    <string name="prefs_color_light_purple">Ανοιχτό μωβ</string>
+    <string name="prefs_color_white">Λευκό</string>
+    <string name="prefs_color_pale_grey">Πολύ ανοιχτό γκρι</string>
+    <string name="prefs_color_light_grey">Ανοιχτό γκρι</string>
+    <string name="prefs_color_medium_grey">Μεσαίο γκρι</string>
+    <string name="prefs_color_dark_grey">Σκούρο γκρι</string>
+    <string name="prefs_color_black">Μαύρο</string>
+    <string name="prefs_color_cyan">Κυανό</string>
+
+    <!-- Edit PDF: the bottom bar with nothing selected -->
+    <string name="edit_add_text">Προσθήκη κειμένου</string>
+    <string name="edit_add_image">Προσθήκη εικόνας</string>
+    <string name="edit_tap_for_text">Πατήστε στη σελίδα στο σημείο όπου θέλετε να εμφανίζεται το κείμενο</string>
+    <string name="edit_tap_for_image">Πατήστε στη σελίδα στο σημείο όπου θέλετε να εμφανίζεται η εικόνα</string>
+
+    <!-- Edit PDF: formatting a paragraph -->
+    <string name="edit_bold">Έντονα</string>
+    <string name="edit_italic">Πλάγια</string>
+    <!-- Note: the underline text style, not the Underline comment tool -->
+    <string name="edit_underline">Υπογράμμιση</string>
+    <string name="edit_text_size">Μέγεθος κειμένου</string>
+    <!-- Note: %1$d is a text size in points -->
+    <string name="edit_text_size_pt">Μέγεθος κειμένου: %1$d pt</string>
+    <string name="edit_font">Γραμματοσειρά</string>
+    <string name="edit_colour">Χρώμα</string>
+    <string name="edit_align_text">Στοίχιση κειμένου</string>
+    <!-- Note: bulleted and numbered lists -->
+    <string name="edit_list">Λίστα</string>
+
+    <!-- Edit PDF: fonts (generic kinds of typeface, not font names) -->
+    <!-- Note: the paragraph's own font, as it was in the PDF -->
+    <string name="edit_font_original">Αρχική γραμματοσειρά</string>
+    <string name="edit_font_sans">Χωρίς πατούρες</string>
+    <string name="edit_font_serif">Με πατούρες</string>
+    <string name="edit_font_mono">Σταθερού πλάτους</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Note: spoken for the list style buttons; "None" is no list (plain paragraphs) -->
+    <string name="edit_list_desc_none">Χωρίς λίστα</string>
+    <string name="edit_list_desc_bullet">Λίστα με κουκκίδες</string>
+    <string name="edit_list_desc_dash">Λίστα με παύλες</string>
+    <string name="edit_list_desc_number">Αριθμημένη λίστα</string>
+    <!-- Note: a list numbered a., b., c. -->
+    <string name="edit_list_desc_lower">Λίστα με πεζά γράμματα</string>
+    <!-- Note: a list numbered A., B., C. -->
+    <string name="edit_list_desc_upper">Λίστα με κεφαλαία γράμματα</string>
+    <!-- Note: a list numbered i., ii., iii. -->
+    <string name="edit_list_desc_roman">Λίστα με λατινικούς αριθμούς</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">Στοίχιση αριστερά</string>
+    <string name="edit_align_right">Στοίχιση δεξιά</string>
+    <string name="edit_align_center">Στοίχιση στο κέντρο</string>
+    <string name="edit_align_justify">Πλήρης στοίχιση</string>
+
+    <!-- Edit PDF: the menu over a selected paragraph or picture -->
+    <string name="edit_edit_text">Επεξεργασία κειμένου</string>
+    <string name="edit_select_all">Επιλογή όλων</string>
+    <!-- Note: spoken for the box where a paragraph's text is typed -->
+    <string name="edit_paragraph_text">Κείμενο παραγράφου</string>
+    <!-- Note: rotate the picture a quarter turn -->
+    <string name="edit_turn_left">Περιστροφή αριστερά</string>
+    <string name="edit_turn_right">Περιστροφή δεξιά</string>
+
+    <!-- Fill & Sign: what a tap places -->
+    <string name="fill_element_text">Κείμενο</string>
+    <!-- Note: an X mark -->
+    <string name="fill_element_cross">Σταυρός</string>
+    <string name="fill_element_check">Σημάδι επιλογής</string>
+    <string name="fill_element_dot">Κουκκίδα</string>
+    <string name="fill_element_box">Πλαίσιο με στρογγυλεμένες γωνίες</string>
+    <!-- Note: a straight line (a shape), as on a form to strike something out -->
+    <string name="fill_element_line">Γραμμή</string>
+    <string name="fill_element_signature">Υπογραφή</string>
+    <string name="fill_element_initials">Αρχικά</string>
+
+    <!-- Fill & Sign: the toolbar -->
+    <string name="fill_add_text">Προσθήκη κειμένου</string>
+    <string name="fill_add_cross">Προσθήκη σταυρού</string>
+    <string name="fill_add_check">Προσθήκη σημείου επιλογής</string>
+    <string name="fill_add_dot">Προσθήκη κουκκίδας</string>
+    <string name="fill_add_box">Προσθήκη πλαισίου με στρογγυλεμένες γωνίες</string>
+    <!-- Note: a straight line (a shape) -->
+    <string name="fill_add_line">Προσθήκη γραμμής</string>
+    <string name="fill_sign_or_initials">Υπογραφή ή προσθήκη αρχικών</string>
+
+    <!-- Fill & Sign: the Sign panel -->
+    <string name="fill_add_signature">Προσθήκη υπογραφής</string>
+    <string name="fill_add_initials">Προσθήκη αρχικών</string>
+    <string name="fill_your_signature">Η υπογραφή σας</string>
+    <string name="fill_your_initials">Τα αρχικά σας</string>
+    <string name="fill_clear_signature">Εκκαθάριση αποθηκευμένης υπογραφής</string>
+    <string name="fill_clear_initials">Εκκαθάριση αποθηκευμένων αρχικών</string>
+    <string name="fill_tap_place_signature">Πατήστε στο σημείο όπου θέλετε να τοποθετήσετε την υπογραφή σας</string>
+    <string name="fill_tap_place_initials">Πατήστε στο σημείο όπου θέλετε να τοποθετήσετε τα αρχικά σας</string>
+
+    <!-- Fill & Sign: making a signature or initials -->
+    <string name="fill_create_signature">Δημιουργία υπογραφής</string>
+    <string name="fill_create_initials">Δημιουργία αρχικών</string>
+    <string name="fill_draw_signature_first">Σχεδιάστε πρώτα την υπογραφή σας</string>
+    <string name="fill_draw_initials_first">Σχεδιάστε πρώτα τα αρχικά σας</string>
+    <!-- Note: tab: draw the signature with a finger -->
+    <string name="fill_tab_draw">Σχεδίαση</string>
+    <!-- Note: tab: take the signature from a picture -->
+    <string name="fill_tab_image">Εικόνα</string>
+    <string name="fill_draw_signature_here">Σχεδιάστε εδώ την υπογραφή σας</string>
+    <string name="fill_draw_initials_here">Σχεδιάστε εδώ τα αρχικά σας</string>
+    <string name="fill_save_to_device">Αποθήκευση στη συσκευή</string>
+
+    <!-- Fill & Sign: the menu over a placed element -->
+    <string name="fill_smaller">Μικρότερο</string>
+    <string name="fill_bigger">Μεγαλύτερο</string>
+    <string name="fill_colour">Χρώμα</string>
+
+    <!-- Form fields: the top bar while a field is filled in -->
+    <!-- Note: empties the field being filled in -->
+    <string name="forms_reset">Επαναφορά</string>
+    <string name="forms_previous_field">Προηγούμενο πεδίο</string>
+    <string name="forms_next_field">Επόμενο πεδίο</string>
+
+    <!-- ================================================================== -->
+    <!-- Messages: notices at the bottom of the screen, progress, errors -->
+    <!-- ================================================================== -->
+    <!-- Messages: opening documents -->
+    <string name="msg_engine_not_started">Δεν ήταν δυνατή η εκκίνηση του PdfCraft.</string>
+    <string name="msg_file_moved">Αυτό το αρχείο μετακινήθηκε ή διαγράφηκε.</string>
+    <string name="msg_opened_own_copy">Ανοίχτηκε το αντίγραφο του PdfCraft. Για να αλλάξετε το αρχικό, ανοίξτε το ξανά από την εφαρμογή στην οποία βρίσκεται.</string>
+    <!-- "Open file" is the name of the button on Home that picks a file. -->
+    <string name="msg_file_access_lost">Το PdfCraft δεν μπορεί πλέον να ανοίξει αυτό το αρχείο. Ανοίξτε το ξανά από την εφαρμογή στην οποία βρίσκεται ή επιλέξτε «Άνοιγμα αρχείου».</string>
+
+    <!-- Messages: undo and redo. %1$s is the name of the edit, as the engine gives it (for example "Add comment"). -->
+    <string name="msg_undone">Αναιρέθηκε: %1$s</string>
+    <string name="msg_redone">Επαναλήφθηκε: %1$s</string>
+
+    <!-- Messages: viewer tools -->
+    <string name="msg_tool_blocked_security">Αυτό το εργαλείο δεν είναι διαθέσιμο λόγω των ρυθμίσεων ασφάλειας του εγγράφου.</string>
+    <!-- Draw tool: lines drawn are turned into neat shapes. -->
+    <string name="msg_snap_to_shape_on">Η προσαρμογή σε σχήμα είναι ενεργή</string>
+
+    <!-- Messages: Find. %1$s is the text that was searched for. -->
+    <string name="msg_search_image_only">Οι λέξεις αυτού του αρχείου είναι εικόνες, επομένως δεν είναι δυνατή ακόμη η αναζήτησή τους.</string>
+    <string name="msg_search_no_matches">Δεν βρέθηκαν αποτελέσματα για «%1$s»</string>
+
+    <!-- Messages: share and print -->
+    <!-- Subject of the email when a document is shared. %1$s is the document's title. -->
+    <string name="msg_share_subject">Αποστολή του %1$s με email</string>
+    <string name="msg_print_disabled">Η εκτύπωση δεν είναι διαθέσιμη: ο συντάκτης έχει απενεργοποιήσει την εκτύπωση για αυτό το έγγραφο.</string>
+
+    <!-- Messages: saving. %1$s is a file name; %2$s is its size (for example "1.2 MB"). -->
+    <string name="msg_saved_copy">Αποθηκεύτηκε ένα αντίγραφο</string>
+    <string name="msg_saved_downloads">Αποθηκεύτηκε ως %1$s στις Λήψεις</string>
+    <!-- %1$s: the file's name; %2$s: the folder's -->
+    <string name="msg_saved_in_folder">Αποθηκεύτηκε ως %1$s στον φάκελο %2$s</string>
+    <string name="msg_scan_folder_lost">Δεν είναι πλέον δυνατή η πρόσβαση στον φάκελο σαρώσεων, επομένως το %1$s αποθηκεύτηκε στις Λήψεις.</string>
+    <string name="msg_saved_downloads_size">Αποθηκεύτηκε ως %1$s στις Λήψεις (%2$s)</string>
+
+    <!-- Messages: Read aloud -->
+    <string name="msg_read_aloud_encrypted">Η εκφώνηση δεν είναι διαθέσιμη για έγγραφα που προστατεύονται με κωδικό πρόσβασης.</string>
+    <string name="msg_read_aloud_resumed">Η ανάγνωση συνεχίστηκε από το σημείο όπου σταματήσατε</string>
+    <!-- Button: read the document from the beginning again. -->
+    <string name="msg_read_aloud_start_over">Έναρξη από την αρχή</string>
+
+    <!-- Messages: bookmarks. %1$s is the bookmark's name (for example "Page 3"). -->
+    <string name="msg_bookmark_added">Προστέθηκε ο σελιδοδείκτης «%1$s»</string>
+    <string name="msg_bookmark_removed">Αφαιρέθηκε ο σελιδοδείκτης «%1$s»</string>
+    <string name="msg_bookmarks_cleared">Οι σελιδοδείκτες εκκαθαρίστηκαν</string>
+
+    <!-- Messages: voice comments -->
+    <string name="msg_voice_no_storage">Δεν υπάρχει αρκετός ελεύθερος χώρος για εγγραφή. Απελευθερώστε χώρο και δοκιμάστε ξανά.</string>
+    <string name="msg_voice_no_mic">Τα φωνητικά σχόλια χρειάζονται πρόσβαση στο μικρόφωνο.</string>
+
+    <!-- Messages: copying text -->
+    <!-- Label of a comment's text put on the clipboard (a noun). -->
+    <string name="msg_clip_comment">Σχόλιο</string>
+    <!-- Label of text selected in a PDF and put on the clipboard. -->
+    <string name="msg_clip_pdf_text">Κείμενο PDF</string>
+    <string name="msg_copied">Αντιγράφηκε</string>
+    <string name="msg_copy_not_allowed">Αυτό το έγγραφο δεν επιτρέπει την αντιγραφή του κειμένου του.</string>
+
+    <!-- Messages: Recognize text (OCR) -->
+    <string name="msg_busy_preparing_ocr">Προετοιμασία αναγνώρισης κειμένου…</string>
+    <string name="msg_ocr_not_installed">Η αναγνώριση κειμένου δεν είναι εγκατεστημένη σε αυτήν την έκδοση.</string>
+    <string name="msg_busy_recognizing">Γίνεται αναγνώριση κειμένου…</string>
+    <string name="msg_ocr_done">Το κείμενο αναγνωρίστηκε (Αγγλικά). Τώρα μπορείτε να το επιλέξετε, να το αντιγράψετε, να το αναζητήσετε και να το επισημάνετε.</string>
+    <string name="msg_ocr_nothing">Δεν χρειάστηκε αναγνώριση κειμένου σε καμία σελίδα</string>
+
+    <!-- Messages: Fill & Sign -->
+    <string name="msg_place_signature">Πατήστε στο σημείο όπου θέλετε να τοποθετήσετε την υπογραφή σας</string>
+    <string name="msg_place_initials">Πατήστε στο σημείο όπου θέλετε να τοποθετήσετε τα αρχικά σας</string>
+    <string name="msg_image_unreadable">Δεν ήταν δυνατή η ανάγνωση αυτής της εικόνας.</string>
+
+    <!-- Messages: digital IDs and signing -->
+    <string name="msg_sign_read_only">Αυτό το έγγραφο δεν μπορεί να τροποποιηθεί και επομένως δεν μπορεί να υπογραφεί.</string>
+    <!-- %1$s is the reason, a sentence. -->
+    <string name="msg_id_cannot_sign">Αυτό το ψηφιακό αναγνωριστικό δεν μπορεί να υπογράψει έγγραφα. %1$s</string>
+    <!-- %1$s is the name of the person the digital ID belongs to. -->
+    <string name="msg_id_added">Προστέθηκε το ψηφιακό αναγνωριστικό του/της %1$s</string>
+    <!-- %1$s is the reason the file was refused. -->
+    <string name="msg_id_unusable">Το PdfCraft δεν μπορεί να χρησιμοποιήσει αυτό το αρχείο ως ψηφιακό αναγνωριστικό: %1$s</string>
+    <string name="msg_busy_creating_id">Δημιουργία του ψηφιακού αναγνωριστικού σας…</string>
+    <string name="msg_id_created">Το ψηφιακό αναγνωριστικό δημιουργήθηκε</string>
+    <string name="msg_busy_signing">Γίνεται υπογραφή…</string>
+    <string name="msg_signed_saved">Υπογράφηκε και αποθηκεύτηκε</string>
+    <!-- %1$s is the file name. "Save a copy" is the name of the button shown with this message. -->
+    <string name="msg_signed_not_saved">Το %1$s υπογράφηκε, αλλά δεν μπορεί να τροποποιηθεί στη θέση όπου βρίσκεται. Αποθηκεύστε ένα αντίγραφο για να διατηρήσετε το υπογεγραμμένο αρχείο.</string>
+
+    <!-- Messages: a document's signatures, on opening it. %1$s is the signer's name. -->
+    <string name="msg_sig_invalid">Η υπογραφή αυτού του εγγράφου δεν είναι έγκυρη.</string>
+    <string name="msg_sig_some_invalid">Τουλάχιστον μία υπογραφή σε αυτό το έγγραφο δεν είναι έγκυρη.</string>
+    <string name="msg_sig_valid">Υπογράφηκε από τον/την %1$s. Η υπογραφή είναι έγκυρη.</string>
+    <string name="msg_sig_valid_unknown">Υπογράφηκε από άγνωστο υπογράφοντα. Η υπογραφή είναι έγκυρη.</string>
+    <!-- Shown only when the document has two or more signatures. -->
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">Η %1$d υπογραφή είναι έγκυρη.</item>
+        <item quantity="other">Και οι %1$d υπογραφές είναι έγκυρες.</item>
+    </plurals>
+    <string name="msg_sig_unverified">Υπογράφηκε από τον/την %1$s. Το έγγραφο δεν έχει αλλάξει από τότε, αλλά ο υπογράφων δεν έχει επαληθευτεί.</string>
+    <string name="msg_sig_unverified_unknown">Υπογράφηκε από άγνωστο υπογράφοντα. Το έγγραφο δεν έχει αλλάξει από τότε, αλλά ο υπογράφων δεν έχει επαληθευτεί.</string>
+    <string name="msg_sig_some_unverified">Υπογράφηκε. Ορισμένοι από τους υπογράφοντες δεν έχουν επαληθευτεί.</string>
+    <!-- Button that opens the signatures' details (a noun). -->
+    <string name="msg_sig_details">Λεπτομέρειες</string>
+    <string name="msg_signer_trusted">Ο/Η %1$s είναι αξιόπιστος/η σε αυτήν τη συσκευή</string>
+    <string name="msg_signer_trusted_unknown">Αυτός ο υπογράφων είναι αξιόπιστος σε αυτήν τη συσκευή</string>
+
+    <!-- Messages: Edit PDF, adding a picture -->
+    <string name="msg_picture_unreadable">Δεν ήταν δυνατή η ανάγνωση της εικόνας.</string>
+    <string name="msg_gif_not_supported">Δεν είναι δυνατή η προσθήκη εικόνων GIF.</string>
+
+    <!-- Messages: forms -->
+    <string name="msg_form_cleared">Η φόρμα εκκαθαρίστηκε</string>
+    <string name="msg_button_submit">Αυτό το κουμπί στέλνει τη φόρμα στο διαδίκτυο, κάτι που το PdfCraft δεν κάνει.</string>
+    <!-- Words remembered from form fields, offered while typing. -->
+    <string name="msg_suggestions_cleared">Οι προτάσεις εκκαθαρίστηκαν</string>
+
+    <!-- Messages: picked files. %1$s is a file name. -->
+    <string name="msg_that_file_unreadable">Δεν ήταν δυνατή η ανάγνωση αυτού του αρχείου.</string>
+    <string name="msg_named_file_unreadable">Δεν ήταν δυνατή η ανάγνωση του %1$s.</string>
+    <string name="msg_files_unreadable">Δεν ήταν δυνατή η ανάγνωση των αρχείων.</string>
+
+    <!-- Messages: tool jobs (progress texts and results) -->
+    <string name="msg_busy_compressing">Γίνεται συμπίεση…</string>
+    <string name="msg_compress_no_gain">Το αρχείο είναι ήδη όσο μικρό μπορεί να γίνει.</string>
+    <string name="msg_busy_combining">Γίνεται συνδυασμός…</string>
+    <string name="msg_busy_setting_password">Ορισμός κωδικού πρόσβασης…</string>
+    <string name="msg_crop_all">Έγινε περικοπή όλων των σελίδων.</string>
+    <string name="msg_crop_page">Έγινε περικοπή της σελίδας.</string>
+    <!-- %1$s is a file format, for example DOCX. -->
+    <string name="msg_busy_exporting_to">Εξαγωγή σε %1$s…</string>
+    <string name="msg_busy_exporting_images">Εξαγωγή εικόνων…</string>
+    <!-- %1$d is the page being exported, %2$d how many pages there are. -->
+    <string name="msg_busy_exporting_page">Εξαγωγή σελίδας %1$d από %2$d…</string>
+    <!-- Pictures/PdfCraft is a folder on the phone: keep it as it is. -->
+    <plurals name="msg_images_saved">
+        <item quantity="one">Η %1$d εικόνα αποθηκεύτηκε στον φάκελο Pictures/PdfCraft</item>
+        <item quantity="other">Οι %1$d εικόνες αποθηκεύτηκαν στον φάκελο Pictures/PdfCraft</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">Δημιουργία PDF…</string>
+    <!-- Create PDF takes at most this many files at once. -->
+    <plurals name="msg_create_first_files">
+        <item quantity="one">Χρησιμοποιήθηκε μόνο το πρώτο από τα %1$d αρχεία.</item>
+        <item quantity="other">Χρησιμοποιήθηκαν μόνο τα πρώτα %1$d αρχεία.</item>
+    </plurals>
+    <string name="msg_busy_extracting">Γίνεται εξαγωγή…</string>
+
+    <!-- Messages: Scan. %1$d is the page being cleaned up, %2$d how many pages there are. -->
+    <string name="msg_busy_saving_scan">Αποθήκευση σάρωσης…</string>
+    <string name="msg_busy_cleaning_page">Καθαρισμός σελίδας %1$d από %2$d…</string>
+
+    <!-- Messages: Home and files. %1$s is a file name. -->
+    <string name="msg_rename_exists">Υπάρχει ήδη αρχείο με όνομα %1$s.</string>
+    <string name="msg_rename_failed">Δεν ήταν δυνατή η μετονομασία του αρχείου.</string>
+    <string name="msg_rename_not_here">Δεν είναι δυνατή η μετονομασία αυτού του αρχείου εδώ.</string>
+    <string name="msg_duplicated">Δημιουργήθηκε αντίγραφο με όνομα %1$s στις Λήψεις</string>
+    <string name="msg_delete_failed">Δεν ήταν δυνατή η διαγραφή του αρχείου.</string>
+    <string name="msg_delete_not_allowed">Δεν είναι δυνατή η διαγραφή του %1$s από το PdfCraft: η εφαρμογή από την οποία το ανοίξατε δεν το επιτρέπει. Διαγράψτε το από εκεί ή αφαιρέστε το από τα Πρόσφατα.</string>
+    <string name="msg_file_deleted">Το %1$s διαγράφηκε</string>
+
+    <!-- ================================================================== -->
+    <!-- Files, notifications and errors from the system -->
+    <!-- ================================================================== -->
+    <!-- Files: engine and file failures shown to the reader -->
+    <string name="files_error_needs_password">Αυτό το έγγραφο προστατεύεται με κωδικό πρόσβασης.</string>
+    <string name="files_error_generic">Κάτι πήγε στραβά.</string>
+    <!-- Translator note: a file handed to the app has no location on the phone -->
+    <string name="files_error_no_path">Το αρχείο δεν έχει διαδρομή.</string>
+    <string name="files_error_write">Δεν ήταν δυνατή η εγγραφή του αρχείου.</string>
+    <string name="files_error_share">Δεν ήταν δυνατή η κοινοποίηση του αρχείου.</string>
+    <string name="files_error_share_no_space">Δεν υπάρχει αρκετός ελεύθερος χώρος για κοινοποίηση. Απελευθερώστε χώρο και δοκιμάστε ξανά.</string>
+    <!-- Translator note: Downloads is the phone's Downloads folder -->
+    <string name="files_error_save_downloads">Δεν ήταν δυνατή η αποθήκευση του αρχείου στις Λήψεις.</string>
+    <string name="files_error_save_image">Δεν ήταν δυνατή η αποθήκευση της εικόνας.</string>
+
+    <!-- Files: where a document is, as the file details show it -->
+    <!-- Translator note: the phone's own storage; a folder path may follow it, as in "Internal storage/Documents" -->
+    <string name="files_location_internal_storage">Εσωτερικός χώρος αποθήκευσης</string>
+    <!-- Translator note: shown when the folder of a file on the phone isn't known -->
+    <string name="files_location_this_device">Αυτή η συσκευή</string>
+    <!-- Translator note: the phone's Downloads folder -->
+    <string name="files_location_downloads">Λήψεις</string>
+    <!-- Translator note: Android's photos, videos and audio collection, which provided the file -->
+    <string name="files_location_media">Πολυμέσα</string>
+    <!-- Translator note: the file came from another app that didn't give its name -->
+    <string name="files_location_another_app">Άλλη εφαρμογή</string>
+
+    <!-- Files: names the app gives -->
+    <!-- Translator note: a chosen folder's name when its storage provider gives none -->
+    <string name="files_folder_unnamed">Φάκελος</string>
+    <!-- Translator note: the name of a bookmark the reader adds to a page. %1$d is the page number -->
+    <string name="files_bookmark_page">Σελίδα %1$d</string>
+
+    <!-- Main: messages when Android can't do what was asked -->
+    <string name="main_error_no_app">Καμία εφαρμογή σε αυτό το τηλέφωνο δεν μπορεί να το κάνει.</string>
+    <string name="main_error_not_allowed">Το Android δεν το επέτρεψε.</string>
+    <string name="main_error_print_not_allowed">Δεν επιτρέπεται η εκτύπωση αυτού του εγγράφου.</string>
+
+    <!-- Service: the Read aloud notification -->
+    <!-- Translator note: the notification's text while the document is being read out -->
+    <string name="service_notification_reading">Γίνεται εκφώνηση</string>
+    <!-- Translator note: the notification's text while reading is paused -->
+    <string name="service_notification_paused">Σε παύση</string>
+    <!-- Translator note: notification button that jumps back 15 seconds in the reading -->
+    <string name="service_action_back">Πίσω 15 δευτερόλεπτα</string>
+    <!-- Translator note: notification button that jumps forward 15 seconds in the reading -->
+    <string name="service_action_forward">Μπροστά 15 δευτερόλεπτα</string>
+    <!-- Translator note: notification button that stops reading aloud -->
+    <string name="service_action_stop">Διακοπή</string>
+</resources>
