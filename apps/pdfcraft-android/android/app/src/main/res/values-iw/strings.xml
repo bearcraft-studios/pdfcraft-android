@@ -1,0 +1,986 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PdfCraft: Hebrew translation -->
+<resources>
+    <string name="open_with">פתח ב־PdfCraft</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">אישור</string>
+    <string name="common_cancel">ביטול</string>
+    <string name="common_done">סיום</string>
+    <string name="common_save">שמירה</string>
+    <string name="common_save_copy">שמירת עותק</string>
+    <string name="common_delete">מחיקה</string>
+    <string name="common_back">חזרה</string>
+    <string name="common_share">שיתוף</string>
+    <string name="common_open">פתיחה</string>
+    <string name="common_create">יצירה</string>
+    <string name="common_clear">ניקוי</string>
+    <string name="common_rename">שינוי שם</string>
+    <string name="common_undo">ביטול פעולה</string>
+    <string name="common_redo">ביצוע חוזר</string>
+    <string name="common_play">הפעלה</string>
+    <string name="common_pause">השהיה</string>
+    <string name="common_sign">חתימה</string>
+    <string name="common_post">פרסום</string>
+    <string name="common_more_options">אפשרויות נוספות</string>
+    <string name="common_password">סיסמה</string>
+    <string name="common_your_name">השם שלך</string>
+    <string name="common_file_name">שם הקובץ</string>
+    <string name="common_today">היום</string>
+    <string name="common_yesterday">אתמול</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">עריכת PDF</string>
+    <string name="common_tool_read_aloud">הקראה</string>
+    <string name="common_tool_combine">איחוד קבצים</string>
+    <string name="common_tool_set_password">הגדרת סיסמה</string>
+    <string name="common_tool_organize">ארגון עמודים</string>
+    <string name="common_tool_create_pdf">יצירת PDF</string>
+    <string name="common_tool_compress">דחיסת PDF</string>
+    <string name="common_tool_export">ייצוא PDF</string>
+    <string name="common_tool_crop">חיתוך עמודים</string>
+    <string name="common_tool_fill_sign">מילוי וחתימה</string>
+    <string name="common_tool_scan">סריקה</string>
+    <string name="common_tool_more_tools">כלים נוספים</string>
+    <string name="common_tool_recognize_text">זיהוי טקסט</string>
+    <string name="common_tool_comment">הערה</string>
+    <string name="common_tool_highlight">הדגשה</string>
+    <string name="common_tool_underline">קו תחתון</string>
+    <string name="common_tool_draw">ציור</string>
+    <string name="common_tool_sign_digital_id">חתימה בתעודה דיגיטלית</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">לא ניתן היה לקרוא את הקובץ.</string>
+    <string name="common_wrong_password">הסיסמה שגויה.</string>
+
+    <!-- Home: the bottom bar's tabs -->
+    <string name="home_tab_home">בית</string>
+    <string name="home_tab_files">קבצים</string>
+    <string name="home_tab_tools">כלים</string>
+    <string name="home_tab_search">חיפוש</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">הגדרות</string>
+    <string name="home_welcome">ברוכים הבאים</string>
+    <string name="home_welcome_back">ברוכים השבים</string>
+    <string name="home_start_with_tool">התחילו עם כלי</string>
+    <string name="home_list_recent">אחרונים</string>
+    <string name="home_list_starred">מסומנים בכוכב</string>
+    <string name="home_list_on_device">במכשיר</string>
+    <string name="home_list_view">תצוגת רשימה</string>
+    <string name="home_grid_view">תצוגת רשת</string>
+    <string name="home_clear_recent">ניקוי האחרונים</string>
+    <string name="home_sort_by_name">מיון לפי שם</string>
+    <string name="home_sort_by_date">מיון לפי תאריך</string>
+    <string name="home_other_files">קבצים אחרים בטלפון</string>
+    <string name="home_open_file">פתיחת קובץ</string>
+    <string name="home_new_scan">סריקה חדשה</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">אין קבצים אחרונים</string>
+    <string name="home_no_recent_body">קבצים שתפתחו יופיעו כאן.</string>
+    <string name="home_no_starred_title">אין קבצים מסומנים בכוכב</string>
+    <string name="home_no_starred_body">סמנו קובץ בכוכב מהתפריט שלו כדי למצוא אותו כאן במהירות.</string>
+    <string name="home_device_files_title">קבצים במכשיר שלך</string>
+    <string name="home_device_files_body">בחרו תיקיות שמהן יוצגו קובצי PDF, כמו מסמכים או תיקייה בתוך ההורדות. קבצים שתפתחו מכל מקום יישארו ברשימת האחרונים.</string>
+    <string name="home_device_files_body_long">בחרו תיקיות שמהן יוצגו קובצי PDF, כמו מסמכים או תיקייה בתוך ההורדות (אנדרואיד לא מאפשר לאפליקציות להציג את כל תיקיית ההורדות). PdfCraft רואה רק את התיקיות שבחרתם, וקבצים שתפתחו מכל מקום יישארו ברשימת האחרונים.</string>
+    <string name="home_no_pdfs_title">אין קובצי PDF בתיקיות שלך</string>
+    <string name="home_no_pdfs_body">קובצי PDF מהתיקיות שהוספתם יופיעו כאן.</string>
+    <string name="home_add_folder">הוספת תיקייה</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">הרגע</string>
+    <string name="home_starred_description">מסומן בכוכב</string>
+    <string name="home_stored_on">נשמר ב־%1$s</string>
+    <string name="home_more_options_for">אפשרויות נוספות עבור %1$s</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">ניקוי הבחירה</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">קובץ %d נבחר</item>
+        <item quantity="two">%d קבצים נבחרו</item>
+        <item quantity="other">%d קבצים נבחרו</item>
+    </plurals>
+    <string name="home_remove_from_recent">הסרה מהאחרונים</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">למחוק קובץ %d?</item>
+        <item quantity="two">למחוק %d קבצים?</item>
+        <item quantity="other">למחוק %d קבצים?</item>
+    </plurals>
+    <string name="home_delete_files_body">הם יוסרו מהטלפון.</string>
+    <string name="home_clear_recent_title">לנקות את הקבצים האחרונים?</string>
+    <string name="home_clear_recent_body">רשימת הקבצים האחרונים תנוקה. הקבצים עצמם יישארו במקומם.</string>
+
+    <!-- A file's menu sheet -->
+    <string name="home_export_as">ייצוא בתור...</string>
+    <string name="home_print">הדפסה</string>
+    <string name="home_open_with">פתיחה באמצעות</string>
+    <string name="home_star">סימון בכוכב</string>
+    <string name="home_unstar">הסרת הכוכב</string>
+    <string name="home_duplicate">שכפול</string>
+    <string name="home_enter_name">הזינו שם</string>
+    <string name="home_delete_file_title">למחוק את הקובץ?</string>
+    <string name="home_delete_file_body">האם למחוק את \'%1$s\' לצמיתות?</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">במכשיר זה</string>
+    <string name="home_photos">תמונות</string>
+    <string name="home_look_in_other_folders">חיפוש בתיקיות אחרות</string>
+    <string name="home_refresh">רענון</string>
+    <string name="home_stop_listing">הפסקת הצגת %1$s</string>
+    <string name="home_looking_for_pdfs">מחפש קובצי PDF…</string>
+    <string name="home_internal_storage">אחסון פנימי</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">הכול</string>
+    <string name="home_category_read">קריאה</string>
+    <string name="home_category_create">יצירה</string>
+    <string name="home_category_edit">עריכה</string>
+    <string name="home_category_convert">המרה</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">הוספת הערה</string>
+    <string name="home_about_fill_sign">מילוי טפסים וחתימה עליהם</string>
+    <string name="home_about_comment">הערות, הדגשות וציור</string>
+    <string name="home_about_read_aloud">האזנה ל־PDF</string>
+    <string name="home_about_create">הפיכת תמונות וטקסט ל־PDF</string>
+    <string name="home_about_scan">סריקת נייר באמצעות המצלמה</string>
+    <string name="home_about_combine">איחוד כמה קבצים לקובץ PDF אחד</string>
+    <string name="home_about_organize">שינוי סדר, סיבוב, מחיקה והוספה של עמודים</string>
+    <string name="home_about_crop">קיצוץ שוליים או שינוי גודל העמוד</string>
+    <string name="home_about_edit">שינוי הטקסט והתמונות</string>
+    <string name="home_about_compress">הקטנת קובץ PDF</string>
+    <string name="home_about_export">שמירת PDF כמסמך, גיליון אלקטרוני, מצגת או תמונות</string>
+    <string name="home_about_protect">הגנה על PDF באמצעות סיסמה</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">חיפוש בקבצים שלך</string>
+    <string name="home_search_empty_body">חפשו קובצי PDF בטלפון לפי שם.</string>
+    <string name="home_recent_searches">חיפושים אחרונים</string>
+    <string name="home_remove_search">הסרת %1$s</string>
+    <plurals name="home_search_results">
+        <item quantity="one">תוצאה %d במכשיר זה</item>
+        <item quantity="two">%d תוצאות במכשיר זה</item>
+        <item quantity="other">%d תוצאות במכשיר זה</item>
+    </plurals>
+    <string name="home_sort_relevant">הרלוונטיים ביותר</string>
+    <string name="home_sort_name_az">שם א׳→ת׳</string>
+    <string name="home_sort_name_za">שם ת׳→א׳</string>
+    <string name="home_sort_oldest">שונו לפני הזמן הרב ביותר</string>
+    <string name="home_sort_newest">שונו לאחרונה</string>
+    <string name="home_no_results">אין תוצאות</string>
+    <string name="home_no_results_body">בדקו את האיות, או נסו שם קצר יותר.</string>
+
+    <!-- Settings -->
+    <string name="home_about_app">אודות PdfCraft</string>
+    <string name="home_preferences">העדפות</string>
+    <string name="home_help_support">עזרה ותמיכה</string>
+    <string name="home_help">עזרה</string>
+    <string name="home_report_problem">דיווח על בעיה או בקשה לתכונה</string>
+    <string name="home_leaving_title">יציאה מ־PdfCraft</string>
+    <string name="home_continue">המשך</string>
+    <string name="home_leaving_body">פעולה זו פותחת דף אינטרנט בדפדפן.</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_section_notifications">התראות</string>
+    <string name="home_no_notifications">PdfCraft אינה שולחת התראות.</string>
+    <string name="home_section_suggestions">הצעות אוטומטיות</string>
+    <string name="home_offer_suggestions">הצעת מילים שהשתמשתם בהן בעבר בעת מילוי טפסים</string>
+    <string name="home_clear_suggestions">ניקוי ההצעות</string>
+    <string name="home_author_title">השם שלך בהערות</string>
+    <string name="home_author_hint">הקישו כדי להזין את שמכם, שיוצג בהערות שלכם</string>
+    <string name="home_section_screen">הגדרת מסך</string>
+    <string name="home_keep_screen_on">השארת המסך דלוק</string>
+    <string name="home_keep_screen_on_body">משאיר את המסך דלוק בזמן הקריאה, עד 30 דקות בלי נגיעה.</string>
+    <string name="home_section_keyboard">מקלדת</string>
+    <string name="home_keyboard_shortcuts">קיצורי מקלדת</string>
+    <string name="home_keyboard_shortcuts_body">כשמחוברת מקלדת: ⁦N⁩ או ⁦Page Down⁩ לעמוד הבא, ⁦P⁩ או ⁦Page Up⁩ לעמוד הקודם, מקשי החצים לגלילה, ⁦Ctrl+P⁩ להדפסה, ⁦Ctrl +⁩ או ⁦Ctrl −⁩ להגדלה והקטנה.</string>
+    <string name="home_section_extra">תכונות נוספות</string>
+    <string name="home_extra_body">שינויים אופציונליים במראה ובפעולה של PdfCraft.</string>
+    <string name="home_status_bar_in_documents">הצגת שורת המצב במסמכים</string>
+    <string name="home_status_bar_in_documents_body">שורת המצב מוצגת יחד עם סרגלי הכלים. כשמקישים כדי להסתיר אותם, העמוד תופס את כל המסך, גם סביב המצלמה.</string>
+    <string name="home_search_count">הצגת מספר תוצאות החיפוש</string>
+    <string name="home_search_count_body">בחיפוש במסמך יוצג באיזו תוצאה אתם נמצאים וכמה יש בסך הכול, למשל 3 מתוך 12.</string>
+
+    <!-- Settings: About PdfCraft -->
+    <string name="home_section_about">About</string>
+    <string name="home_version">Version %1$s (engine %2$s)</string>
+    <string name="home_version_copied">Version copied</string>
+    <string name="home_section_legal">Legal</string>
+    <string name="home_licences">Open-source licences</string>
+    <string name="home_source_code">Source code</string>
+    <string name="home_engine">PdfCraft engine</string>
+    <string name="home_legal_notice">PdfCraft for Android is built on PdfCraft\'s Rust engine. MIT OR Apache-2.0. PdfCraft is not affiliated with Adobe; Acrobat is a trademark of Adobe Inc.</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">דחיסה</string>
+    <string name="tools_compression_level">רמת דחיסה:</string>
+    <string name="tools_compress_high">דחיסה גבוהה</string>
+    <string name="tools_compress_high_desc">הקובץ הקטן ביותר, תמונות פחות חדות</string>
+    <string name="tools_compress_medium">דחיסה בינונית</string>
+    <string name="tools_compress_medium_desc">איזון בין גודל הקובץ לאיכות</string>
+    <string name="tools_compress_low">דחיסה נמוכה</string>
+    <string name="tools_compress_low_desc">קובץ גדול יותר, תמונות חדות ביותר</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">אודות סיסמאות</string>
+    <string name="tools_protect_intro">יישמר עותק מוגן של הקובץ הזה.</string>
+    <string name="tools_new_password">סיסמה חדשה *</string>
+    <string name="tools_repeat_password">הקלידו שוב את הסיסמה *</string>
+    <string name="tools_password_rule">השתמשו ב־6 עד 128 תווים: אותיות, ספרות וסמלים, בלי רווחים.</string>
+    <string name="tools_password_mismatch">הסיסמאות אינן תואמות.</string>
+    <string name="tools_about_passwords_body">העותק מוצפן ב־AES-256. שמרו את הסיסמה במקום בטוח: אי אפשר לשחזר אותה. כדי להסיר את הסיסמה בהמשך, פתחו את העותק באמצעותה ובחרו \"הסרת סיסמה\".</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">ייצוא</string>
+    <string name="tools_export_document">מסמך</string>
+    <string name="tools_export_image">תמונה</string>
+    <string name="tools_export_not_allowed">הגדרות האבטחה של המסמך אינן מאפשרות ייצוא של הטקסט שלו. ייצאו במקום זה תמונות של העמודים.</string>
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">Rich Text Format (rtf)</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">בחרו קבצים ליצירת PDF</string>
+    <string name="tools_browse_files">עיון בקבצים</string>
+    <string name="tools_or_make_new">או צרו חדש</string>
+    <string name="tools_scan_document">סריקת מסמך</string>
+
+    <!-- Tool screens: Combine files -->
+    <plurals name="tools_file_count">
+        <item quantity="one">קובץ %d</item>
+        <item quantity="two">%d קבצים</item>
+        <item quantity="other">%d קבצים</item>
+    </plurals>
+    <string name="tools_add_files">הוספת קבצים</string>
+    <string name="tools_combine_too_many">הסירו כמה קבצים: אפשר לאחד עד 12.</string>
+    <string name="tools_drag_to_reorder">גררו כדי לשנות סדר</string>
+    <string name="tools_remove_file">הסרת %1$s</string>
+    <string name="tools_file_removed">הקובץ הוסר</string>
+    <string name="tools_combine_as_pdf">איחוד ל־PDF</string>
+    <string name="tools_combine_name_title">תנו שם לקובץ המאוחד</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">כל העמודים</string>
+    <string name="tools_current_page">העמוד הנוכחי</string>
+    <string name="tools_previous_page">העמוד הקודם</string>
+    <string name="tools_next_page">העמוד הבא</string>
+    <string name="tools_page_number">עמוד %1$d</string>
+    <string name="tools_reset">איפוס</string>
+    <string name="tools_crop">חיתוך</string>
+    <string name="tools_auto_detect">זיהוי אוטומטי</string>
+    <string name="tools_no_crop">בלי חיתוך</string>
+
+    <!-- Tool screens: Scan -->
+    <string name="tools_page_of">עמוד %1$d מתוך %2$d</string>
+    <string name="tools_save_pdf">שמירת PDF</string>
+    <string name="tools_scan_name_description">שם הקובץ: %1$s. שינוי</string>
+    <string name="tools_scan_empty">צלמו כל עמוד</string>
+    <string name="tools_add_page">הוספת עמוד</string>
+    <string name="tools_retake">צילום מחדש</string>
+    <string name="tools_filter_original">מקור</string>
+    <string name="tools_filter_auto_colour">צבע אוטומטי</string>
+    <string name="tools_filter_grayscale">גווני אפור</string>
+    <string name="tools_filter_whiteboard">לוח מחיק</string>
+    <string name="tools_filter_light_text">טקסט בהיר</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <string name="root_skip">דילוג</string>
+    <string name="root_author_prompt_body">הוסיפו שם כדי שיוצג מי כתב כל הערה. אפשר לשנות אותו בהמשך בהעדפות.</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">הקובץ לקריאה בלבד</string>
+    <string name="root_discard">מחיקת השינויים</string>
+    <string name="root_read_only_body">אי אפשר לשמור את השינויים שלכם ב־%1$s במקום שבו הקובץ נמצא. שמרו עותק כדי לשמור אותם.</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">פתיחת דף אינטרנט</string>
+    <string name="root_open_link_body">האם לפתוח את הדף בכתובת %1$s?</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">למחוק את כל הסימניות?</string>
+    <string name="root_delete_all">מחיקת הכול</string>
+    <string name="root_delete_bookmarks_body">כל הסימניות של המסמך הזה יוסרו.</string>
+    <string name="root_reading_mode_title">מצב קריאה</string>
+    <string name="root_reading_mode_body">הכלים פועלים על העמוד עצמו. כדי להשתמש בהם, בחרו \"רציף\" או \"עמוד יחיד\" בהגדרות התצוגה.</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">הזינו סיסמה</string>
+    <string name="root_password_body">%1$s מוגן. הזינו את הסיסמה כדי לפתוח את המסמך.</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft (engine and app)</string>
+    <string name="root_licence_pdfcraft_terms">MIT OR Apache-2.0, by storytold and contributors</string>
+    <string name="root_licence_lucide">Lucide icons</string>
+    <string name="root_licence_inter">Inter typeface</string>
+    <string name="root_licence_dancing_script">Dancing Script typeface (typed signatures)</string>
+    <string name="root_licence_foxit">Foxit fonts (for PDFs that don\'t embed their standard fonts)</string>
+    <string name="root_licence_cmaps">Adobe CMap resources (for reading Chinese, Japanese and Korean PDFs)</string>
+    <string name="root_licence_ocrs">Text recognition models (ocrs)</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0, Robert Knight; trained on HierText</string>
+    <string name="root_licence_rust">hayro, lopdf, boa and the engine\'s other Rust dependencies</string>
+    <string name="root_licence_rust_terms">MIT, Apache-2.0 and compatible licences; see NOTICE in the source</string>
+
+    <!-- Shared controls -->
+    <string name="ui_close_sheet">סגירת הגיליון</string>
+    <string name="ui_show_password">הצגת הסיסמה</string>
+    <string name="ui_hide_password">הסתרת הסיסמה</string>
+
+    <!-- Viewer: the bottom quick toolbar's shortcut chips -->
+    <string name="viewer_star_file">סימון הקובץ בכוכב</string>
+    <string name="viewer_unstar_file">הסרת הכוכב מהקובץ</string>
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <string name="viewer_undo_drawing">ציור</string>
+    <string name="viewer_undo_or_redo">ביטול או ביצוע חוזר</string>
+    <string name="viewer_undo_named">ביטול: %1$s</string>
+    <string name="viewer_redo_named">ביצוע חוזר: %1$s</string>
+    <string name="viewer_find_in_document">חיפוש במסמך</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <string name="viewer_collapse">כיווץ</string>
+    <string name="viewer_find_previous">הקודם</string>
+    <string name="viewer_find_next">הבא</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <string name="viewer_show_shortcuts">הצגת קיצורים</string>
+    <string name="viewer_hide_shortcuts">הסתרת קיצורים</string>
+    <string name="viewer_colour">צבע</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">גררו על הטקסט כדי להדגיש אותו</string>
+    <string name="viewer_hint_underline">גררו על הטקסט כדי לסמן אותו בקו תחתון</string>
+    <string name="viewer_hint_strikethrough">גררו על הטקסט כדי למחוק אותו בקו חוצה</string>
+    <string name="viewer_hint_draw">ציירו באצבע אחת, גללו בשתיים</string>
+    <string name="viewer_hint_comment">הקישו במקום שבו ההערה צריכה להיות</string>
+    <string name="viewer_hint_text">הקישו כדי להוסיף טקסט</string>
+    <string name="viewer_hint_fill_sign">הקישו במקום שבו תרצו למלא טקסט</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">הוספת תמונה</string>
+    <string name="viewer_image_from_photos">מהתמונות</string>
+    <string name="viewer_image_from_camera">מהמצלמה</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <string name="viewer_close">סגירה</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <string name="viewer_page_of">עמוד %1$d מתוך %2$d</string>
+    <string name="viewer_go_to_page">מעבר לעמוד</string>
+    <string name="viewer_go_to_page_range">1 - %1$d</string>
+    <string name="viewer_enter_page_number">הזינו מספר עמוד</string>
+    <string name="viewer_back_to_page">חזרה לעמוד %1$d</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">הוספת הערה</string>
+    <string name="viewer_strikethrough">קו חוצה</string>
+    <string name="viewer_edit_text">עריכת טקסט</string>
+    <string name="viewer_zoom_in">הגדלה</string>
+    <string name="viewer_zoom_out">הקטנה</string>
+    <string name="viewer_search_count">%1$d מתוך %2$d</string>
+    <string name="viewer_read_from_here">הקראה מכאן</string>
+    <string name="viewer_copy_text">העתקת טקסט</string>
+    <string name="viewer_selection_start">תחילת הבחירה</string>
+    <string name="viewer_selection_end">סוף הבחירה</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">כתבו הערה</string>
+    <string name="viewer_write_reply">כתבו תגובה</string>
+    <string name="viewer_add_text">הוספת טקסט</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">צבטו או הקישו פעמיים כדי להגדיל את הטקסט.</string>
+    <string name="viewer_reading_no_text">אין בעמוד הזה טקסט להתאמה מחדש.</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">הקראה דורשת קול להמרת טקסט לדיבור בטלפון.</string>
+    <string name="read_aloud_open_player">פתיחת הנגן</string>
+    <string name="read_aloud_close_player">סגירת הנגן</string>
+    <string name="read_aloud_read_again">הקראה מחדש</string>
+    <string name="read_aloud_back_15">אחורה 15 שניות</string>
+    <string name="read_aloud_forward_15">קדימה 15 שניות</string>
+    <string name="read_aloud_voice">קול</string>
+    <string name="read_aloud_choose_language">בחירת שפה</string>
+    <string name="read_aloud_voice_settings">הגדרות קול</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">הקלטת הערה קולית</string>
+    <string name="voice_mic_failed">לא ניתן היה להפעיל את המיקרופון. ייתכן שאפליקציה אחרת משתמשת בו.</string>
+    <string name="voice_nothing_recorded">לא הוקלט דבר.</string>
+    <string name="voice_limit_warning">ההקלטה נעצרת אחרי 30 דקות.</string>
+    <string name="voice_recording">מקליט…</string>
+    <string name="voice_playing">מנגן…</string>
+    <string name="voice_listen_first">האזינו להקלטה לפני הפרסום</string>
+    <string name="voice_stop_recording">עצירת ההקלטה</string>
+    <string name="voice_record_again">הקלטה מחדש</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">אי אפשר להשמיע את ההקלטה הזו.</string>
+    <string name="voice_play_audio">השמעת האודיו</string>
+    <string name="voice_comment_kind">הערה קולית</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">להשתמש במיקרופון?</string>
+    <string name="voice_mic_rationale">PdfCraft זקוקה למיקרופון כדי להקליט הערות קוליות. אפשר לאשר זאת בהגדרות האפליקציה.</string>
+    <string name="voice_open_settings">פתיחת ההגדרות</string>
+    <string name="voice_not_now">לא עכשיו</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">עמודים</string>
+    <string name="pages_select">בחירת עמודים</string>
+    <plurals name="pages_selected_count">
+        <item quantity="one">נבחר %1$d</item>
+        <item quantity="two">נבחרו %1$d</item>
+        <item quantity="other">נבחרו %1$d</item>
+    </plurals>
+    <string name="pages_page">עמוד %1$d</string>
+    <string name="pages_insert_page">הוספת עמוד</string>
+    <string name="pages_extract">חילוץ</string>
+    <string name="pages_rotate_left">שמאלה</string>
+    <string name="pages_rotate_right">ימינה</string>
+
+    <!-- Pages: Insert sheet (where the new pages go, and what they are) -->
+    <string name="pages_insert">הוספה</string>
+    <string name="pages_at_start">בהתחלה</string>
+    <string name="pages_at_end">בסוף</string>
+    <string name="pages_after_page">אחרי עמוד %1$d</string>
+    <string name="pages_before_page">לפני עמוד %1$d</string>
+    <string name="pages_blank_page">עמוד ריק</string>
+    <string name="pages_from_file">מקובץ אחר</string>
+    <string name="pages_from_scan">מסריקה</string>
+
+    <!-- Digital signatures: placing the signature box on a page -->
+    <string name="sign_place_hint">גררו תיבה למקום שבו החתימה צריכה להיות</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">תעודה דיגיטלית</string>
+    <string name="sign_no_id">עדיין אין לך תעודה דיגיטלית. הוסיפו את קובץ ה־p12. או ה־pfx. שקיבלתם, או צרו תעודה לעצמכם.</string>
+    <string name="sign_add_id_file">הוספת קובץ תעודה דיגיטלית</string>
+    <string name="sign_create_id">יצירת תעודה דיגיטלית</string>
+    <string name="sign_section_appearance">מראה</string>
+    <string name="sign_look_name">שם בלבד</string>
+    <string name="sign_look_typed">שם מוקלד</string>
+    <string name="sign_look_drawn">החתימה שלי</string>
+    <string name="sign_look_name_about">השם שלך והתאריך בתיבה.</string>
+    <string name="sign_look_typed_about">השם שלך בגופן כתב יד, ולצדו השם והתאריך.</string>
+    <string name="sign_look_drawn_about">החתימה ששמרת ב\"מילוי וחתימה\", ולצדה השם והתאריך.</string>
+    <string name="sign_look_drawn_missing">צרו קודם חתימה ב\"מילוי וחתימה\".</string>
+    <string name="sign_section_reason">סיבה (אופציונלי)</string>
+    <string name="sign_reason_hint">לדוגמה: אני מאשר את המסמך הזה</string>
+    <string name="sign_section_location">מיקום (אופציונלי)</string>
+    <string name="sign_location_hint">עיר או מקום</string>
+    <string name="sign_section_password">סיסמה עבור %1$s</string>
+    <string name="sign_id_password">סיסמת התעודה הדיגיטלית</string>
+    <string name="sign_saves_note">החתימה שומרת את המסמך. כל מי שיפתח אותו יוכל לבדוק שלא השתנה מאז; שינויים שנעשו אחרי החתימה מפורטים לצד החתימה.</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <string name="sign_id_expired">תוקף התעודה הדיגיטלית פג ב־%1$s.</string>
+    <string name="sign_id_not_yet_valid">התעודה הדיגיטלית אינה תקפה עד %1$s.</string>
+    <string name="sign_id_self_signed">חתומה עצמית</string>
+    <string name="sign_id_issued_by">הונפקה על ידי %1$s</string>
+    <string name="sign_id_valid_until">תקפה עד %1$s</string>
+    <string name="sign_remove_id_description">הסרת התעודה הדיגיטלית של %1$s</string>
+    <string name="sign_remove_id_title">להסיר את התעודה הדיגיטלית?</string>
+    <string name="sign_remove">הסרה</string>
+    <string name="sign_remove_id_message">התעודה הדיגיטלית של %1$s תוסר מ־PdfCraft. מסמכים שכבר נחתמו בה ישמרו על חתימותיהם.</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">הוספה</string>
+    <string name="sign_id_password_prompt">הזינו את הסיסמה שמגנה על %1$s.</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">תעודה דיגיטלית שנוצרה כאן היא חתומה עצמית: מסמך שתחתמו בו יראה כל שינוי שנעשה אחרי החתימה, אבל אף גורם אחר לא מאשר שזה אתם. לשם כך השתמשו בקובץ תעודה שמעניק ארגון או רשות אישורים.</string>
+    <string name="sign_section_name">שם</string>
+    <string name="sign_section_email">אימייל (אופציונלי)</string>
+    <string name="sign_email_hint">name@example.com</string>
+    <string name="sign_section_organisation">ארגון (אופציונלי)</string>
+    <string name="sign_organisation_hint">חברה או ארגון</string>
+    <string name="sign_password_hint">לפחות 8 תווים</string>
+    <string name="sign_password_again">הקלידו שוב את הסיסמה</string>
+    <string name="sign_password_short">הסיסמה צריכה להכיל לפחות 8 תווים.</string>
+    <string name="sign_password_mismatch">הסיסמאות אינן תואמות.</string>
+    <string name="sign_password_note">PdfCraft אינה שומרת את הסיסמה ואינה יכולה לשחזר אותה: תקלידו אותה בכל חתימה.</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">הוספת החתימה שלך</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">חתימות</string>
+    <string name="sign_none">אין חתימות במסמך הזה.</string>
+    <string name="sign_unknown_signer">חותם לא ידוע</string>
+    <string name="sign_empty_field">שדה חתימה ריק</string>
+    <string name="sign_certified">מאושר</string>
+    <string name="sign_add_signature">הוספת חתימה דיגיטלית</string>
+    <string name="sign_status_unsigned">עדיין לא נחתם</string>
+    <string name="sign_status_valid">תקפה</string>
+    <string name="sign_status_invalid">לא תקפה</string>
+    <string name="sign_status_unknown">החותם לא אומת</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <string name="sign_detail_reason">סיבה: %1$s</string>
+    <string name="sign_detail_location">מיקום: %1$s</string>
+    <string name="sign_detail_cert_self_signed">אישור: חתום עצמית</string>
+    <string name="sign_detail_cert_issued_by">אישור: הונפק על ידי %1$s</string>
+    <string name="sign_detail_valid_until">תקף עד: %1$s</string>
+    <string name="sign_detail_certified_no_changes">מאושר: שינויים אסורים</string>
+    <string name="sign_detail_certified_forms">מאושר: מילוי טפסים מותר</string>
+    <string name="sign_detail_certified_comments">מאושר: מילוי טפסים והוספת הערות מותרים</string>
+    <string name="sign_detail_changes_none">שינויים מאז החתימה: אין</string>
+    <string name="sign_detail_changes_allowed">שינויים מאז החתימה: מותרים</string>
+    <string name="sign_detail_changes_allowed_list">שינויים מאז החתימה: מותרים (%1$s)</string>
+    <string name="sign_detail_changes_disallowed">שינויים מאז החתימה: יש כאלה שאינם מותרים</string>
+    <string name="sign_detail_changes_disallowed_list">שינויים מאז החתימה: יש כאלה שאינם מותרים (%1$s)</string>
+    <string name="sign_field_unsigned">איש עדיין לא חתם על השדה הזה.</string>
+    <string name="sign_go_to">מעבר אליה</string>
+    <string name="sign_stop_trusting">הפסקת האמון</string>
+    <string name="sign_trust">אמון בחותם הזה</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">נשמר במכשיר זה</string>
+    <string name="sheet_read_only">לקריאה בלבד</string>
+    <string name="sheet_print">הדפסה</string>
+    <string name="sheet_add_star">הוספת כוכב</string>
+    <string name="sheet_remove_star">הסרת הכוכב</string>
+    <string name="sheet_view_settings">הגדרות תצוגה</string>
+    <string name="sheet_pages">עמודים</string>
+    <string name="sheet_attachments">קבצים מצורפים</string>
+    <string name="sheet_bookmarks_contents">סימניות ותוכן עניינים</string>
+    <string name="sheet_comment_list">רשימת הערות</string>
+    <string name="sheet_add_bookmark">הוספת סימנייה</string>
+    <string name="sheet_remove_bookmark">הסרת סימנייה</string>
+    <string name="sheet_export_as">ייצוא בתור...</string>
+    <string name="sheet_undo_action">ביטול: %1$s</string>
+    <string name="sheet_redo_action">ביצוע חוזר: %1$s</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">רציף</string>
+    <string name="sheet_single_page">עמוד יחיד</string>
+    <string name="sheet_reading_mode">מצב קריאה</string>
+    <string name="sheet_night_mode">מצב לילה</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <string name="sheet_tab_contents">תוכן</string>
+    <string name="sheet_tab_bookmarks">סימניות</string>
+    <string name="sheet_no_contents">אין תוכן עניינים במסמך הזה.</string>
+    <string name="sheet_up_level">רמה אחת למעלה</string>
+    <string name="sheet_expand_entry">הרחבת %1$s</string>
+    <string name="sheet_bookmarks_empty">הסימניות שלך יופיעו כאן.</string>
+    <string name="sheet_add_a_bookmark">הוספת סימנייה</string>
+    <string name="sheet_bookmark_name_invalid">אי אפשר להשתמש בשם הזה.</string>
+    <string name="sheet_bookmark_removed">הסימנייה %1$s הוסרה</string>
+    <string name="sheet_delete_all">מחיקת הכול</string>
+    <string name="sheet_page">עמוד %1$d</string>
+
+    <!-- Viewer sheets: More tools -->
+    <string name="sheet_customize_toolbar">התאמת סרגל הכלים</string>
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">בייט %1$d</item>
+        <item quantity="two">%1$d בייטים</item>
+        <item quantity="other">%1$d בייטים</item>
+    </plurals>
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">הערות</string>
+    <string name="comments_none">אין הערות</string>
+    <plurals name="comments_threads">
+        <item quantity="one">שרשור הערות %1$d</item>
+        <item quantity="two">%1$d שרשורי הערות</item>
+        <item quantity="other">%1$d שרשורי הערות</item>
+    </plurals>
+    <string name="comments_expand">הרחבה</string>
+    <string name="comments_collapse">כיווץ</string>
+    <string name="comments_copy_text">העתקת טקסט</string>
+    <string name="comments_edit">עריכת הערה</string>
+    <string name="comments_add">הוספת הערה</string>
+    <string name="comments_guest">אורח</string>
+    <string name="comments_options">אפשרויות הערה</string>
+    <string name="comments_reply">תגובה</string>
+    <string name="comments_reply_hint">תגובה</string>
+    <string name="comments_avatar">תמונת פרופיל</string>
+    <string name="comments_empty_title">בואו נתחיל</string>
+    <string name="comments_empty_body">הערות שתוסיפו בכלי ההערות יופיעו כאן.</string>
+
+    <!-- Comment List: what a comment did, in italics under its author -->
+    <string name="comments_action_highlighted">הדגיש</string>
+    <string name="comments_action_underlined">סימן בקו תחתון</string>
+    <string name="comments_action_struck_out">מחק טקסט בקו חוצה</string>
+    <string name="comments_action_freehand">צייר ביד חופשית</string>
+    <string name="comments_action_arrow">צייר חץ</string>
+    <string name="comments_action_line">צייר קו</string>
+    <string name="comments_action_rectangle">צייר מלבן</string>
+    <string name="comments_action_oval">צייר אליפסה</string>
+    <string name="comments_action_cloud">צייר ענן</string>
+    <string name="comments_action_polygon">צייר מצולע</string>
+    <string name="comments_action_joined_lines">צייר קווים מחוברים</string>
+    <string name="comments_action_stamp">הטביע חותמת על העמוד</string>
+    <string name="comments_action_note">הוסיף פתק</string>
+    <string name="comments_action_callout">הוסיף הסבר מוצמד</string>
+    <string name="comments_action_text_box">הוסיף תיבת טקסט</string>
+    <string name="comments_action_replacement">הציע החלפה</string>
+    <string name="comments_action_insertion">הציע הוספה</string>
+    <string name="comments_action_voice">הקליט פתק קולי</string>
+    <string name="comments_action_other">הגיב</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">ההערה הקודמת</string>
+    <string name="comments_next">ההערה הבאה</string>
+    <string name="comments_position">%1$d מתוך %2$d</string>
+    <string name="comments_opacity">שקיפות</string>
+    <string name="comments_line_thickness">עובי הקו</string>
+
+    <!-- Comment panel: moving a selected comment (accessibility labels) -->
+    <string name="comments_move">הזזת ההערה</string>
+    <string name="comments_resize">שינוי גודל ההערה</string>
+
+    <!-- Edit PDF: list styles -->
+    <string name="lists_none">ללא</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">הוספת הערה</string>
+    <string name="page_menu_add_text">הוספת טקסט</string>
+    <string name="page_menu_add_image">הוספת תמונה</string>
+
+    <!-- Bottom toolbar: short tool names under the icons -->
+    <string name="toolbar_label_password">סיסמה</string>
+    <string name="toolbar_label_combine">איחוד</string>
+    <string name="toolbar_label_compress">דחיסה</string>
+    <string name="toolbar_label_organize">ארגון</string>
+    <string name="toolbar_label_crop">חיתוך</string>
+    <string name="toolbar_label_recognize">זיהוי</string>
+    <string name="toolbar_label_add_text">הוספת טקסט</string>
+    <string name="toolbar_tool_text">טקסט</string>
+
+    <!-- Customize toolbar: moving tools between the bottom toolbar and More tools -->
+    <string name="toolbar_customize">התאמת סרגל הכלים</string>
+    <string name="toolbar_save">שמירת סרגל הכלים</string>
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">גררו כלים בין סרגל הכלים לבין \"כלים נוספים\". בסרגל הכלים יש מקום ל־%1$d.</item>
+        <item quantity="two">גררו כלים בין סרגל הכלים לבין \"כלים נוספים\". בסרגל הכלים יש מקום ל־%1$d.</item>
+        <item quantity="other">גררו כלים בין סרגל הכלים לבין \"כלים נוספים\". בסרגל הכלים יש מקום ל־%1$d.</item>
+    </plurals>
+    <string name="toolbar_section_toolbar">סרגל כלים</string>
+    <string name="toolbar_tool_on_bar">%1$s, בסרגל הכלים</string>
+    <string name="toolbar_tool_in_more_tools">%1$s, ב\"כלים נוספים\"</string>
+
+    <!-- Highlight tool: marking text -->
+    <string name="toolbar_strikethrough">קו חוצה</string>
+    <string name="toolbar_no_text_to_mark">אין בעמוד הזה טקסט לסימון. הפעילו קודם זיהוי טקסט (כלים נוספים ◂ זיהוי טקסט).</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">ציור חופשי</string>
+    <string name="toolbar_line_thickness">עובי הקו</string>
+    <string name="toolbar_snap_to_shape">הצמדה לצורה</string>
+    <string name="toolbar_snap_on">הצמדה לצורה פועלת</string>
+    <string name="toolbar_snap_off">הצמדה לצורה כבויה</string>
+    <string name="toolbar_stroke_width">עובי קו %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">הערת טקסט</string>
+    <string name="toolbar_voice_comment">הערה קולית</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">גודל טקסט</string>
+    <string name="toolbar_text_size_pt">%1$d נק׳</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">צבע הדגשה</string>
+    <string name="toolbar_color_underline">צבע קו תחתון</string>
+    <string name="toolbar_color_strikethrough">צבע קו חוצה</string>
+    <string name="toolbar_color_drawing">צבע ציור</string>
+    <string name="toolbar_color_text">צבע טקסט</string>
+    <string name="toolbar_color_comment">צבע הערה</string>
+    <string name="toolbar_opacity">אטימות</string>
+    <string name="toolbar_opacity_percent">אטימות %1$d%%</string>
+
+    <!-- Colour names, spoken for the colour swatches -->
+    <string name="prefs_color_blue">כחול</string>
+    <string name="prefs_color_green">ירוק</string>
+    <string name="prefs_color_yellow">צהוב</string>
+    <string name="prefs_color_orange">כתום</string>
+    <string name="prefs_color_red">אדום</string>
+    <string name="prefs_color_purple">סגול</string>
+    <string name="prefs_color_light_blue">תכלת</string>
+    <string name="prefs_color_light_green">ירוק בהיר</string>
+    <string name="prefs_color_light_yellow">צהוב בהיר</string>
+    <string name="prefs_color_light_orange">כתום בהיר</string>
+    <string name="prefs_color_pink">ורוד</string>
+    <string name="prefs_color_light_purple">סגול בהיר</string>
+    <string name="prefs_color_white">לבן</string>
+    <string name="prefs_color_pale_grey">אפור חיוור</string>
+    <string name="prefs_color_light_grey">אפור בהיר</string>
+    <string name="prefs_color_medium_grey">אפור בינוני</string>
+    <string name="prefs_color_dark_grey">אפור כהה</string>
+    <string name="prefs_color_black">שחור</string>
+    <string name="prefs_color_cyan">ציאן</string>
+
+    <!-- Edit PDF: the bottom bar with nothing selected -->
+    <string name="edit_add_text">הוספת טקסט</string>
+    <string name="edit_add_image">הוספת תמונה</string>
+    <string name="edit_tap_for_text">הקישו על העמוד במקום שבו הטקסט צריך להיות</string>
+    <string name="edit_tap_for_image">הקישו על העמוד במקום שבו התמונה צריכה להיות</string>
+
+    <!-- Edit PDF: formatting a paragraph -->
+    <string name="edit_bold">מודגש</string>
+    <string name="edit_italic">נטוי</string>
+    <string name="edit_underline">קו תחתון</string>
+    <string name="edit_text_size">גודל טקסט</string>
+    <string name="edit_text_size_pt">גודל טקסט: %1$d נק׳</string>
+    <string name="edit_font">גופן</string>
+    <string name="edit_colour">צבע</string>
+    <string name="edit_align_text">יישור טקסט</string>
+    <string name="edit_list">רשימה</string>
+
+    <!-- Edit PDF: fonts (generic kinds of typeface, not font names) -->
+    <string name="edit_font_original">הגופן המקורי</string>
+    <string name="edit_font_sans">ללא סריפים</string>
+    <string name="edit_font_serif">עם סריפים</string>
+    <string name="edit_font_mono">ברוחב קבוע</string>
+
+    <!-- Edit PDF: list styles -->
+    <string name="edit_list_desc_none">רשימה: ללא</string>
+    <string name="edit_list_desc_bullet">רשימה: תבליטים</string>
+    <string name="edit_list_desc_dash">רשימה: מקפים</string>
+    <string name="edit_list_desc_number">רשימה: מספרים</string>
+    <string name="edit_list_desc_lower">רשימה: אותיות קטנות</string>
+    <string name="edit_list_desc_upper">רשימה: אותיות גדולות</string>
+    <string name="edit_list_desc_roman">רשימה: ספרות רומיות</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">יישור לשמאל</string>
+    <string name="edit_align_right">יישור לימין</string>
+    <string name="edit_align_center">מרכוז</string>
+    <string name="edit_align_justify">יישור דו־צדדי</string>
+
+    <!-- Edit PDF: the menu over a selected paragraph or picture -->
+    <string name="edit_edit_text">עריכת טקסט</string>
+    <string name="edit_select_all">בחירת הכול</string>
+    <string name="edit_paragraph_text">טקסט הפסקה</string>
+    <string name="edit_turn_left">סיבוב שמאלה</string>
+    <string name="edit_turn_right">סיבוב ימינה</string>
+
+    <!-- Fill & Sign: what a tap places -->
+    <string name="fill_element_text">טקסט</string>
+    <string name="fill_element_cross">איקס</string>
+    <string name="fill_element_check">סימן וי</string>
+    <string name="fill_element_dot">נקודה</string>
+    <string name="fill_element_box">תיבה מעוגלת</string>
+    <string name="fill_element_line">קו</string>
+    <string name="fill_element_signature">חתימה</string>
+    <string name="fill_element_initials">ראשי תיבות</string>
+
+    <!-- Fill & Sign: the toolbar -->
+    <string name="fill_add_text">הוספת טקסט</string>
+    <string name="fill_add_cross">הוספת איקס</string>
+    <string name="fill_add_check">הוספת סימן וי</string>
+    <string name="fill_add_dot">הוספת נקודה</string>
+    <string name="fill_add_box">הוספת תיבה מעוגלת</string>
+    <string name="fill_add_line">הוספת קו</string>
+    <string name="fill_sign_or_initials">חתימה או הוספת ראשי תיבות</string>
+
+    <!-- Fill & Sign: the Sign panel -->
+    <string name="fill_add_signature">הוספת חתימה</string>
+    <string name="fill_add_initials">הוספת ראשי תיבות</string>
+    <string name="fill_your_signature">החתימה שלך</string>
+    <string name="fill_your_initials">ראשי התיבות שלך</string>
+    <string name="fill_clear_signature">מחיקת החתימה השמורה</string>
+    <string name="fill_clear_initials">מחיקת ראשי התיבות השמורים</string>
+    <string name="fill_tap_place_signature">הקישו במקום שבו תרצו למקם את החתימה</string>
+    <string name="fill_tap_place_initials">הקישו במקום שבו תרצו למקם את ראשי התיבות</string>
+
+    <!-- Fill & Sign: making a signature or initials -->
+    <string name="fill_create_signature">יצירת חתימה</string>
+    <string name="fill_create_initials">יצירת ראשי תיבות</string>
+    <string name="fill_draw_signature_first">ציירו קודם את החתימה</string>
+    <string name="fill_draw_initials_first">ציירו קודם את ראשי התיבות</string>
+    <string name="fill_tab_draw">ציור</string>
+    <string name="fill_tab_image">תמונה</string>
+    <string name="fill_draw_signature_here">ציירו את החתימה כאן</string>
+    <string name="fill_draw_initials_here">ציירו את ראשי התיבות כאן</string>
+    <string name="fill_save_to_device">שמירה במכשיר</string>
+
+    <!-- Fill & Sign: the menu over a placed element -->
+    <string name="fill_smaller">קטן יותר</string>
+    <string name="fill_bigger">גדול יותר</string>
+    <string name="fill_colour">צבע</string>
+
+    <!-- Form fields: the top bar while a field is filled in -->
+    <string name="forms_reset">איפוס</string>
+    <string name="forms_previous_field">השדה הקודם</string>
+    <string name="forms_next_field">השדה הבא</string>
+
+    <!-- Messages: opening documents -->
+    <string name="msg_engine_not_started">PdfCraft לא הצליחה להתחיל לפעול.</string>
+    <string name="msg_file_moved">הקובץ הזה הועבר או נמחק.</string>
+    <string name="msg_opened_own_copy">נפתח העותק של PdfCraft. כדי לשנות את המקור, פתחו אותו שוב מהאפליקציה שבה הוא נמצא.</string>
+    <string name="msg_file_access_lost">PdfCraft כבר לא יכולה לפתוח את הקובץ הזה. פתחו אותו שוב מהאפליקציה שבה הוא נמצא, או באמצעות \"פתיחת קובץ\".</string>
+
+    <!-- Messages: undo and redo -->
+    <string name="msg_undone">בוטלה הפעולה: %1$s</string>
+    <string name="msg_redone">בוצעה שוב הפעולה: %1$s</string>
+
+    <!-- Messages: viewer tools -->
+    <string name="msg_tool_blocked_security">הכלי הזה אינו זמין בגלל הגדרות האבטחה של המסמך.</string>
+    <string name="msg_snap_to_shape_on">הצמדה לצורה פועלת</string>
+
+    <!-- Messages: Find -->
+    <string name="msg_search_image_only">המילים בקובץ הזה הן תמונות, ולכן עדיין אי אפשר לחפש בהן.</string>
+    <string name="msg_search_no_matches">אין תוצאות עבור „%1$s“</string>
+
+    <!-- Messages: share and print -->
+    <string name="msg_share_subject">שליחת %1$s באימייל</string>
+    <string name="msg_print_disabled">ההדפסה אינה זמינה: מחבר המסמך חסם הדפסה.</string>
+
+    <!-- Messages: saving -->
+    <string name="msg_saved_copy">נשמר עותק</string>
+    <string name="msg_saved_downloads">נשמר בשם %1$s בתיקיית ההורדות</string>
+    <string name="msg_saved_downloads_size">נשמר בשם %1$s בתיקיית ההורדות (%2$s)</string>
+
+    <!-- Messages: Read aloud -->
+    <string name="msg_read_aloud_encrypted">הקראה אינה זמינה במסמכים מוגני סיסמה.</string>
+    <string name="msg_read_aloud_resumed">ממשיך להקריא מהמקום שבו עצרתם</string>
+    <string name="msg_read_aloud_start_over">התחלה מחדש</string>
+
+    <!-- Messages: bookmarks -->
+    <string name="msg_bookmark_added">הסימנייה %1$s נוספה</string>
+    <string name="msg_bookmark_removed">הסימנייה %1$s הוסרה</string>
+    <string name="msg_bookmarks_cleared">הסימניות נמחקו</string>
+
+    <!-- Messages: voice comments -->
+    <string name="msg_voice_no_storage">אין מספיק מקום פנוי להקלטה. פנו מקום ונסו שוב.</string>
+    <string name="msg_voice_no_mic">הערות קוליות דורשות גישה למיקרופון.</string>
+
+    <!-- Messages: copying text -->
+    <string name="msg_clip_comment">הערה</string>
+    <string name="msg_clip_pdf_text">טקסט מ־PDF</string>
+    <string name="msg_copied">הועתק</string>
+    <string name="msg_copy_not_allowed">המסמך הזה אינו מאפשר להעתיק את הטקסט שלו.</string>
+
+    <!-- Messages: Recognize text (OCR) -->
+    <string name="msg_busy_preparing_ocr">מכין זיהוי טקסט…</string>
+    <string name="msg_ocr_not_installed">זיהוי טקסט אינו מותקן בגרסה הזו.</string>
+    <string name="msg_busy_recognizing">מזהה טקסט…</string>
+    <string name="msg_ocr_done">הטקסט זוהה (באנגלית). עכשיו אפשר לבחור אותו, להעתיק, לחפש ולהדגיש.</string>
+    <string name="msg_ocr_nothing">אף עמוד לא היה צריך זיהוי</string>
+
+    <!-- Messages: Fill & Sign -->
+    <string name="msg_place_signature">הקישו במקום שבו תרצו למקם את החתימה</string>
+    <string name="msg_place_initials">הקישו במקום שבו תרצו למקם את ראשי התיבות</string>
+    <string name="msg_image_unreadable">לא ניתן היה לקרוא את התמונה.</string>
+
+    <!-- Messages: digital IDs and signing -->
+    <string name="msg_sign_read_only">אי אפשר לשנות את המסמך הזה, ולכן אי אפשר לחתום עליו.</string>
+    <string name="msg_id_cannot_sign">אי אפשר לחתום על מסמכים באמצעות התעודה הדיגיטלית הזו. %1$s</string>
+    <string name="msg_id_added">התעודה הדיגיטלית של %1$s נוספה</string>
+    <string name="msg_id_unusable">PdfCraft לא יכולה להשתמש בקובץ הזה כתעודה דיגיטלית: %1$s</string>
+    <string name="msg_busy_creating_id">יוצר את התעודה הדיגיטלית שלך…</string>
+    <string name="msg_id_created">התעודה הדיגיטלית נוצרה</string>
+    <string name="msg_busy_signing">חותם…</string>
+    <string name="msg_signed_saved">נחתם ונשמר</string>
+    <string name="msg_signed_not_saved">המסמך נחתם, אבל אי אפשר לשנות את %1$s במקום שבו הוא נמצא. שמרו עותק כדי לשמור את הקובץ החתום.</string>
+
+    <!-- Messages: a document's signatures, on opening it -->
+    <string name="msg_sig_invalid">החתימה של המסמך הזה אינה תקפה.</string>
+    <string name="msg_sig_some_invalid">לפחות חתימה אחת במסמך הזה אינה תקפה.</string>
+    <string name="msg_sig_valid">נחתם על ידי %1$s. החתימה תקפה.</string>
+    <string name="msg_sig_valid_unknown">נחתם על ידי חותם לא ידוע. החתימה תקפה.</string>
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">חתימה %1$d תקפה.</item>
+        <item quantity="two">שתי החתימות תקפות.</item>
+        <item quantity="other">כל %1$d החתימות תקפות.</item>
+    </plurals>
+    <string name="msg_sig_unverified">נחתם על ידי %1$s. המסמך לא השתנה מאז, אבל החותם לא אומת.</string>
+    <string name="msg_sig_unverified_unknown">נחתם על ידי חותם לא ידוע. המסמך לא השתנה מאז, אבל החותם לא אומת.</string>
+    <string name="msg_sig_some_unverified">המסמך נחתם. חלק מהחותמים לא אומתו.</string>
+    <string name="msg_sig_details">פרטים</string>
+    <string name="msg_signer_trusted">%1$s נחשב אמין במכשיר הזה</string>
+    <string name="msg_signer_trusted_unknown">החותם הזה נחשב אמין במכשיר הזה</string>
+
+    <!-- Messages: Edit PDF, adding a picture -->
+    <string name="msg_picture_unreadable">לא ניתן היה לקרוא את התמונה.</string>
+    <string name="msg_gif_not_supported">אי אפשר להוסיף תמונות GIF.</string>
+
+    <!-- Messages: forms -->
+    <string name="msg_form_cleared">הטופס נוקה</string>
+    <string name="msg_button_submit">הכפתור הזה שולח את הטופס דרך האינטרנט, ו־PdfCraft אינה עושה זאת.</string>
+    <string name="msg_suggestions_cleared">ההצעות נוקו</string>
+
+    <!-- Messages: picked files -->
+    <string name="msg_that_file_unreadable">לא ניתן היה לקרוא את הקובץ הזה.</string>
+    <string name="msg_named_file_unreadable">לא ניתן היה לקרוא את %1$s.</string>
+    <string name="msg_files_unreadable">לא ניתן היה לקרוא את הקבצים.</string>
+
+    <!-- Messages: tool jobs (progress texts and results) -->
+    <string name="msg_busy_compressing">דוחס…</string>
+    <string name="msg_compress_no_gain">הקובץ הזה כבר קטן ככל האפשר.</string>
+    <string name="msg_busy_combining">מאחד…</string>
+    <string name="msg_busy_setting_password">מגדיר סיסמה…</string>
+    <string name="msg_crop_all">כל העמודים נחתכו.</string>
+    <string name="msg_crop_page">העמוד נחתך.</string>
+    <string name="msg_busy_exporting_to">מייצא ל־%1$s…</string>
+    <string name="msg_busy_exporting_images">מייצא תמונות…</string>
+    <string name="msg_busy_exporting_page">מייצא עמוד %1$d מתוך %2$d…</string>
+    <plurals name="msg_images_saved">
+        <item quantity="one">תמונה %1$d נשמרה ב־Pictures/PdfCraft</item>
+        <item quantity="two">%1$d תמונות נשמרו ב־Pictures/PdfCraft</item>
+        <item quantity="other">%1$d תמונות נשמרו ב־Pictures/PdfCraft</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">יוצר PDF…</string>
+    <plurals name="msg_create_first_files">
+        <item quantity="one">נעשה שימוש רק בקובץ הראשון (%1$d).</item>
+        <item quantity="two">נעשה שימוש רק בשני הקבצים הראשונים.</item>
+        <item quantity="other">נעשה שימוש רק ב־%1$d הקבצים הראשונים.</item>
+    </plurals>
+    <string name="msg_busy_extracting">מחלץ…</string>
+
+    <!-- Messages: Scan -->
+    <string name="msg_busy_saving_scan">שומר את הסריקה…</string>
+    <string name="msg_busy_cleaning_page">משפר את עמוד %1$d מתוך %2$d…</string>
+
+    <!-- Messages: Home and files -->
+    <string name="msg_rename_exists">כבר קיים שם קובץ בשם %1$s.</string>
+    <string name="msg_rename_failed">לא ניתן היה לשנות את שם הקובץ.</string>
+    <string name="msg_rename_not_here">אי אפשר לשנות כאן את שם הקובץ הזה.</string>
+    <string name="msg_duplicated">הועתק בשם %1$s בתיקיית ההורדות</string>
+    <string name="msg_delete_failed">לא ניתן היה למחוק את הקובץ.</string>
+    <string name="msg_file_deleted">%1$s נמחק</string>
+
+    <!-- Files: engine and file failures shown to the reader -->
+    <string name="files_error_needs_password">המסמך הזה מוגן בסיסמה.</string>
+    <string name="files_error_generic">משהו השתבש.</string>
+    <string name="files_error_no_path">לקובץ אין נתיב.</string>
+    <string name="files_error_write">לא ניתן היה לכתוב את הקובץ.</string>
+    <string name="files_error_share">לא ניתן היה לשתף את הקובץ.</string>
+    <string name="files_error_share_no_space">אין מספיק מקום פנוי לשיתוף. פנו מקום ונסו שוב.</string>
+    <string name="files_error_save_downloads">לא ניתן היה לשמור את הקובץ בתיקיית ההורדות.</string>
+    <string name="files_error_save_image">לא ניתן היה לשמור את התמונה.</string>
+
+    <!-- Files: where a document is, as the file details show it -->
+    <string name="files_location_internal_storage">אחסון פנימי</string>
+    <string name="files_location_this_device">מכשיר זה</string>
+    <string name="files_location_downloads">הורדות</string>
+    <string name="files_location_media">מדיה</string>
+    <string name="files_location_another_app">אפליקציה אחרת</string>
+
+    <!-- Files: names the app gives -->
+    <string name="files_folder_unnamed">תיקייה</string>
+    <string name="files_bookmark_page">עמוד %1$d</string>
+
+    <!-- Main: messages when Android can't do what was asked -->
+    <string name="main_error_no_app">אין בטלפון אפליקציה שיכולה לבצע את זה.</string>
+    <string name="main_error_not_allowed">אנדרואיד לא אפשר זאת.</string>
+    <string name="main_error_print_not_allowed">הדפסה אינה מותרת במסמך הזה.</string>
+
+    <!-- Service: the Read aloud notification -->
+    <string name="service_notification_reading">מקריא</string>
+    <string name="service_notification_paused">מושהה</string>
+    <string name="service_action_back">אחורה 15 שניות</string>
+    <string name="service_action_forward">קדימה 15 שניות</string>
+    <string name="service_action_stop">עצירה</string>
+</resources>
