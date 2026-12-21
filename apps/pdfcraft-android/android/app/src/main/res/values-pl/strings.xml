@@ -1,0 +1,1028 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_with">Otwórz w PdfCraft</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Anuluj</string>
+    <string name="common_done">Gotowe</string>
+    <string name="common_save">Zapisz</string>
+    <string name="common_save_copy">Zapisz kopię</string>
+    <string name="common_delete">Usuń</string>
+    <string name="common_back">Wstecz</string>
+    <string name="common_share">Udostępnij</string>
+    <string name="common_open">Otwórz</string>
+    <string name="common_create">Utwórz</string>
+    <string name="common_clear">Wyczyść</string>
+    <string name="common_rename">Zmień nazwę</string>
+    <string name="common_undo">Cofnij</string>
+    <string name="common_redo">Ponów</string>
+    <string name="common_play">Odtwórz</string>
+    <string name="common_pause">Wstrzymaj</string>
+    <string name="common_sign">Podpisz</string>
+    <string name="common_post">Opublikuj</string>
+    <string name="common_more_options">Więcej opcji</string>
+    <string name="common_password">Hasło</string>
+    <string name="common_your_name">Twoje imię i nazwisko</string>
+    <string name="common_file_name">Nazwa pliku</string>
+    <string name="common_today">Dzisiaj</string>
+    <string name="common_yesterday">Wczoraj</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">Edytuj PDF</string>
+    <string name="common_tool_read_aloud">Czytaj na głos</string>
+    <string name="common_tool_combine">Połącz pliki</string>
+    <string name="common_tool_set_password">Ustaw hasło</string>
+    <string name="common_tool_organize">Uporządkuj strony</string>
+    <string name="common_tool_create_pdf">Utwórz PDF</string>
+    <string name="common_tool_compress">Kompresuj PDF</string>
+    <string name="common_tool_export">Eksportuj PDF</string>
+    <string name="common_tool_crop">Przytnij strony</string>
+    <string name="common_tool_fill_sign">Wypełnij i podpisz</string>
+    <string name="common_tool_scan">Skanuj</string>
+    <string name="common_tool_more_tools">Więcej narzędzi</string>
+    <string name="common_tool_recognize_text">Rozpoznaj tekst</string>
+    <string name="common_tool_comment">Komentuj</string>
+    <string name="common_tool_highlight">Wyróżnij</string>
+    <string name="common_tool_underline">Podkreśl</string>
+    <string name="common_tool_draw">Rysuj</string>
+    <string name="common_tool_sign_digital_id">Podpisz identyfikatorem cyfrowym</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">Nie udało się odczytać pliku.</string>
+    <string name="common_wrong_password">Nieprawidłowe hasło.</string>
+
+    <!-- ================================================================== -->
+    <!-- Home, Files, Tools and Search, the tool screens, settings and shared dialogs -->
+    <!-- ================================================================== -->
+    <!-- Home: the bottom bar's tabs (also the Files and Tools screens' titles) -->
+    <string name="home_tab_home">Główna</string>
+    <string name="home_tab_files">Pliki</string>
+    <string name="home_tab_tools">Narzędzia</string>
+    <string name="home_tab_search">Szukaj</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">Ustawienia</string>
+    <string name="home_welcome">Witamy</string>
+    <string name="home_welcome_back">Witamy ponownie</string>
+    <string name="home_start_with_tool">Zacznij od narzędzia</string>
+    <string name="home_list_recent">Ostatnie</string>
+    <string name="home_list_starred">Z gwiazdką</string>
+    <string name="home_list_on_device">Na urządzeniu</string>
+    <string name="home_list_view">Widok listy</string>
+    <string name="home_grid_view">Widok siatki</string>
+    <string name="home_clear_recent">Wyczyść ostatnie</string>
+    <string name="home_sort_by_name">Sortuj według nazwy</string>
+    <string name="home_sort_by_date">Sortuj według daty</string>
+    <string name="home_other_files">Inne pliki na tym telefonie</string>
+    <string name="home_open_file">Otwórz plik</string>
+    <string name="home_new_scan">Nowy skan</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">Brak ostatnich plików</string>
+    <string name="home_no_recent_body">Tutaj pojawią się otwierane przez Ciebie pliki.</string>
+    <string name="home_no_starred_title">Brak plików z gwiazdką</string>
+    <string name="home_no_starred_body">Oznacz plik gwiazdką w jego menu, aby szybko go tutaj znaleźć.</string>
+    <string name="home_device_files_title">Pliki na urządzeniu</string>
+    <string name="home_device_files_body">Wybierz foldery z plikami PDF, np. Dokumenty albo podfolder w Pobranych. Otwarte pliki zostają w Ostatnich niezależnie od lokalizacji.</string>
+    <string name="home_device_files_body_long">Wybierz foldery z plikami PDF, np. Dokumenty albo podfolder w Pobranych (Android nie pozwala aplikacjom przeglądać całego folderu Pobrane). PdfCraft widzi tylko wybrane foldery, a otwarte pliki zostają w Ostatnich niezależnie od lokalizacji.</string>
+    <string name="home_no_pdfs_title">Brak plików PDF w folderach</string>
+    <string name="home_no_pdfs_body">Tutaj pojawią się pliki PDF z dodanych przez Ciebie folderów.</string>
+    <string name="home_add_folder">Dodaj folder</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">Przed chwilą</string>
+    <string name="home_starred_description">Oznaczony gwiazdką</string>
+    <string name="home_stored_on">Zapisany w: %1$s</string>
+    <string name="home_more_options_for">Więcej opcji dla %1$s</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">Wyczyść zaznaczenie</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">Zaznaczono %d plik</item>
+        <item quantity="few">Zaznaczono %d pliki</item>
+        <item quantity="many">Zaznaczono %d plików</item>
+        <item quantity="other">Zaznaczono %d pliku</item>
+    </plurals>
+    <string name="home_remove_from_recent">Usuń z ostatnich</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">Usunąć %d plik?</item>
+        <item quantity="few">Usunąć %d pliki?</item>
+        <item quantity="many">Usunąć %d plików?</item>
+        <item quantity="other">Usunąć %d pliku?</item>
+    </plurals>
+    <string name="home_delete_files_body">Zostaną usunięte z tego telefonu.</string>
+    <string name="home_clear_recent_title">Wyczyścić listę ostatnich plików?</string>
+    <string name="home_clear_recent_body">Lista ostatnich plików zostanie wyczyszczona. Same pliki pozostaną na swoim miejscu.</string>
+
+    <!-- A file's menu sheet -->
+    <string name="home_export_as">Eksportuj jako...</string>
+    <string name="home_print">Drukuj</string>
+    <string name="home_open_with">Otwórz za pomocą</string>
+    <string name="home_star">Oznacz gwiazdką</string>
+    <string name="home_unstar">Usuń gwiazdkę</string>
+    <string name="home_duplicate">Duplikuj</string>
+    <string name="home_enter_name">Wpisz nazwę</string>
+    <string name="home_delete_file_title">Usunąć plik?</string>
+    <string name="home_delete_file_body">Czy na pewno chcesz trwale usunąć „%1$s”?</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">Na tym urządzeniu</string>
+    <string name="home_photos">Zdjęcia</string>
+    <string name="home_look_in_other_folders">Szukaj w innych folderach</string>
+    <string name="home_refresh">Odśwież</string>
+    <string name="home_stop_listing">Przestań pokazywać %1$s</string>
+    <string name="home_looking_for_pdfs">Szukam plików PDF…</string>
+    <string name="home_internal_storage">PAMIĘĆ WEWNĘTRZNA</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">Wszystkie</string>
+    <string name="home_category_read">Czytanie</string>
+    <string name="home_category_create">Tworzenie</string>
+    <string name="home_category_edit">Edycja</string>
+    <string name="home_category_convert">Konwersja</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">Dodaj komentarz</string>
+    <string name="home_about_fill_sign">Wypełniaj i podpisuj formularze</string>
+    <string name="home_about_comment">Komentuj, wyróżniaj i rysuj</string>
+    <string name="home_about_read_aloud">Słuchaj pliku PDF</string>
+    <string name="home_about_create">Zamieniaj obrazy i tekst na PDF</string>
+    <string name="home_about_scan">Skanuj dokumenty aparatem</string>
+    <string name="home_about_combine">Łącz kilka plików w jeden PDF</string>
+    <string name="home_about_organize">Zmieniaj kolejność, obracaj, usuwaj i wstawiaj strony</string>
+    <string name="home_about_crop">Przycinaj marginesy lub zmieniaj rozmiar stron</string>
+    <string name="home_about_edit">Zmieniaj tekst i obrazy</string>
+    <string name="home_about_compress">Zmniejszaj rozmiar pliku PDF</string>
+    <string name="home_about_export">Zapisuj PDF jako dokument, arkusz, prezentację lub obrazy</string>
+    <string name="home_about_protect">Chroń plik PDF hasłem</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">Przeszukuj pliki</string>
+    <string name="home_search_empty_body">Znajdź pliki PDF na tym telefonie po nazwie.</string>
+    <string name="home_recent_searches">Ostatnie wyszukiwania</string>
+    <string name="home_remove_search">Usuń %1$s</string>
+    <plurals name="home_search_results">
+        <item quantity="one">%d wynik na tym urządzeniu</item>
+        <item quantity="few">%d wyniki na tym urządzeniu</item>
+        <item quantity="many">%d wyników na tym urządzeniu</item>
+        <item quantity="other">%d wyniku na tym urządzeniu</item>
+    </plurals>
+    <string name="home_sort_relevant">Najbardziej trafne</string>
+    <string name="home_sort_name_az">Nazwa A→Z</string>
+    <string name="home_sort_name_za">Nazwa Z→A</string>
+    <string name="home_sort_oldest">Najdawniej zmienione</string>
+    <string name="home_sort_newest">Ostatnio zmienione</string>
+    <string name="home_no_results">Brak wyników</string>
+    <string name="home_no_results_body">Sprawdź pisownię albo wpisz krótszą nazwę.</string>
+
+    <!-- Settings -->
+    <string name="home_about_app">O aplikacji PdfCraft</string>
+    <string name="home_preferences">Preferencje</string>
+    <string name="home_help_support">Pomoc i wsparcie</string>
+    <string name="home_help">Pomoc</string>
+    <string name="home_report_problem">Zgłoś problem lub zaproponuj funkcję</string>
+    <string name="home_leaving_title">Opuszczasz PdfCraft</string>
+    <string name="home_continue">Kontynuuj</string>
+    <string name="home_leaving_body">Spowoduje to otwarcie strony w przeglądarce.</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_section_notifications">Powiadomienia</string>
+    <string name="home_no_notifications">PdfCraft nie wysyła powiadomień.</string>
+    <string name="home_section_suggestions">Podpowiedzi</string>
+    <string name="home_offer_suggestions">Podpowiadaj wcześniej wpisane słowa przy wypełnianiu formularzy</string>
+    <string name="home_clear_suggestions">Wyczyść podpowiedzi</string>
+    <string name="home_author_title">Twoja nazwa w komentarzach</string>
+    <string name="home_author_hint">Dotknij, aby wpisać nazwę wyświetlaną przy komentarzach</string>
+    <string name="home_section_screen">Ustawienia ekranu</string>
+    <string name="home_keep_screen_on">Nie wygaszaj ekranu</string>
+    <string name="home_keep_screen_on_body">Utrzymuje włączony ekran podczas czytania do 30 minut bez dotykania.</string>
+    <string name="home_eink_mode">Tryb E-ink</string>
+    <string name="home_eink_mode_body">Dla ekranów e-papierowych: czerń i biel bez szarych odcieni tła, bez animacji i strony zatrzymujące się w miejscu oderwania palca. Ustawienie Androida „Usuń animacje” również wyłącza animacje.</string>
+    <string name="home_section_keyboard">Klawiatura</string>
+    <string name="home_keyboard_shortcuts">Skróty klawiaturowe</string>
+    <string name="home_keyboard_shortcuts_body">Z podłączoną klawiaturą: N lub Page Down — następna strona, P lub Page Up — poprzednia, strzałki do przewijania, Ctrl+P do drukowania, Ctrl oraz + lub − do powiększania.</string>
+    <string name="home_section_extra">Dodatkowe funkcje</string>
+    <string name="home_extra_body">Opcjonalne zmiany wyglądu i działania PdfCraft.</string>
+    <string name="home_status_bar_in_documents">Pokaż pasek stanu w dokumentach</string>
+    <string name="home_status_bar_in_documents_body">Pasek stanu pojawia się razem z paskami narzędzi. Po dotknięciu i ukryciu ich strona zajmuje cały ekran, także wokół aparatu.</string>
+    <string name="home_search_count">Pokaż liczbę wyników wyszukiwania</string>
+    <string name="home_search_count_body">Wyszukiwanie w dokumencie pokazuje numer bieżącego wyniku i ich łączną liczbę, np. 3 z 12.</string>
+    <string name="home_two_pages_on_phones">Widok dwóch stron na telefonach</string>
+    <string name="home_two_pages_on_phones_body">Ustawienia widoku na telefonie oferują też Dwie strony oraz Dwie strony z okładką, co przydaje się w orientacji poziomej. Na tabletach są zawsze dostępne.</string>
+    <string name="home_properties_in_menu">Właściwości dokumentu w menu</string>
+    <string name="home_properties_in_menu_body">Menu ⋮ w dokumencie zawiera Właściwości dokumentu: nazwę, rozmiar i lokalizację pliku, tytuł, autora i inne dane, wersję PDF, rozmiar strony oraz zabezpieczenia.</string>
+    <string name="home_scan_folder">Folder na skany</string>
+    <string name="home_scan_folder_body">Nowe skany są zapisywane w: %1$s.</string>
+    <string name="home_scan_folder_downloads">Pobrane</string>
+    <string name="home_scan_folder_reset">Zapisuj skany w Pobranych</string>
+
+    <!-- Settings: About PdfCraft -->
+    <string name="home_section_about">Informacje</string>
+    <string name="home_version">Wersja %1$s (silnik %2$s)</string>
+    <string name="home_version_copied">Skopiowano wersję</string>
+    <string name="home_section_legal">Informacje prawne</string>
+    <string name="home_licences">Licencje open source</string>
+    <string name="home_source_code">Kod źródłowy</string>
+    <string name="home_engine">Silnik PdfCraft</string>
+    <string name="home_legal_notice">PdfCraft dla Androida korzysta z silnika PdfCraft napisanego w języku Rust. Licencja MIT LUB Apache-2.0. PdfCraft nie jest powiązany z firmą Adobe; Acrobat jest znakiem towarowym Adobe Inc.</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">Kompresuj</string>
+    <string name="tools_compression_level">Poziom kompresji:</string>
+    <string name="tools_compress_high">Wysoka kompresja</string>
+    <string name="tools_compress_high_desc">Najmniejszy plik, miększe obrazy</string>
+    <string name="tools_compress_medium">Średnia kompresja</string>
+    <string name="tools_compress_medium_desc">Równowaga między rozmiarem a jakością</string>
+    <string name="tools_compress_low">Niska kompresja</string>
+    <string name="tools_compress_low_desc">Większy plik, najostrzejsze obrazy</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">O hasłach</string>
+    <string name="tools_protect_intro">Zapisana zostanie zabezpieczona kopia tego pliku.</string>
+    <string name="tools_new_password">Nowe hasło *</string>
+    <string name="tools_repeat_password">Powtórz hasło *</string>
+    <string name="tools_password_rule">Użyj od 6 do 128 znaków: liter, cyfr i symboli, bez spacji.</string>
+    <string name="tools_password_mismatch">Hasła nie są takie same.</string>
+    <string name="tools_about_passwords_body">Kopia jest szyfrowana algorytmem AES-256. Przechowuj hasło w bezpiecznym miejscu: nie można go odzyskać. Aby później usunąć hasło, otwórz kopię za jego pomocą i wybierz Usuń hasło.</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">Eksportuj</string>
+    <string name="tools_export_document">Dokument</string>
+    <string name="tools_export_image">Obraz</string>
+    <string name="tools_export_not_allowed">Ustawienia zabezpieczeń tego dokumentu nie pozwalają na eksport tekstu. Wyeksportuj strony jako obrazy.</string>
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">Rich Text Format (rtf)</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">Wybierz pliki do utworzenia PDF</string>
+    <string name="tools_browse_files">Przeglądaj pliki</string>
+    <string name="tools_or_make_new">Lub utwórz nowy</string>
+    <string name="tools_scan_document">Skanuj dokument</string>
+
+    <!-- Tool screens: Combine files -->
+    <plurals name="tools_file_count">
+        <item quantity="one">%d plik</item>
+        <item quantity="few">%d pliki</item>
+        <item quantity="many">%d plików</item>
+        <item quantity="other">%d pliku</item>
+    </plurals>
+    <string name="tools_add_files">Dodaj pliki</string>
+    <string name="tools_combine_too_many">Usuń część plików: można połączyć maksymalnie 12.</string>
+    <string name="tools_drag_to_reorder">Przeciągnij, aby zmienić kolejność</string>
+    <string name="tools_remove_file">Usuń %1$s</string>
+    <string name="tools_file_removed">Usunięto plik</string>
+    <string name="tools_combine_as_pdf">Połącz jako PDF</string>
+    <string name="tools_combine_name_title">Nazwij połączony plik</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">Wszystkie strony</string>
+    <string name="tools_current_page">Bieżąca strona</string>
+    <string name="tools_previous_page">Poprzednia strona</string>
+    <string name="tools_next_page">Następna strona</string>
+    <string name="tools_page_number">Strona %1$d</string>
+    <string name="tools_reset">Resetuj</string>
+    <string name="tools_crop">Przytnij</string>
+    <string name="tools_auto_detect">Wykryj automatycznie</string>
+    <string name="tools_no_crop">Bez przycinania</string>
+
+    <!-- Tool screens: Scan -->
+    <string name="tools_page_of">Strona %1$d z %2$d</string>
+    <string name="tools_save_pdf">Zapisz PDF</string>
+    <string name="tools_scan_name_description">Nazwa pliku: %1$s. Zmień</string>
+    <string name="tools_scan_empty">Zrób zdjęcie każdej strony</string>
+    <string name="tools_add_page">Dodaj stronę</string>
+    <string name="tools_retake">Powtórz</string>
+    <string name="tools_filter_original">Oryginał</string>
+    <string name="tools_filter_auto_colour">Autokolor</string>
+    <string name="tools_filter_grayscale">Skala szarości</string>
+    <string name="tools_filter_whiteboard">Tablica</string>
+    <string name="tools_filter_light_text">Jasny tekst</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <string name="root_skip">Pomiń</string>
+    <string name="root_author_prompt_body">Dodaj nazwę, aby było widać autora komentarzy. Możesz ją później zmienić w Preferencjach.</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">Plik tylko do odczytu</string>
+    <string name="root_discard">Odrzuć</string>
+    <string name="root_read_only_body">Zmian w pliku %1$s nie można zapisać w jego obecnej lokalizacji. Zapisz kopię, aby je zachować.</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">Otworzyć stronę WWW?</string>
+    <string name="root_open_link_body">Czy chcesz otworzyć stronę %1$s?</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">Usunąć wszystkie zakładki?</string>
+    <string name="root_delete_all">Usuń wszystkie</string>
+    <string name="root_delete_bookmarks_body">Wszystkie zakładki z tego dokumentu zostaną usunięte.</string>
+    <string name="root_reading_mode_title">Tryb czytania</string>
+    <string name="root_reading_mode_body">Narzędzia działają bezpośrednio na stronie. Wybierz Ciągły lub Pojedyncza strona w Ustawieniach widoku, aby użyć tego narzędzia.</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">Wpisz hasło</string>
+    <string name="root_password_body">Plik %1$s jest zabezpieczony. Wpisz hasło, aby otworzyć dokument.</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft (silnik i aplikacja)</string>
+    <string name="root_licence_pdfcraft_terms">MIT LUB Apache-2.0, autorzy: storytold i współtwórcy</string>
+    <string name="root_licence_lucide">Ikony Lucide</string>
+    <string name="root_licence_inter">Krój pisma Inter</string>
+    <string name="root_licence_dancing_script">Krój pisma Dancing Script (podpisy wpisywane)</string>
+    <string name="root_licence_foxit">Czcionki Foxit (dla plików PDF bez osadzonych czcionek standardowych)</string>
+    <string name="root_licence_cmaps">Zasoby Adobe CMap (do czytania chińskich, japońskich i koreańskich plików PDF)</string>
+    <string name="root_licence_ocrs">Modele rozpoznawania tekstu (ocrs)</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0, Robert Knight; wytrenowane na HierText</string>
+    <string name="root_licence_rust">hayro, lopdf, boa i pozostałe zależności silnika w języku Rust</string>
+    <string name="root_licence_rust_terms">MIT, Apache-2.0 i zgodne licencje; zobacz plik NOTICE w źródłach</string>
+
+    <!-- Shared controls -->
+    <string name="ui_close_sheet">Zamknij panel</string>
+    <string name="ui_show_password">Pokaż hasło</string>
+    <string name="ui_hide_password">Ukryj hasło</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer: bars, page overlays, Read aloud, voice comments, Organize pages -->
+    <!-- ================================================================== -->
+    <string name="viewer_star_file">Oznacz ten plik gwiazdką</string>
+    <string name="viewer_unstar_file">Usuń gwiazdkę z tego pliku</string>
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <string name="viewer_undo_drawing">Rysowanie</string>
+    <string name="viewer_undo_or_redo">Cofnij lub ponów</string>
+    <string name="viewer_undo_named">Cofnij: %1$s</string>
+    <string name="viewer_redo_named">Ponów: %1$s</string>
+    <string name="viewer_find_in_document">Znajdź w dokumencie</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <string name="viewer_collapse">Zwiń</string>
+    <string name="viewer_find_previous">Poprzedni</string>
+    <string name="viewer_find_next">Następny</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <string name="viewer_show_shortcuts">Pokaż skróty</string>
+    <string name="viewer_hide_shortcuts">Ukryj skróty</string>
+    <string name="viewer_colour">Kolor</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">Przeciągnij po tekście, aby go wyróżnić</string>
+    <string name="viewer_hint_underline">Przeciągnij po tekście, aby go podkreślić</string>
+    <string name="viewer_hint_strikethrough">Przeciągnij po tekście, aby go przekreślić</string>
+    <string name="viewer_hint_draw">Rysuj jednym palcem, przewijaj dwoma</string>
+    <string name="viewer_hint_comment">Dotknij miejsca na komentarz</string>
+    <string name="viewer_hint_text">Dotknij, aby dodać tekst</string>
+    <string name="viewer_hint_fill_sign">Dotknij miejsca, w którym chcesz wpisać tekst</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">Dodaj obraz</string>
+    <string name="viewer_image_from_photos">Ze zdjęć</string>
+    <string name="viewer_image_from_camera">Z aparatu</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <string name="viewer_close">Zamknij</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <string name="viewer_page_of">Strona %1$d z %2$d</string>
+    <string name="viewer_scrub_of">z %1$d</string>
+    <string name="viewer_go_to_page">Przejdź do strony</string>
+    <string name="viewer_go_to_page_range">1 - %1$d</string>
+    <string name="viewer_enter_page_number">Wpisz numer strony</string>
+    <string name="viewer_back_to_page">Wróć do strony %1$d</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">Dodaj komentarz</string>
+    <string name="viewer_strikethrough">Przekreślenie</string>
+    <string name="viewer_edit_text">Edytuj tekst</string>
+    <string name="viewer_zoom_in">Powiększ</string>
+    <string name="viewer_zoom_out">Pomniejsz</string>
+    <string name="viewer_search_count">%1$d z %2$d</string>
+    <string name="viewer_read_from_here">Czytaj od tego miejsca</string>
+    <string name="viewer_copy_text">Kopiuj tekst</string>
+    <string name="viewer_selection_start">Początek zaznaczenia</string>
+    <string name="viewer_selection_end">Koniec zaznaczenia</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">Napisz notatkę</string>
+    <string name="viewer_write_reply">Napisz odpowiedź</string>
+    <string name="viewer_add_text">Dodaj tekst</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">Uszczypnij lub dotknij dwukrotnie, aby powiększyć tekst.</string>
+    <string name="viewer_reading_no_text">Na tej stronie nie ma tekstu do sformatowania.</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">Czytanie na głos wymaga zainstalowanego głosu syntezatora mowy na tym telefonie.</string>
+    <string name="read_aloud_open_player">Otwórz odtwarzacz</string>
+    <string name="read_aloud_close_player">Zamknij odtwarzacz</string>
+    <string name="read_aloud_read_again">Czytaj od nowa</string>
+    <string name="read_aloud_back_15">Cofnij o 15 sekund</string>
+    <string name="read_aloud_forward_15">Przewiń o 15 sekund</string>
+    <string name="read_aloud_voice">Głos</string>
+    <string name="read_aloud_choose_language">Wybierz język</string>
+    <string name="read_aloud_voice_settings">Ustawienia głosu</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">Nagraj komentarz głosowy</string>
+    <string name="voice_mic_failed">Nie udało się uruchomić mikrofonu. Być może używa go inna aplikacja.</string>
+    <string name="voice_nothing_recorded">Nic nie zostało nagrane.</string>
+    <string name="voice_limit_warning">Nagrywanie zatrzymuje się po 30 minutach.</string>
+    <string name="voice_recording">Nagrywanie…</string>
+    <string name="voice_playing">Odtwarzanie…</string>
+    <string name="voice_listen_first">Odsłuchaj nagranie przed opublikowaniem</string>
+    <string name="voice_stop_recording">Zatrzymaj nagrywanie</string>
+    <string name="voice_record_again">Nagraj ponownie</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">Nie można odtworzyć tego nagrania.</string>
+    <string name="voice_play_audio">Odtwórz dźwięk</string>
+    <string name="voice_comment_kind">Komentarz głosowy</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">Użyć mikrofonu?</string>
+    <string name="voice_mic_rationale">PdfCraft potrzebuje dostępu do mikrofonu, aby nagrywać komentarze głosowe. Możesz go włączyć w ustawieniach aplikacji.</string>
+    <string name="voice_open_settings">Otwórz ustawienia</string>
+    <string name="voice_not_now">Nie teraz</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">Strony</string>
+    <string name="pages_select">Wybierz strony</string>
+    <plurals name="pages_selected_count">
+        <item quantity="one">Zaznaczono: %1$d</item>
+        <item quantity="few">Zaznaczono: %1$d</item>
+        <item quantity="many">Zaznaczono: %1$d</item>
+        <item quantity="other">Zaznaczono: %1$d</item>
+    </plurals>
+    <string name="pages_page">Strona %1$d</string>
+    <string name="pages_insert_page">Wstaw stronę</string>
+    <string name="pages_extract">Wyodrębnij</string>
+    <string name="pages_rotate_left">W lewo</string>
+    <string name="pages_rotate_right">W prawo</string>
+
+    <!-- Pages: Insert sheet -->
+    <string name="pages_insert">Wstaw</string>
+    <string name="pages_at_start">Na początku</string>
+    <string name="pages_at_end">Na końcu</string>
+    <string name="pages_after_page">Po stronie %1$d</string>
+    <string name="pages_before_page">Przed stroną %1$d</string>
+    <string name="pages_blank_page">Pusta strona</string>
+    <string name="pages_from_file">Z innego pliku</string>
+    <string name="pages_from_scan">Ze skanu</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer's sheets: More, comments, lists, page menu, digital signatures -->
+    <!-- ================================================================== -->
+    <string name="sign_place_hint">Przeciągnij ramkę w miejsce podpisu</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">Cyfrowy identyfikator</string>
+    <string name="sign_no_id">Nie masz jeszcze identyfikatora cyfrowego. Dodaj otrzymany plik .p12 lub .pfx albo utwórz własny.</string>
+    <string name="sign_add_id_file">Dodaj plik identyfikatora cyfrowego</string>
+    <string name="sign_create_id">Utwórz identyfikator cyfrowy</string>
+    <string name="sign_section_appearance">Wygląd</string>
+    <string name="sign_look_name">Tylko imię i nazwisko</string>
+    <string name="sign_look_typed">Wpisane imię i nazwisko</string>
+    <string name="sign_look_drawn">Mój podpis</string>
+    <string name="sign_look_name_about">Twoje imię, nazwisko i data w ramce.</string>
+    <string name="sign_look_typed_about">Twoje imię i nazwisko czcionką odręczną, obok nazwisko i data.</string>
+    <string name="sign_look_drawn_about">Twój zapisany podpis z Wypełnij i podpisz, obok nazwisko i data.</string>
+    <string name="sign_look_drawn_missing">Najpierw utwórz podpis w Wypełnij i podpisz.</string>
+    <string name="sign_section_reason">Powód (opcjonalnie)</string>
+    <string name="sign_reason_hint">Na przykład: Zatwierdzam ten dokument</string>
+    <string name="sign_section_location">Lokalizacja (opcjonalnie)</string>
+    <string name="sign_location_hint">Miasto lub miejsce</string>
+    <string name="sign_section_password">Hasło dla %1$s</string>
+    <string name="sign_id_password">Hasło identyfikatora cyfrowego</string>
+    <string name="sign_saves_note">Podpisanie zapisuje dokument. Każdy, kto go otworzy, może sprawdzić, czy nie został od tego czasu zmieniony; późniejsze zmiany są wymienione przy podpisie.</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <string name="sign_id_expired">Ten identyfikator cyfrowy wygasł %1$s.</string>
+    <string name="sign_id_not_yet_valid">Ten identyfikator cyfrowy będzie ważny od %1$s.</string>
+    <string name="sign_id_self_signed">Samopodpisany</string>
+    <string name="sign_id_issued_by">Wydany przez %1$s</string>
+    <string name="sign_id_valid_until">Ważny do %1$s</string>
+    <string name="sign_remove_id_description">Usuń identyfikator cyfrowy: %1$s</string>
+    <string name="sign_remove_id_title">Usunąć identyfikator cyfrowy?</string>
+    <string name="sign_remove">Usuń</string>
+    <string name="sign_remove_id_message">Identyfikator cyfrowy %1$s zostanie usunięty z PdfCraft. Dokumenty już nim podpisane zachowają swoje podpisy.</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">Dodaj</string>
+    <string name="sign_id_password_prompt">Wpisz hasło chroniące plik %1$s.</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">Utworzony tutaj identyfikator cyfrowy jest samopodpisany: podpisany nim dokument wykaże każdą późniejszą zmianę, ale nikt inny nie potwierdza Twojej tożsamości. Do tego potrzebujesz pliku identyfikatora z organizacji lub urzędu certyfikacji.</string>
+    <string name="sign_section_name">Imię i nazwisko</string>
+    <string name="sign_section_email">E-mail (opcjonalnie)</string>
+    <string name="sign_email_hint">nazwa@example.com</string>
+    <string name="sign_section_organisation">Organizacja (opcjonalnie)</string>
+    <string name="sign_organisation_hint">Firma lub organizacja</string>
+    <string name="sign_password_hint">Co najmniej 8 znaków</string>
+    <string name="sign_password_again">Powtórz hasło</string>
+    <string name="sign_password_short">Hasło musi mieć co najmniej 8 znaków.</string>
+    <string name="sign_password_mismatch">Hasła nie są takie same.</string>
+    <string name="sign_password_note">PdfCraft nie przechowuje hasła i nie może go odzyskać: wpisujesz je przy każdym podpisaniu.</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">Dodaj swój podpis</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">Podpisy</string>
+    <string name="sign_none">Ten dokument nie ma podpisów.</string>
+    <string name="sign_unknown_signer">Nieznany podpisujący</string>
+    <string name="sign_empty_field">Puste pole podpisu</string>
+    <string name="sign_certified">Certyfikowany</string>
+    <string name="sign_add_signature">Dodaj podpis cyfrowy</string>
+    <string name="sign_status_unsigned">Jeszcze niepodpisany</string>
+    <string name="sign_status_valid">Prawidłowy</string>
+    <string name="sign_status_invalid">Nieprawidłowy</string>
+    <string name="sign_status_unknown">Podpisujący niezweryfikowany</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <string name="sign_detail_reason">Powód: %1$s</string>
+    <string name="sign_detail_location">Lokalizacja: %1$s</string>
+    <string name="sign_detail_cert_self_signed">Certyfikat: samopodpisany</string>
+    <string name="sign_detail_cert_issued_by">Certyfikat: wydany przez %1$s</string>
+    <string name="sign_detail_valid_until">Ważny do: %1$s</string>
+    <string name="sign_detail_certified_no_changes">Certyfikowany: zmiany niedozwolone</string>
+    <string name="sign_detail_certified_forms">Certyfikowany: dozwolone wypełnianie formularzy</string>
+    <string name="sign_detail_certified_comments">Certyfikowany: dozwolone wypełnianie formularzy i komentarze</string>
+    <string name="sign_detail_changes_none">Zmiany od podpisania: brak</string>
+    <string name="sign_detail_changes_allowed">Zmiany od podpisania: dozwolone</string>
+    <string name="sign_detail_changes_allowed_list">Zmiany od podpisania: dozwolone (%1$s)</string>
+    <string name="sign_detail_changes_disallowed">Zmiany od podpisania: wykryto niedozwolone</string>
+    <string name="sign_detail_changes_disallowed_list">Zmiany od podpisania: wykryto niedozwolone (%1$s)</string>
+    <string name="sign_field_unsigned">Nikt jeszcze nie podpisał tego pola.</string>
+    <string name="sign_go_to">Przejdź</string>
+    <string name="sign_stop_trusting">Przestań ufać</string>
+    <string name="sign_trust">Ufaj temu podpisującemu</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">Zapisany na tym urządzeniu</string>
+    <string name="sheet_read_only">Tylko do odczytu</string>
+    <string name="sheet_print">Drukuj</string>
+    <string name="sheet_add_star">Dodaj gwiazdkę</string>
+    <string name="sheet_remove_star">Usuń gwiazdkę</string>
+    <string name="sheet_view_settings">Ustawienia widoku</string>
+    <string name="sheet_pages">Strony</string>
+    <string name="sheet_attachments">Załączniki</string>
+    <string name="sheet_bookmarks_contents">Zakładki i spis treści</string>
+    <string name="sheet_comment_list">Lista komentarzy</string>
+    <string name="sheet_add_bookmark">Dodaj zakładkę</string>
+    <string name="sheet_remove_bookmark">Usuń zakładkę</string>
+    <string name="sheet_export_as">Eksportuj jako...</string>
+    <string name="sheet_undo_action">Cofnij: %1$s</string>
+    <string name="sheet_redo_action">Ponów: %1$s</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">Ciągły</string>
+    <string name="sheet_single_page">Pojedyncza strona</string>
+    <string name="sheet_two_pages">Dwie strony</string>
+    <string name="sheet_two_pages_cover">Dwie strony z okładką</string>
+    <string name="sheet_properties">Właściwości dokumentu</string>
+    <string name="props_section_file">Plik</string>
+    <string name="props_section_description">Opis</string>
+    <string name="props_section_advanced">Zaawansowane</string>
+    <string name="props_section_security">Zabezpieczenia</string>
+    <string name="props_section_custom">Niestandardowe</string>
+    <string name="props_name">Nazwa</string>
+    <string name="props_size">Rozmiar</string>
+    <string name="props_location">Lokalizacja</string>
+    <string name="props_modified">Zmodyfikowany</string>
+    <string name="props_title">Tytuł</string>
+    <string name="props_author">Autor</string>
+    <string name="props_subject">Temat</string>
+    <string name="props_keywords">Słowa kluczowe</string>
+    <string name="props_creator">Aplikacja</string>
+    <string name="props_producer">Generator PDF</string>
+    <string name="props_pdf_created">PDF utworzony</string>
+    <string name="props_pdf_modified">PDF zmodyfikowany</string>
+    <string name="props_version">Wersja PDF</string>
+    <string name="props_pages">Strony</string>
+    <string name="props_page_size">Rozmiar strony</string>
+    <string name="props_page_size_mixed">%1$s (różne rozmiary stron)</string>
+    <string name="props_tagged">Tagowany PDF</string>
+    <string name="props_password">Chroniony hasłem</string>
+    <string name="props_printing">Drukowanie</string>
+    <string name="props_copying">Kopiowanie tekstu i obrazów</string>
+    <string name="props_commenting">Komentowanie</string>
+    <string name="props_form_filling">Wypełnianie formularzy</string>
+    <string name="props_assembly">Porządkowanie stron</string>
+    <string name="props_yes">Tak</string>
+    <string name="props_no">Nie</string>
+    <string name="props_allowed">Dozwolone</string>
+    <string name="props_not_allowed">Niedozwolone</string>
+    <string name="sheet_reading_mode">Tryb czytania</string>
+    <string name="sheet_night_mode">Tryb nocny</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <string name="sheet_tab_contents">Spis treści</string>
+    <string name="sheet_tab_bookmarks">Zakładki</string>
+    <string name="sheet_no_contents">Ten dokument nie ma spisu treści.</string>
+    <string name="sheet_up_level">Poziom wyżej</string>
+    <string name="sheet_expand_entry">Rozwiń %1$s</string>
+    <string name="sheet_bookmarks_empty">Tutaj pojawią się Twoje zakładki.</string>
+    <string name="sheet_add_a_bookmark">Dodaj zakładkę</string>
+    <string name="sheet_bookmark_name_invalid">Nie można użyć tej nazwy.</string>
+    <string name="sheet_bookmark_removed">Usunięto zakładkę %1$s</string>
+    <string name="sheet_delete_all">Usuń wszystkie</string>
+    <string name="sheet_page">Strona %1$d</string>
+
+    <!-- Viewer sheets: More tools -->
+    <string name="sheet_customize_toolbar">Dostosuj pasek narzędzi</string>
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">%1$d bajt</item>
+        <item quantity="few">%1$d bajty</item>
+        <item quantity="many">%1$d bajtów</item>
+        <item quantity="other">%1$d bajta</item>
+    </plurals>
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">Komentarze</string>
+    <string name="comments_none">Brak komentarzy</string>
+    <plurals name="comments_threads">
+        <item quantity="one">%1$d wątek komentarzy</item>
+        <item quantity="few">%1$d wątki komentarzy</item>
+        <item quantity="many">%1$d wątków komentarzy</item>
+        <item quantity="other">%1$d wątku komentarzy</item>
+    </plurals>
+    <string name="comments_expand">Rozwiń</string>
+    <string name="comments_collapse">Zwiń</string>
+    <string name="comments_copy_text">Kopiuj tekst</string>
+    <string name="comments_edit">Edytuj komentarz</string>
+    <string name="comments_add">Dodaj komentarz</string>
+    <string name="comments_guest">Gość</string>
+    <string name="comments_options">Opcje komentarza</string>
+    <string name="comments_reply">Odpowiedz</string>
+    <string name="comments_reply_hint">Odpowiedź</string>
+    <string name="comments_avatar">Awatar</string>
+    <string name="comments_empty_title">Zacznij</string>
+    <string name="comments_empty_body">Tutaj pojawią się komentarze dodane za pomocą narzędzi komentowania.</string>
+
+    <!-- Comment List: what a comment did -->
+    <string name="comments_action_highlighted">Wyróżniono</string>
+    <string name="comments_action_underlined">Podkreślono</string>
+    <string name="comments_action_struck_out">Przekreślono tekst</string>
+    <string name="comments_action_freehand">Narysowano odręcznie</string>
+    <string name="comments_action_arrow">Narysowano strzałkę</string>
+    <string name="comments_action_line">Narysowano linię</string>
+    <string name="comments_action_rectangle">Narysowano prostokąt</string>
+    <string name="comments_action_oval">Narysowano owal</string>
+    <string name="comments_action_cloud">Narysowano chmurkę</string>
+    <string name="comments_action_polygon">Narysowano wielokąt</string>
+    <string name="comments_action_joined_lines">Narysowano połączone linie</string>
+    <string name="comments_action_stamp">Ostemplowano stronę</string>
+    <string name="comments_action_note">Dodano notatkę</string>
+    <string name="comments_action_callout">Dodano objaśnienie</string>
+    <string name="comments_action_text_box">Dodano pole tekstowe</string>
+    <string name="comments_action_replacement">Zaproponowano zamianę</string>
+    <string name="comments_action_insertion">Zaproponowano wstawienie</string>
+    <string name="comments_action_voice">Nagrano notatkę głosową</string>
+    <string name="comments_action_other">Skomentowano</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">Poprzedni komentarz</string>
+    <string name="comments_next">Następny komentarz</string>
+    <string name="comments_position">%1$d z %2$d</string>
+    <string name="comments_opacity">Krycie</string>
+    <string name="comments_line_thickness">Grubość linii</string>
+    <string name="comments_move">Przesuń komentarz</string>
+    <string name="comments_resize">Zmień rozmiar komentarza</string>
+
+    <!-- Edit PDF: list styles -->
+    <string name="lists_none">Brak</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">Dodaj komentarz</string>
+    <string name="page_menu_add_text">Dodaj tekst</string>
+    <string name="page_menu_add_image">Dodaj obraz</string>
+
+    <!-- ================================================================== -->
+    <!-- Editing tools: Edit PDF, Fill & Sign, comment tools, the quick toolbar, forms -->
+    <!-- ================================================================== -->
+    <string name="toolbar_label_password">Hasło</string>
+    <string name="toolbar_label_combine">Połącz</string>
+    <string name="toolbar_label_compress">Kompresuj</string>
+    <string name="toolbar_label_organize">Uporządkuj</string>
+    <string name="toolbar_label_crop">Przytnij</string>
+    <string name="toolbar_label_recognize">Rozpoznaj</string>
+    <string name="toolbar_label_add_text">Dodaj tekst</string>
+    <string name="toolbar_tool_text">Tekst</string>
+
+    <!-- Customize toolbar -->
+    <string name="toolbar_customize">Dostosuj pasek narzędzi</string>
+    <string name="toolbar_save">Zapisz pasek</string>
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">Przeciągaj narzędzia między paskiem a Więcej narzędzi. Pasek mieści %1$d.</item>
+        <item quantity="few">Przeciągaj narzędzia między paskiem a Więcej narzędzi. Pasek mieści %1$d.</item>
+        <item quantity="many">Przeciągaj narzędzia między paskiem a Więcej narzędzi. Pasek mieści %1$d.</item>
+        <item quantity="other">Przeciągaj narzędzia między paskiem a Więcej narzędzi. Pasek mieści %1$d.</item>
+    </plurals>
+    <string name="toolbar_section_toolbar">Pasek narzędzi</string>
+    <string name="toolbar_tool_on_bar">%1$s, na pasku narzędzi</string>
+    <string name="toolbar_tool_in_more_tools">%1$s, w Więcej narzędzi</string>
+
+    <!-- Highlight tool -->
+    <string name="toolbar_strikethrough">Przekreślenie</string>
+    <string name="toolbar_no_text_to_mark">Na tej stronie nie ma tekstu do zaznaczenia. Najpierw rozpoznaj tekst (Więcej narzędzi ▸ Rozpoznaj tekst).</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">Rysowanie odręczne</string>
+    <string name="toolbar_eraser">Gumka</string>
+    <string name="toolbar_line_thickness">Grubość linii</string>
+    <string name="toolbar_snap_to_shape">Dopasuj do kształtu</string>
+    <string name="toolbar_snap_on">Dopasowanie do kształtu włączone</string>
+    <string name="toolbar_snap_off">Dopasowanie do kształtu wyłączone</string>
+    <string name="toolbar_stroke_width">Grubość kreski %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">Komentarz tekstowy</string>
+    <string name="toolbar_voice_comment">Komentarz głosowy</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">Rozmiar tekstu</string>
+    <string name="toolbar_text_size_pt">%1$d pkt</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">Kolor wyróżnienia</string>
+    <string name="toolbar_color_underline">Kolor podkreślenia</string>
+    <string name="toolbar_color_strikethrough">Kolor przekreślenia</string>
+    <string name="toolbar_color_drawing">Kolor rysowania</string>
+    <string name="toolbar_color_text">Kolor tekstu</string>
+    <string name="toolbar_color_comment">Kolor komentarza</string>
+    <string name="toolbar_opacity">Krycie</string>
+    <string name="toolbar_opacity_percent">Krycie %1$d%%</string>
+
+    <!-- Colour names -->
+    <string name="prefs_color_blue">Niebieski</string>
+    <string name="prefs_color_green">Zielony</string>
+    <string name="prefs_color_yellow">Żółty</string>
+    <string name="prefs_color_orange">Pomarańczowy</string>
+    <string name="prefs_color_red">Czerwony</string>
+    <string name="prefs_color_purple">Fioletowy</string>
+    <string name="prefs_color_light_blue">Jasnoniebieski</string>
+    <string name="prefs_color_light_green">Jasnozielony</string>
+    <string name="prefs_color_light_yellow">Jasnożółty</string>
+    <string name="prefs_color_light_orange">Jasnopomarańczowy</string>
+    <string name="prefs_color_pink">Różowy</string>
+    <string name="prefs_color_light_purple">Jasnofioletowy</string>
+    <string name="prefs_color_white">Biały</string>
+    <string name="prefs_color_pale_grey">Bladoszary</string>
+    <string name="prefs_color_light_grey">Jasnoszary</string>
+    <string name="prefs_color_medium_grey">Szary</string>
+    <string name="prefs_color_dark_grey">Ciemnoszary</string>
+    <string name="prefs_color_black">Czarny</string>
+    <string name="prefs_color_cyan">Cyjan</string>
+
+    <!-- Edit PDF -->
+    <string name="edit_add_text">Dodaj tekst</string>
+    <string name="edit_add_image">Dodaj obraz</string>
+    <string name="edit_tap_for_text">Dotknij strony w miejscu na tekst</string>
+    <string name="edit_tap_for_image">Dotknij strony w miejscu na obraz</string>
+    <string name="edit_bold">Pogrubienie</string>
+    <string name="edit_italic">Kursywa</string>
+    <string name="edit_underline">Podkreślenie</string>
+    <string name="edit_text_size">Rozmiar tekstu</string>
+    <string name="edit_text_size_pt">Rozmiar tekstu: %1$d pkt</string>
+    <string name="edit_font">Czcionka</string>
+    <string name="edit_colour">Kolor</string>
+    <string name="edit_align_text">Wyrównaj tekst</string>
+    <string name="edit_list">Lista</string>
+
+    <!-- Edit PDF: fonts -->
+    <string name="edit_font_original">Oryginalna czcionka</string>
+    <string name="edit_font_sans">Bezszeryfowa</string>
+    <string name="edit_font_serif">Szeryfowa</string>
+    <string name="edit_font_mono">O stałej szerokości</string>
+
+    <!-- Edit PDF: list styles -->
+    <string name="edit_list_desc_none">Brak listy</string>
+    <string name="edit_list_desc_bullet">Lista punktowana</string>
+    <string name="edit_list_desc_dash">Lista z myślnikami</string>
+    <string name="edit_list_desc_number">Lista numerowana</string>
+    <string name="edit_list_desc_lower">Lista z małymi literami</string>
+    <string name="edit_list_desc_upper">Lista z wielkimi literami</string>
+    <string name="edit_list_desc_roman">Lista rzymska</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">Wyrównaj do lewej</string>
+    <string name="edit_align_right">Wyrównaj do prawej</string>
+    <string name="edit_align_center">Wyśrodkuj</string>
+    <string name="edit_align_justify">Wyjustuj</string>
+
+    <!-- Edit PDF: selected menu -->
+    <string name="edit_edit_text">Edytuj tekst</string>
+    <string name="edit_select_all">Zaznacz wszystko</string>
+    <string name="edit_paragraph_text">Tekst akapitu</string>
+    <string name="edit_turn_left">Obróć w lewo</string>
+    <string name="edit_turn_right">Obróć w prawo</string>
+
+    <!-- Fill & Sign -->
+    <string name="fill_element_text">Tekst</string>
+    <string name="fill_element_cross">Krzyżyk</string>
+    <string name="fill_element_check">Znacznik wyboru</string>
+    <string name="fill_element_dot">Kropka</string>
+    <string name="fill_element_box">Zaokrąglona ramka</string>
+    <string name="fill_element_line">Linia</string>
+    <string name="fill_element_signature">Podpis</string>
+    <string name="fill_element_initials">Inicjały</string>
+
+    <string name="fill_add_text">Dodaj tekst</string>
+    <string name="fill_add_cross">Dodaj krzyżyk</string>
+    <string name="fill_add_check">Dodaj znacznik wyboru</string>
+    <string name="fill_add_dot">Dodaj kropkę</string>
+    <string name="fill_add_box">Dodaj zaokrągloną ramkę</string>
+    <string name="fill_add_line">Dodaj linię</string>
+    <string name="fill_sign_or_initials">Podpisz lub dodaj inicjały</string>
+
+    <string name="fill_add_signature">Dodaj podpis</string>
+    <string name="fill_add_initials">Dodaj inicjały</string>
+    <string name="fill_your_signature">Twój podpis</string>
+    <string name="fill_your_initials">Twoje inicjały</string>
+    <string name="fill_clear_signature">Usuń zapisany podpis</string>
+    <string name="fill_clear_initials">Usuń zapisane inicjały</string>
+    <string name="fill_tap_place_signature">Dotknij miejsca na podpis</string>
+    <string name="fill_tap_place_initials">Dotknij miejsca na inicjały</string>
+
+    <string name="fill_create_signature">Utwórz podpis</string>
+    <string name="fill_create_initials">Utwórz inicjały</string>
+    <string name="fill_draw_signature_first">Najpierw narysuj podpis</string>
+    <string name="fill_draw_initials_first">Najpierw narysuj inicjały</string>
+    <string name="fill_tab_draw">Rysuj</string>
+    <string name="fill_tab_image">Obraz</string>
+    <string name="fill_draw_signature_here">Narysuj podpis tutaj</string>
+    <string name="fill_draw_initials_here">Narysuj inicjały tutaj</string>
+    <string name="fill_save_to_device">Zapisz na urządzeniu</string>
+
+    <string name="fill_smaller">Mniejszy</string>
+    <string name="fill_bigger">Większy</string>
+    <string name="fill_colour">Kolor</string>
+
+    <!-- Form fields -->
+    <string name="forms_reset">Resetuj</string>
+    <string name="forms_previous_field">Poprzednie pole</string>
+    <string name="forms_next_field">Następne pole</string>
+
+    <!-- ================================================================== -->
+    <!-- Messages: notices at the bottom of the screen, progress, errors -->
+    <!-- ================================================================== -->
+    <string name="msg_engine_not_started">Nie udało się uruchomić PdfCraft.</string>
+    <string name="msg_file_moved">Ten plik został przeniesiony lub usunięty.</string>
+    <string name="msg_opened_own_copy">Otwarto kopię PdfCraft. Aby zmienić oryginał, otwórz go ponownie z aplikacji, w której się znajduje.</string>
+    <string name="msg_file_access_lost">PdfCraft nie może już otworzyć tego pliku. Otwórz go ponownie z aplikacji, w której się znajduje, lub przez Otwórz plik.</string>
+
+    <string name="msg_undone">Cofnięto: %1$s</string>
+    <string name="msg_redone">Ponowiono: %1$s</string>
+
+    <string name="msg_tool_blocked_security">To narzędzie jest niedostępne ze względu na ustawienia zabezpieczeń dokumentu.</string>
+    <string name="msg_snap_to_shape_on">Dopasowanie do kształtu włączone</string>
+
+    <string name="msg_search_image_only">Słowa w tym pliku są obrazami, więc nie można ich jeszcze wyszukiwać.</string>
+    <string name="msg_search_no_matches">Brak wyników dla „%1$s”</string>
+
+    <string name="msg_share_subject">Wysyłanie: %1$s</string>
+    <string name="msg_print_disabled">Drukowanie niedostępne: autor wyłączył drukowanie tego dokumentu.</string>
+
+    <string name="msg_saved_copy">Zapisano kopię</string>
+    <string name="msg_saved_downloads">Zapisano jako %1$s w Pobranych</string>
+    <string name="msg_saved_in_folder">Zapisano jako %1$s w %2$s</string>
+    <string name="msg_scan_folder_lost">Folder na skany jest już niedostępny, więc plik %1$s zapisano w Pobranych.</string>
+    <string name="msg_saved_downloads_size">Zapisano jako %1$s w Pobranych (%2$s)</string>
+
+    <string name="msg_read_aloud_encrypted">Czytanie na głos jest niedostępne dla dokumentów chronionych hasłem.</string>
+    <string name="msg_read_aloud_resumed">Czytanie od miejsca, w którym przerwano</string>
+    <string name="msg_read_aloud_start_over">Zacznij od nowa</string>
+
+    <string name="msg_bookmark_added">Dodano zakładkę %1$s</string>
+    <string name="msg_bookmark_removed">Usunięto zakładkę %1$s</string>
+    <string name="msg_bookmarks_cleared">Wyczyszczono zakładki</string>
+
+    <string name="msg_voice_no_storage">Za mało wolnego miejsca na nagrywanie. Zwolnij trochę miejsca i spróbuj ponownie.</string>
+    <string name="msg_voice_no_mic">Komentarze głosowe wymagają dostępu do mikrofonu.</string>
+
+    <string name="msg_clip_comment">Komentarz</string>
+    <string name="msg_clip_pdf_text">Tekst PDF</string>
+    <string name="msg_copied">Skopiowano</string>
+    <string name="msg_copy_not_allowed">Ten dokument nie pozwala na kopiowanie tekstu.</string>
+
+    <string name="msg_busy_preparing_ocr">Przygotowywanie rozpoznawania tekstu…</string>
+    <string name="msg_ocr_not_installed">Rozpoznawanie tekstu nie jest zainstalowane w tej wersji.</string>
+    <string name="msg_busy_recognizing">Rozpoznawanie tekstu…</string>
+    <string name="msg_ocr_done">Tekst rozpoznany (angielski). Można go teraz zaznaczać, kopiować, wyszukiwać i wyróżniać.</string>
+    <string name="msg_ocr_nothing">Żadna strona nie wymagała rozpoznawania</string>
+
+    <string name="msg_place_signature">Dotknij miejsca na podpis</string>
+    <string name="msg_place_initials">Dotknij miejsca na inicjały</string>
+    <string name="msg_image_unreadable">Nie udało się odczytać tego obrazu.</string>
+
+    <string name="msg_sign_read_only">Tego dokumentu nie można zmieniać, więc nie można go podpisać.</string>
+    <string name="msg_id_cannot_sign">Ten identyfikator cyfrowy nie może podpisywać dokumentów. %1$s</string>
+    <string name="msg_id_added">Dodano identyfikator cyfrowy: %1$s</string>
+    <string name="msg_id_unusable">PdfCraft nie może użyć tego pliku jako identyfikatora cyfrowego: %1$s</string>
+    <string name="msg_busy_creating_id">Tworzenie identyfikatora cyfrowego…</string>
+    <string name="msg_id_created">Utworzono identyfikator cyfrowy</string>
+    <string name="msg_busy_signing">Podpisywanie…</string>
+    <string name="msg_signed_saved">Podpisano i zapisano</string>
+    <string name="msg_signed_not_saved">Podpisano, ale pliku %1$s nie można zapisać w jego obecnej lokalizacji. Zapisz kopię, aby zachować podpisany plik.</string>
+
+    <string name="msg_sig_invalid">Podpis tego dokumentu jest nieprawidłowy.</string>
+    <string name="msg_sig_some_invalid">Co najmniej jeden podpis w tym dokumencie jest nieprawidłowy.</string>
+    <string name="msg_sig_valid">Podpisano przez %1$s. Podpis jest prawidłowy.</string>
+    <string name="msg_sig_valid_unknown">Podpisano przez nieznanego podpisującego. Podpis jest prawidłowy.</string>
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">%1$d podpis jest prawidłowy.</item>
+        <item quantity="few">Wszystkie %1$d podpisy są prawidłowe.</item>
+        <item quantity="many">Wszystkie %1$d podpisów jest prawidłowych.</item>
+        <item quantity="other">Wszystkie %1$d podpisu jest prawidłowych.</item>
+    </plurals>
+    <string name="msg_sig_unverified">Podpisano przez %1$s. Dokument nie zmienił się od tego czasu, ale podpisujący nie jest zweryfikowany.</string>
+    <string name="msg_sig_unverified_unknown">Podpisano przez nieznanego podpisującego. Dokument nie zmienił się od tego czasu, ale podpisujący nie jest zweryfikowany.</string>
+    <string name="msg_sig_some_unverified">Podpisano. Niektórzy podpisujący nie są zweryfikowani.</string>
+    <string name="msg_sig_details">Szczegóły</string>
+    <string name="msg_signer_trusted">%1$s jest zaufany na tym urządzeniu</string>
+    <string name="msg_signer_trusted_unknown">Ten podpisujący jest zaufany na tym urządzeniu</string>
+
+    <string name="msg_picture_unreadable">Nie udało się odczytać obrazu.</string>
+    <string name="msg_gif_not_supported">Nie można dodawać obrazów GIF.</string>
+
+    <string name="msg_form_cleared">Wyczyszczono formularz</string>
+    <string name="msg_button_submit">Ten przycisk wysyła formularz przez internet, czego PdfCraft nie obsługuje.</string>
+    <string name="msg_suggestions_cleared">Wyczyszczono podpowiedzi</string>
+
+    <string name="msg_that_file_unreadable">Nie udało się odczytać tego pliku.</string>
+    <string name="msg_named_file_unreadable">Nie udało się odczytać pliku %1$s.</string>
+    <string name="msg_files_unreadable">Nie udało się odczytać plików.</string>
+
+    <string name="msg_busy_compressing">Kompresowanie…</string>
+    <string name="msg_compress_no_gain">Tego pliku nie da się już bardziej zmniejszyć.</string>
+    <string name="msg_busy_combining">Łączenie…</string>
+    <string name="msg_busy_setting_password">Ustawianie hasła…</string>
+    <string name="msg_crop_all">Wszystkie strony zostały przycięte.</string>
+    <string name="msg_crop_page">Strona została przycięta.</string>
+    <string name="msg_busy_exporting_to">Eksportowanie do %1$s…</string>
+    <string name="msg_busy_exporting_images">Eksportowanie obrazów…</string>
+    <string name="msg_busy_exporting_page">Eksportowanie strony %1$d z %2$d…</string>
+    <plurals name="msg_images_saved">
+        <item quantity="one">Zapisano %1$d obraz w Pictures/PdfCraft</item>
+        <item quantity="few">Zapisano %1$d obrazy w Pictures/PdfCraft</item>
+        <item quantity="many">Zapisano %1$d obrazów w Pictures/PdfCraft</item>
+        <item quantity="other">Zapisano %1$d obrazu w Pictures/PdfCraft</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">Tworzenie pliku PDF…</string>
+    <plurals name="msg_create_first_files">
+        <item quantity="one">Użyto tylko pierwszego %1$d pliku.</item>
+        <item quantity="few">Użyto tylko pierwszych %1$d plików.</item>
+        <item quantity="many">Użyto tylko pierwszych %1$d plików.</item>
+        <item quantity="other">Użyto tylko pierwszych %1$d pliku.</item>
+    </plurals>
+    <string name="msg_busy_extracting">Wyodrębnianie…</string>
+
+    <string name="msg_busy_saving_scan">Zapisywanie skanu…</string>
+    <string name="msg_busy_cleaning_page">Czyszczenie strony %1$d z %2$d…</string>
+
+    <string name="msg_rename_exists">Plik o nazwie %1$s już istnieje.</string>
+    <string name="msg_rename_failed">Nie udało się zmienić nazwy pliku.</string>
+    <string name="msg_rename_not_here">Nazwy tego pliku nie można tutaj zmienić.</string>
+    <string name="msg_duplicated">Zduplikowano jako %1$s w Pobranych</string>
+    <string name="msg_delete_failed">Nie udało się usunąć pliku.</string>
+    <string name="msg_delete_not_allowed">Nie można usunąć %1$s z PdfCraft: aplikacja źródłowa na to nie pozwala. Usuń go tam lub usuń z Ostatnich.</string>
+    <string name="msg_file_deleted">Usunięto %1$s</string>
+
+    <!-- ================================================================== -->
+    <!-- Files, notifications and errors from the system -->
+    <!-- ================================================================== -->
+    <string name="files_error_needs_password">Ten dokument jest chroniony hasłem.</string>
+    <string name="files_error_generic">Coś poszło nie tak.</string>
+    <string name="files_error_no_path">Plik nie ma ścieżki.</string>
+    <string name="files_error_write">Nie udało się zapisać pliku.</string>
+    <string name="files_error_share">Nie udało się udostępnić pliku.</string>
+    <string name="files_error_share_no_space">Za mało wolnego miejsca do udostępnienia. Zwolnij trochę miejsca i spróbuj ponownie.</string>
+    <string name="files_error_save_downloads">Nie udało się zapisać pliku w Pobranych.</string>
+    <string name="files_error_save_image">Nie udało się zapisać obrazu.</string>
+
+    <string name="files_location_internal_storage">Pamięć wewnętrzna</string>
+    <string name="files_location_this_device">To urządzenie</string>
+    <string name="files_location_downloads">Pobrane</string>
+    <string name="files_location_media">Multimedia</string>
+    <string name="files_location_another_app">Inna aplikacja</string>
+
+    <string name="files_folder_unnamed">Folder</string>
+    <string name="files_bookmark_page">Strona %1$d</string>
+
+    <string name="main_error_no_app">Żadna aplikacja na tym telefonie nie może tego zrobić.</string>
+    <string name="main_error_not_allowed">Android na to nie pozwolił.</string>
+    <string name="main_error_print_not_allowed">Drukowanie tego dokumentu nie jest dozwolone.</string>
+
+    <string name="service_notification_reading">Czytanie na głos</string>
+    <string name="service_notification_paused">Wstrzymano</string>
+    <string name="service_action_back">Cofnij o 15 sekund</string>
+    <string name="service_action_forward">Przewiń o 15 sekund</string>
+    <string name="service_action_stop">Zatrzymaj</string>
+</resources>
