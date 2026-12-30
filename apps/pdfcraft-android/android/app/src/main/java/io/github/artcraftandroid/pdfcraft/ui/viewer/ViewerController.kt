@@ -54,6 +54,9 @@ class ViewerController {
 
     var sheet by mutableStateOf(ViewerSheet.None)
 
+    /** The tab the top bar asked the Bookmarks sheet for (0: Contents, 1: Bookmarks); null when opened from More. */
+    var tabFromBar by mutableStateOf<Int?>(null)
+
     /** Draw's Eraser is chosen instead of the pen (#57). */
     var drawEraser by mutableStateOf(false)
 
